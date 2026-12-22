@@ -1,0 +1,1 @@
+# estudoTarot-Baralho
