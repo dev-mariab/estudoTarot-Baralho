@@ -1,0 +1,19 @@
+{
+  "name": "Oráculo de Estudo — Tarot & Baralho Cigano",
+  "short_name": "Tarot & Cigano",
+  "description": "Aplicativo mobile completo para estudo de Tarot (78 Arcanos) e Baralho Cigano (36 cartas Lenormand), combinações, tiragens interativas, Referencial de Nascimento e Diário.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0c1b",
+  "theme_color": "#0f0c1b",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

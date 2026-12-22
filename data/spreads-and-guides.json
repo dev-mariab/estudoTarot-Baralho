@@ -1,0 +1,703 @@
+{
+  "spreadsCigano": [
+    {
+      "id": "cigano-sim-nao",
+      "nome": "Tiragem \"SIM ou NÃO\" (1 Carta)",
+      "deck": "cigano",
+      "numCartas": 1,
+      "categoria": "Rápida",
+      "fonte": "Mapa do Baralho Cigano",
+      "descricao": "Faça uma pergunta direta que possa ser respondida com sim ou não. Cartas positivas tendem ao SIM, neutras a DEPENDE, e negativas ao NÃO. Você pode tirar cartas de apoio para justificar.",
+      "exemplos": [
+        "Ele vai me procurar ainda essa semana?",
+        "Vou conseguir o emprego?",
+        "Devo confiar nessa pessoa?"
+      ],
+      "posicoes": [
+        {"numero": 1, "titulo": "Resposta", "descricao": "Positiva = tendência ao SIM | Neutra = DEPENDE | Negativa = tendência ao NÃO."}
+      ]
+    },
+    {
+      "id": "cigano-jogo-3-cartas",
+      "nome": "Jogo das 3 Cartas (Sim / Não / Talvez)",
+      "deck": "cigano",
+      "numCartas": 3,
+      "categoria": "Rápida",
+      "fonte": "Linha das Águas",
+      "descricao": "Tire 3 cartas para perguntas diretas de Sim ou Não. Se resultar em TALVEZ, tire mais duas cartas para desempatar. Classificação: 20 Positivas, 7 Neutras e 9 Negativas.",
+      "regras": [
+        "SIM: 3 positivas • 2 positivas + 1 negativa • 2 positivas + 1 neutra",
+        "NÃO: 3 negativas • 2 negativas + 1 positiva • 2 negativas + 1 neutra",
+        "TALVEZ: 3 neutras • 2 neutras + 1 positiva • 2 neutras + 1 negativa"
+      ],
+      "posicoes": [
+        {"numero": 1, "titulo": "Carta 1", "descricao": "Primeira energia (também atua como âncora da resposta)."},
+        {"numero": 2, "titulo": "Carta 2", "descricao": "Segunda energia / complemento."},
+        {"numero": 3, "titulo": "Carta 3", "descricao": "Terceira energia / desempate da tendência."}
+      ]
+    },
+    {
+      "id": "cigano-3-cartas",
+      "nome": "Método com 3 Cartas",
+      "deck": "cigano",
+      "numCartas": 3,
+      "categoria": "Rápida",
+      "fonte": "36 Tons do Baralho Cigano",
+      "descricao": "Indicado para uma pergunta objetiva. A primeira carta é sempre a mais importante e sintetiza a mensagem principal do jogo; as demais complementam e acrescentam informações.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Mensagem Principal", "descricao": "A carta mais importante; sintetiza a resposta central."},
+        {"numero": 2, "titulo": "Complemento 1", "descricao": "Aprofunda e contextualiza a primeira carta."},
+        {"numero": 3, "titulo": "Complemento 2", "descricao": "Conclui a frase e traz detalhes extras."}
+      ]
+    },
+    {
+      "id": "cigano-define-questao",
+      "nome": "Tiragem \"Define uma Questão\" (70/25/5)",
+      "deck": "cigano",
+      "numCartas": 3,
+      "categoria": "Decisão",
+      "fonte": "Mapa do Baralho Cigano",
+      "descricao": "Usada para responder uma pergunta direta onde cada uma das 3 cartas tem um peso diferente na resposta final.",
+      "exemplo": "Pergunta: \"Vou conseguir um novo emprego ainda este ano?\" → 70% Urso + 25% Nuvens + 5% Cavaleiro = Positiva com ressalvas: há chance, mas exige firmeza emocional, clareza e estratégia.",
+      "posicoes": [
+        {"numero": 1, "titulo": "70% da resposta", "descricao": "A carta mais importante e determinante."},
+        {"numero": 2, "titulo": "25% da resposta", "descricao": "Influência secundária importante / nuances."},
+        {"numero": 3, "titulo": "5% da resposta", "descricao": "Influência mínima, detalhe extra ou sinal final."}
+      ]
+    },
+    {
+      "id": "cigano-aspectos",
+      "nome": "Tiragem \"Aspectos\"",
+      "deck": "cigano",
+      "numCartas": 3,
+      "categoria": "Decisão",
+      "fonte": "Mapa do Baralho Cigano",
+      "descricao": "Para perguntas claras e objetivas (sim, não ou talvez), avaliando prós, contras e síntese.",
+      "exemplo": "Pergunta: \"Devo fazer essa cirurgia agora ou esperar?\" → Positivo: Âncora | Negativo: Carta | Síntese: Trevo = Talvez, espere mais informações.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Positivo", "descricao": "O que favorece a situação."},
+        {"numero": 2, "titulo": "Negativo", "descricao": "O que atrapalha ou dificulta."},
+        {"numero": 3, "titulo": "Síntese", "descricao": "Visão geral, conselho ou tendência da situação."}
+      ]
+    },
+    {
+      "id": "cigano-qual-caminho",
+      "nome": "Tiragem \"Qual Caminho Seguir?\"",
+      "deck": "cigano",
+      "numCartas": 8,
+      "categoria": "Decisão",
+      "fonte": "Mapa do Baralho Cigano",
+      "descricao": "Compara duas opções (Caminho 1 vs Caminho 2) sob 4 ângulos idênticos para uma escolha consciente e sábia. Não aponta 'o melhor', mas ilumina prós e contras de cada escolha.",
+      "exemplo": "Caminho 1: Coração, Âncora, Sol, Cavaleiro (sentimentos sinceros, sucesso). Caminho 2: Montanha, Nuvens, Livro, Ratos (obstáculos, dúvidas, desgaste).",
+      "posicoes": [
+        {"numero": 1, "titulo": "Caminho 1 – O que favorece", "descricao": "Pontos positivos da opção 1."},
+        {"numero": 2, "titulo": "Caminho 1 – O que trabalhar", "descricao": "O que precisa melhorar ou ser superado na opção 1."},
+        {"numero": 3, "titulo": "Caminho 1 – Perspectiva", "descricao": "Tendência e futuro provável do caminho 1."},
+        {"numero": 4, "titulo": "Caminho 1 – Conselho", "descricao": "Orientação estratégica para a opção 1."},
+        {"numero": 5, "titulo": "Caminho 2 – O que favorece", "descricao": "Pontos positivos da opção 2."},
+        {"numero": 6, "titulo": "Caminho 2 – O que trabalhar", "descricao": "O que precisa melhorar ou ser superado na opção 2."},
+        {"numero": 7, "titulo": "Caminho 2 – Perspectiva", "descricao": "Tendência e futuro provável do caminho 2."},
+        {"numero": 8, "titulo": "Caminho 2 – Conselho", "descricao": "Orientação estratégica para a opção 2."}
+      ]
+    },
+    {
+      "id": "cigano-mini-mesa-real",
+      "nome": "Mini Mesa Real (18 Cartas)",
+      "deck": "cigano",
+      "numCartas": 18,
+      "categoria": "Completa",
+      "fonte": "36 Tons do Baralho Cigano",
+      "descricao": "Abrange todos os aspectos da vida do consulente. Disposta em três fileiras de 5 cartas e uma última fileira de 3 cartas.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Motivo principal", "descricao": "Principal motivo da consulta."},
+        {"numero": 2, "titulo": "Família", "descricao": "Relação do consulente com a família."},
+        {"numero": 3, "titulo": "Mudanças", "descricao": "Possibilidade de mudança na vida."},
+        {"numero": 4, "titulo": "Dinheiro e trabalho", "descricao": "Questões financeiras e profissionais."},
+        {"numero": 5, "titulo": "Aviso importante", "descricao": "Alerta ou recado essencial."},
+        {"numero": 6, "titulo": "Amor", "descricao": "Amor e relacionamento."},
+        {"numero": 7, "titulo": "Preocupações", "descricao": "O que aflige o consulente."},
+        {"numero": 8, "titulo": "Alegrias", "descricao": "Felicidade e conquistas."},
+        {"numero": 9, "titulo": "Viagens", "descricao": "Questões de viagem ou deslocamento."},
+        {"numero": 10, "titulo": "Bens e valores", "descricao": "Patrimônio e valores materiais."},
+        {"numero": 11, "titulo": "Novidades", "descricao": "O que está por chegar."},
+        {"numero": 12, "titulo": "Saúde", "descricao": "Saúde física e emocional."},
+        {"numero": 13, "titulo": "Equilíbrio", "descricao": "Equilíbrio geral na vida."},
+        {"numero": 14, "titulo": "Urgências", "descricao": "Questões que pedem solução imediata."},
+        {"numero": 15, "titulo": "Parcerias", "descricao": "Casamentos, uniões ou sociedades."},
+        {"numero": 16, "titulo": "Mensagem final 1", "descricao": "Recado geral do baralho (trio final)."},
+        {"numero": 17, "titulo": "Mensagem final 2", "descricao": "Recado geral do baralho (trio final)."},
+        {"numero": 18, "titulo": "Mensagem final 3", "descricao": "Recado geral do baralho (trio final)."}
+      ]
+    },
+    {
+      "id": "cigano-mesa-real",
+      "nome": "Mesa Real / Grand Tableau (36 Cartas)",
+      "deck": "cigano",
+      "numCartas": 36,
+      "categoria": "Completa",
+      "fonte": "Linha das Águas & 36 Tons",
+      "descricao": "O método mais completo do Petit Lenormand! Usa as 36 cartas e oferece visão geral de 3 a 6 meses. Pode ser montada em 4×9 (Modelo 1 e 2) ou 4×8 + 4 na base (Linha das Águas).",
+      "posicoes": [
+        {"numero": 1, "titulo": "Casa 1 – Mensagem", "descricao": "O Cavaleiro: notícias, movimento."},
+        {"numero": 2, "titulo": "Casa 2 – Sorte", "descricao": "O Trevo: oportunidades rápidas, obstáculos pequenos."},
+        {"numero": 3, "titulo": "Casa 3 – Viagem", "descricao": "O Navio: mudanças, comércio, distância."},
+        {"numero": 4, "titulo": "Casa 4 – Conforto", "descricao": "A Casa: lar, família, segurança."},
+        {"numero": 5, "titulo": "Casa 5 – Saúde", "descricao": "A Árvore: vitalidade, raízes, espiritualidade."},
+        {"numero": 6, "titulo": "Casa 6 – Confusão", "descricao": "As Nuvens: dúvidas, incertezas."},
+        {"numero": 7, "titulo": "Casa 7 – Inimigos", "descricao": "A Cobra: traição, astúcia, desvios."},
+        {"numero": 8, "titulo": "Casa 8 – Finais", "descricao": "O Caixão: encerramentos, transformação."},
+        {"numero": 9, "titulo": "Casa 9 – Presente", "descricao": "O Buquê: alegrias, gratidão, beleza."},
+        {"numero": 10, "titulo": "Casa 10 – Deixar ir", "descricao": "A Foice: cortes rápidos, decisões."},
+        {"numero": 11, "titulo": "Casa 11 – Repetições", "descricao": "O Chicote: conflitos, disciplina, energia intensa."},
+        {"numero": 12, "titulo": "Casa 12 – Fofoca", "descricao": "Os Pássaros: comunicação, ansiedade."},
+        {"numero": 13, "titulo": "Casa 13 – Novidades", "descricao": "A Criança: recomeços, leveza."},
+        {"numero": 14, "titulo": "Casa 14 – Ardiloso", "descricao": "A Raposa: cautela, trabalho, estratégia."},
+        {"numero": 15, "titulo": "Casa 15 – Recursos", "descricao": "O Urso: poder, finanças, proteção."},
+        {"numero": 16, "titulo": "Casa 16 – Orientação", "descricao": "A Estrela: fé, esperança, destino."},
+        {"numero": 17, "titulo": "Casa 17 – Mudança", "descricao": "A Cegonha: renovação, novidades."},
+        {"numero": 18, "titulo": "Casa 18 – Amizade", "descricao": "O Cachorro: lealdade, apoio."},
+        {"numero": 19, "titulo": "Casa 19 – Ambição", "descricao": "A Torre: isolamento, instituições, limites."},
+        {"numero": 20, "titulo": "Casa 20 – Comunicação", "descricao": "O Jardim: coletivo, social, público."},
+        {"numero": 21, "titulo": "Casa 21 – Obstáculo", "descricao": "A Montanha: bloqueios, resistência."},
+        {"numero": 22, "titulo": "Casa 22 – Decisões", "descricao": "Os Caminhos: escolhas, livre-arbítrio."},
+        {"numero": 23, "titulo": "Casa 23 – Estresse", "descricao": "Os Ratos: perdas, desgaste."},
+        {"numero": 24, "titulo": "Casa 24 – Amor", "descricao": "O Coração: sentimentos, paixão."},
+        {"numero": 25, "titulo": "Casa 25 – Promessa", "descricao": "O Anel: compromissos, contratos."},
+        {"numero": 26, "titulo": "Casa 26 – Segredo", "descricao": "O Livro: estudos, oculto."},
+        {"numero": 27, "titulo": "Casa 27 – Documentos", "descricao": "A Carta: mensagens, notícias escritas."},
+        {"numero": 28, "titulo": "Casa 28 – Companheiro", "descricao": "O Homem: consulente/parceiro masculino."},
+        {"numero": 29, "titulo": "Casa 29 – Companheira", "descricao": "A Mulher: consulente/parceira feminina."},
+        {"numero": 30, "titulo": "Casa 30 – Paz", "descricao": "Os Lírios: harmonia, maturidade."},
+        {"numero": 31, "titulo": "Casa 31 – Sucesso", "descricao": "O Sol: vitória, clareza."},
+        {"numero": 32, "titulo": "Casa 32 – Reputação", "descricao": "A Lua: intuição, emoções, prestígio."},
+        {"numero": 33, "titulo": "Casa 33 – Acesso", "descricao": "A Chave: soluções, respostas."},
+        {"numero": 34, "titulo": "Casa 34 – Dinheiro", "descricao": "Os Peixes: abundância, fluxo."},
+        {"numero": 35, "titulo": "Casa 35 – Segurança", "descricao": "A Âncora: estabilidade, trabalho."},
+        {"numero": 36, "titulo": "Casa 36 – Fardo", "descricao": "A Cruz: destino, provações, fé."}
+      ]
+    }
+  ],
+  "spreadsTarot": [
+    {
+      "id": "tarot-por-tres",
+      "nome": "Tiragem por Três",
+      "deck": "tarot",
+      "numCartas": 3,
+      "categoria": "Rápida",
+      "fonte": "Compêndio de Tiragens",
+      "descricao": "Três lâminas em linha ou triângulo. Pode ser lida como frase (sujeito, verbo, complemento) ou com variações:",
+      "variacoes": [
+        "1. Positivo • 2. Negativo • 3. Síntese",
+        "1. Causa • 2. Desenvolvimento • 3. Efeitos/consequências",
+        "1. Alternativa A • 2. Alternativa B • 3. Avaliação final",
+        "1. Meta/intenção • 2. Meios • 3. Consequências",
+        "1. Eu • 2. O outro • 3. Perspectivas",
+        "1. Ir em frente • 2. Recuar • 3. Conselho / terceiro caminho"
+      ],
+      "posicoes": [
+        {"numero": 1, "titulo": "Carta 1", "descricao": "Sujeito / Passado / Positivo / Causa."},
+        {"numero": 2, "titulo": "Carta 2", "descricao": "Verbo / Presente / Negativo / Desenvolvimento."},
+        {"numero": 3, "titulo": "Carta 3", "descricao": "Complemento / Futuro / Síntese / Efeito."}
+      ]
+    },
+    {
+      "id": "tarot-semaforo",
+      "nome": "O Semáforo (Arcanos Menores)",
+      "deck": "tarot",
+      "numCartas": 3,
+      "categoria": "Rápida",
+      "fonte": "manimaneon.wordpress.com",
+      "descricao": "Simples e direta para perguntas abertas. Confronte as posições 1 e 2 com a posição 3 (mais neutra).",
+      "posicoes": [
+        {"numero": 1, "titulo": "Sinal Vermelho (Pare)", "descricao": "O que evitar: atitudes, ações, pessoas ou perigos."},
+        {"numero": 2, "titulo": "Sinal Verde (Siga)", "descricao": "Caminho adequado, portas abertas, o que fazer."},
+        {"numero": 3, "titulo": "Sinal Amarelo (Atenção)", "descricao": "Cuidado, consciência do que ainda não foi considerado."}
+      ]
+    },
+    {
+      "id": "tarot-5-casas",
+      "nome": "Método de Tarô – 5 Casas",
+      "deck": "tarot",
+      "numCartas": 5,
+      "categoria": "Geral",
+      "fonte": "Compêndio de Tiragens",
+      "descricao": "Usam-se 1 ou 2 cartas por casa (um Arcano Maior e um Menor).",
+      "posicoes": [
+        {"numero": 1, "titulo": "Passado", "descricao": "Passado da questão/pergunta."},
+        {"numero": 2, "titulo": "Presente", "descricao": "Presente da questão/pergunta."},
+        {"numero": 3, "titulo": "Futuro", "descricao": "Futuro da questão/pergunta."},
+        {"numero": 4, "titulo": "Consciente", "descricao": "O que o consulente sabe em relação à questão."},
+        {"numero": 5, "titulo": "Inconsciente", "descricao": "O que o consulente desconhece em relação à questão."}
+      ]
+    },
+    {
+      "id": "tarot-cruz",
+      "nome": "Tiragem em Cruz",
+      "deck": "tarot",
+      "numCartas": 5,
+      "categoria": "Geral",
+      "fonte": "Compêndio de Tiragens",
+      "descricao": "Cinco lâminas examinando vários ângulos. A 5ª carta pode ser sorteada ou calculada pela soma das 4 primeiras (reduzida a ≤ 22; 22 = O Louco).",
+      "variacoes": [
+        "1. A pessoa • 2. O momento • 3. Prognósticos • 4. Desafios • 5. Conselho",
+        "1. O fato • 2. O que causa • 3. Onde/quando • 4. Como ocorre • 5. Por quê",
+        "1. Consulente • 2. O outro • 3. O que aproxima • 4. O que separa • 5. Tendência",
+        "1. Interno • 2. Externo • 3. Superior/favorável • 4. Inferior/desfavorável • 5. Síntese"
+      ],
+      "posicoes": [
+        {"numero": 1, "titulo": "Esquerda", "descricao": "Pessoa / Fato / Aspecto interno / Favorável."},
+        {"numero": 2, "titulo": "Direita", "descricao": "Momento / Efeito / Aspecto externo / Desfavorável."},
+        {"numero": 3, "titulo": "Acima", "descricao": "Prognósticos / Superior / O que aproxima."},
+        {"numero": 4, "titulo": "Abaixo", "descricao": "Desafios / Inferior / O que separa."},
+        {"numero": 5, "titulo": "Centro", "descricao": "Conselho / Síntese ou soma reduzida."}
+      ]
+    },
+    {
+      "id": "tarot-peladan",
+      "nome": "Tiragem Péladan",
+      "deck": "tarot",
+      "numCartas": 5,
+      "categoria": "Decisão",
+      "fonte": "Joséphin Péladan / Oswald Wirth",
+      "descricao": "A 5ª carta é obtida pela soma teosófica das 4 primeiras (se > 22, somar algarismos; O Louco = 22).",
+      "posicoes": [
+        {"numero": 1, "titulo": "Afirmativo (Prós)", "descricao": "O que é favorável, vantajoso, a favor da causa."},
+        {"numero": 2, "titulo": "Negativo (Contras)", "descricao": "O que é desfavorável, obstáculos, em oposição."},
+        {"numero": 3, "titulo": "O Juiz (Ação)", "descricao": "Ação, influência, próximos acontecimentos, o caminho."},
+        {"numero": 4, "titulo": "A Sentença (Resultado)", "descricao": "Resultado, consequências, solução."},
+        {"numero": 5, "titulo": "Síntese (Calculada)", "descricao": "Sentido do conjunto pela redução teosófica."}
+      ]
+    },
+    {
+      "id": "tarot-kairallah",
+      "nome": "Tiragem Kairallah",
+      "deck": "tarot",
+      "numCartas": 5,
+      "categoria": "Geral",
+      "fonte": "Constantino K. Riemma",
+      "descricao": "Ótima para visão de conjunto ou para complementar o mapa natal. A 5ª carta geralmente é a carta de corte.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Consulente", "descricao": "Como ele se encontra (ou pontos fortes do tema)."},
+        {"numero": 2, "titulo": "Momento atual", "descricao": "Condições atuais (ou pontos fracos do tema)."},
+        {"numero": 3, "titulo": "Prognósticos", "descricao": "Rumo provável nos próximos meses."},
+        {"numero": 4, "titulo": "Conselho estratégico", "descricao": "Melhor conduta diante das cartas anteriores."},
+        {"numero": 5, "titulo": "Cenário geral", "descricao": "Carta de corte; pano de fundo que dá o tom."}
+      ]
+    },
+    {
+      "id": "tarot-carater",
+      "nome": "Método – Caráter (4 Cartas)",
+      "deck": "tarot",
+      "numCartas": 4,
+      "categoria": "Amor",
+      "fonte": "Giancarlo",
+      "descricao": "Revela o caráter e as reais intenções de uma pessoa em relação à outra.",
+      "posicoes": [
+        {"numero": 1, "titulo": "A Persona", "descricao": "O que a pessoa demonstra ser; o que é visível."},
+        {"numero": 2, "titulo": "A Personalidade", "descricao": "Como é na essência; o que esconde."},
+        {"numero": 3, "titulo": "A Motivação", "descricao": "O que leva essa pessoa a agir assim com você."},
+        {"numero": 4, "titulo": "A Intenção", "descricao": "O que ela realmente quer de você."}
+      ]
+    },
+    {
+      "id": "tarot-templo-afrodite",
+      "nome": "O Templo de Afrodite",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Amor",
+      "fonte": "Compêndio de Tiragens",
+      "descricao": "Fotografa a relação de um casal nos planos mental, afetivo e sexual (químico).",
+      "posicoes": [
+        {"numero": 1, "titulo": "Parceiro A – Mental", "descricao": "O que A pensa da relação / intenção racional."},
+        {"numero": 2, "titulo": "Parceiro A – Afetivo", "descricao": "O que A sente pelo coração."},
+        {"numero": 3, "titulo": "Parceiro A – Sexual", "descricao": "Atração física de A."},
+        {"numero": 4, "titulo": "Parceiro B – Mental", "descricao": "O que B pensa da relação / intenção racional."},
+        {"numero": 5, "titulo": "Parceiro B – Afetivo", "descricao": "O que B sente pelo coração."},
+        {"numero": 6, "titulo": "Parceiro B – Sexual", "descricao": "Atração física de B."},
+        {"numero": 7, "titulo": "Resultado / Futuro", "descricao": "Prognóstico e síntese para o casal."}
+      ]
+    },
+    {
+      "id": "tarot-ferradura",
+      "nome": "A Ferradura (7 Cartas)",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Geral",
+      "fonte": "Compêndio de Tiragens",
+      "descricao": "Avalia a sequência e o desenvolvimento de uma situação ou relacionamento em formato de curva.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Passado", "descricao": "Eventos passados que afetam a situação."},
+        {"numero": 2, "titulo": "Presente", "descricao": "Sentimentos e fatos atuais."},
+        {"numero": 3, "titulo": "Futuro imediato", "descricao": "Eventos próximos que podem surpreender."},
+        {"numero": 4, "titulo": "Obstáculos", "descricao": "Dificuldades mentais ou práticas a superar."},
+        {"numero": 5, "titulo": "Atitudes dos outros", "descricao": "Ambiente e pensamentos ao redor."},
+        {"numero": 6, "titulo": "Caminho de superação", "descricao": "Conselho prático para encaminhar a situação."},
+        {"numero": 7, "titulo": "Resultado final", "descricao": "Desfecho mais provável seguindo o conselho."}
+      ]
+    },
+    {
+      "id": "tarot-licao-torre",
+      "nome": "Lição da Torre (7 Cartas)",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Autoconhecimento",
+      "fonte": "Teca Mendonça",
+      "descricao": "Examina e trabalha situações de rupturas, crises e quebras de expectativas.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Porta de acesso", "descricao": "O ponto de entrada da crise."},
+        {"numero": 2, "titulo": "Luz da consciência", "descricao": "Morada do Espírito (lado consciente)."},
+        {"numero": 3, "titulo": "Luz da razão", "descricao": "Morada do Espírito (lado racional)."},
+        {"numero": 4, "titulo": "Plano superior", "descricao": "Sentido espiritual da situação."},
+        {"numero": 5, "titulo": "O que foi destruído", "descricao": "O que era excessivo e precisava cair."},
+        {"numero": 6, "titulo": "Reconstrução na ação", "descricao": "O que precisa ser reconstruído em atitudes."},
+        {"numero": 7, "titulo": "Reconstrução na personalidade", "descricao": "O que precisa ser reconstruído interiormente."}
+      ]
+    },
+    {
+      "id": "tarot-cruz-celta",
+      "nome": "Cruz Celta (10 Cartas)",
+      "deck": "tarot",
+      "numCartas": 10,
+      "categoria": "Completa",
+      "fonte": "Compêndio de Tiragens",
+      "descricao": "Clássica tiragem profunda que examina dez ângulos diferentes de uma questão.",
+      "posicoes": [
+        {"numero": 1, "titulo": "A situação", "descricao": "Questão essencial e atmosfera vivida."},
+        {"numero": 2, "titulo": "Os obstáculos", "descricao": "Influências imediatas e dificuldades (cruza a 1)."},
+        {"numero": 3, "titulo": "As metas", "descricao": "Aspirações, ideais e melhor realização possível."},
+        {"numero": 4, "titulo": "As raízes", "descricao": "Bases do passado distante / causas remotas."},
+        {"numero": 5, "titulo": "Passado recente", "descricao": "Fatos que acabaram de ocorrer ou ainda ocorrem."},
+        {"numero": 6, "titulo": "Futuro imediato", "descricao": "Influências tendendo a se manifestar."},
+        {"numero": 7, "titulo": "O consulente", "descricao": "Retrato fiel da condição atual do consulente."},
+        {"numero": 8, "titulo": "Ambiente", "descricao": "Influência dos outros e imagem transmitida."},
+        {"numero": 9, "titulo": "O conselho", "descricao": "Melhor caminho ou postura a adotar."},
+        {"numero": 10, "titulo": "Resultado final", "descricao": "Síntese e desfecho seguindo o conselho."}
+      ]
+    },
+    {
+      "id": "tarot-mandala-amor",
+      "nome": "Mandala do Amor (7 Cartas)",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Amor",
+      "fonte": "cartasedestino.blogspot.com",
+      "descricao": "Esclarece sentimentos ocultos, vínculos cármicos e intenções reais na vida amorosa. A 7ª carta é a somatória das anteriores.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Karma", "descricao": "Aspectos cármicos amorosos prestes a se manifestar."},
+        {"numero": 2, "titulo": "Pessoa amada", "descricao": "Verdadeiro perfil amoroso, temores e intenções."},
+        {"numero": 3, "titulo": "Segredo", "descricao": "Ciúmes, intrigas, paixões ocultas ou revelações."},
+        {"numero": 4, "titulo": "União", "descricao": "Sintonia e obstáculos externos/ocultos."},
+        {"numero": 5, "titulo": "Sentimento", "descricao": "O verdadeiro sentimento no coração do outro."},
+        {"numero": 6, "titulo": "Conselho", "descricao": "Postura recomendada para cura e libertação."},
+        {"numero": 7, "titulo": "Síntese", "descricao": "Somatória e conclusão do relacionamento."}
+      ]
+    },
+    {
+      "id": "tarot-mundo-pessoal",
+      "nome": "O Mundo Pessoal (7 Cartas)",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Autoconhecimento",
+      "fonte": "Anamaria Traldi",
+      "descricao": "Pode ser feita em 3 rodadas de 7 cartas (visão geral, como o consulente se vê, previsões) mais 1 carta central de conselho.",
+      "posicoes": [
+        {"numero": 1, "titulo": "O consulente", "descricao": "Momento atual e o que busca elucidar."},
+        {"numero": 2, "titulo": "Passado recente", "descricao": "Pessoas ou fatos que vêm influenciando o presente."},
+        {"numero": 3, "titulo": "Futuro próximo", "descricao": "Possibilidades e probabilidades imediatas."},
+        {"numero": 4, "titulo": "Relações íntimas", "descricao": "Casamento, cônjuge, filhos, família e amigos."},
+        {"numero": 5, "titulo": "Plano material", "descricao": "Trabalho, negócios, dinheiro e finanças."},
+        {"numero": 6, "titulo": "Infância e raízes", "descricao": "Base da personalidade e mundo secreto."},
+        {"numero": 7, "titulo": "Psiquismo e saúde", "descricao": "Emoções, inconsciente, espiritualidade e saúde."}
+      ]
+    },
+    {
+      "id": "tarot-aniversario",
+      "nome": "Tiragem \"Aniversário\" (9 Cartas)",
+      "deck": "tarot",
+      "numCartas": 9,
+      "categoria": "Ciclos",
+      "fonte": "dekeizerin.net",
+      "descricao": "Em formato de bolo de aniversário com uma vela no topo (carta 9), avalia o ano que passou e as bênçãos do novo ciclo.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Saindo da vida", "descricao": "Influências passadas que estão se despedindo."},
+        {"numero": 2, "titulo": "Reflexos do passado", "descricao": "Realizações do ano anterior ainda presentes."},
+        {"numero": 3, "titulo": "Continuidade", "descricao": "Metas e questões levadas ao novo ano."},
+        {"numero": 4, "titulo": "Onde você está agora", "descricao": "Retrato atual."},
+        {"numero": 5, "titulo": "Novas influências", "descricao": "Energias chegando no futuro próximo."},
+        {"numero": 6, "titulo": "Desafios", "descricao": "O que pode precisar ser encarado no ano."},
+        {"numero": 7, "titulo": "Planos realizáveis", "descricao": "Metas com potencial de realização."},
+        {"numero": 8, "titulo": "Perspectiva/Foco", "descricao": "Direção principal do próximo ano."},
+        {"numero": 9, "titulo": "Presente de aniversário", "descricao": "Uma bênção para todo o ciclo."}
+      ]
+    },
+    {
+      "id": "tarot-cupido",
+      "nome": "Método – O Cupido (6 Cartas)",
+      "deck": "tarot",
+      "numCartas": 6,
+      "categoria": "Amor",
+      "fonte": "Irene / senhordavidatarot",
+      "descricao": "Averigua possibilidades de namoro e relacionamentos para os próximos 6 meses.",
+      "posicoes": [
+        {"numero": 1, "titulo": "O Cupido", "descricao": "O clima entre os dois."},
+        {"numero": 2, "titulo": "O Alvo", "descricao": "Os sentimentos e receptividade do parceiro/pretendente."},
+        {"numero": 3, "titulo": "A Mira", "descricao": "A postura/energia usada para conquistar."},
+        {"numero": 4, "titulo": "A Flecha", "descricao": "Se vale a pena investir nesse relacionamento."},
+        {"numero": 5, "titulo": "Destino da Flecha", "descricao": "Como tudo vai se desenvolver."},
+        {"numero": 6, "titulo": "Coração Flechado", "descricao": "Desfecho para os próximos 6 meses."}
+      ]
+    },
+    {
+      "id": "tarot-relacionamento-momento",
+      "nome": "O Relacionamento Nesse Momento",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Amor",
+      "fonte": "Manual de Tarot 2 (Emelyn Chotté)",
+      "descricao": "Use apenas os Arcanos Maiores para uma interpretação mais aprofundada.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Sua energia", "descricao": "Vibração atual."},
+        {"numero": 2, "titulo": "Sua comunicação", "descricao": "Como você se expressa."},
+        {"numero": 3, "titulo": "Seu ponto forte", "descricao": "O que sustenta a relação."},
+        {"numero": 4, "titulo": "Seu ponto fraco", "descricao": "O que pede atenção."},
+        {"numero": 5, "titulo": "Sua realidade", "descricao": "O cenário concreto."},
+        {"numero": 6, "titulo": "Sua paixão", "descricao": "Desejo e motivação afetiva."},
+        {"numero": 7, "titulo": "Chave para o futuro", "descricao": "O que destrava o próximo passo."}
+      ]
+    },
+    {
+      "id": "tarot-teste-amor",
+      "nome": "O Teste do Amor (7 Cartas)",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Amor",
+      "fonte": "Manual de Tarot 2 (Emelyn Chotté)",
+      "descricao": "Tiragem de autoconhecimento amoroso feita sozinho(a).",
+      "posicoes": [
+        {"numero": 1, "titulo": "Objetivo no amor", "descricao": "O que realmente busca."},
+        {"numero": 2, "titulo": "O que ofereço", "descricao": "Qualidades entregues na relação."},
+        {"numero": 3, "titulo": "O que me falta", "descricao": "Carências ou aprendizados."},
+        {"numero": 4, "titulo": "O que não quero", "descricao": "Limites claros em um parceiro."},
+        {"numero": 5, "titulo": "O que quero", "descricao": "Qualidades desejadas."},
+        {"numero": 6, "titulo": "Cerne do problema", "descricao": "Raiz do desafio amoroso."},
+        {"numero": 7, "titulo": "O que fazer", "descricao": "Ação prática para funcionar."}
+      ]
+    },
+    {
+      "id": "tarot-como-veem",
+      "nome": "Como Vocês Veem Um ao Outro",
+      "deck": "tarot",
+      "numCartas": 6,
+      "categoria": "Amor",
+      "fonte": "Manual de Tarot 2 (Emelyn Chotté)",
+      "descricao": "Decida antes quem é o Parceiro A e quem é o Parceiro B.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Como A vê B", "descricao": "Percepção de A sobre B."},
+        {"numero": 2, "titulo": "Como B vê A", "descricao": "Percepção de B sobre A."},
+        {"numero": 3, "titulo": "O que A quer", "descricao": "Desejo de A na relação."},
+        {"numero": 4, "titulo": "O que B quer", "descricao": "Desejo de B na relação."},
+        {"numero": 5, "titulo": "Rumo segundo A", "descricao": "Onde A acredita que estão indo."},
+        {"numero": 6, "titulo": "Rumo segundo B", "descricao": "Onde B acredita que estão indo."}
+      ]
+    },
+    {
+      "id": "tarot-rumos-rel",
+      "nome": "Os Rumos do Relacionamento",
+      "deck": "tarot",
+      "numCartas": 6,
+      "categoria": "Amor",
+      "fonte": "Manual de Tarot 2 (Emelyn Chotté)",
+      "descricao": "Pode ser feita sozinho(a) ou em casal.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Como estamos agora", "descricao": "Situação presente."},
+        {"numero": 2, "titulo": "Problemas atuais", "descricao": "O que causa atrito (cruza a 1)."},
+        {"numero": 3, "titulo": "O que esquecemos de respeitar", "descricao": "Limites ou valores negligenciados."},
+        {"numero": 4, "titulo": "O que expressar", "descricao": "Conversa necessária."},
+        {"numero": 5, "titulo": "Nossa opção", "descricao": "Caminho disponível."},
+        {"numero": 6, "titulo": "Que rumo tomamos", "descricao": "Direção provável."}
+      ]
+    },
+    {
+      "id": "tarot-quimica-sexual",
+      "nome": "Lição de Química Sexual",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Amor",
+      "fonte": "Manual de Tarot 2 (Emelyn Chotté)",
+      "descricao": "Para essa tiragem use apenas as cartas da corte, os Ases e os Arcanos Maiores.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Meu estilo sexual", "descricao": "Sua energia íntima neste momento."},
+        {"numero": 2, "titulo": "Seu estilo sexual", "descricao": "Energia íntima do outro neste momento."},
+        {"numero": 3, "titulo": "Por que estou apaixonado(a)", "descricao": "O que te atrai."},
+        {"numero": 4, "titulo": "Por que o outro está", "descricao": "O que atrai o outro."},
+        {"numero": 5, "titulo": "Como você me faz sentir", "descricao": "Sensação despertada em você."},
+        {"numero": 6, "titulo": "Como eu faço você sentir", "descricao": "Sensação despertada no outro."},
+        {"numero": 7, "titulo": "Nossa química", "descricao": "Síntese da sintonia íntima."}
+      ]
+    },
+    {
+      "id": "tarot-mandala-astrologica",
+      "nome": "Mandala Astrológica (12 Casas)",
+      "deck": "tarot",
+      "numCartas": 12,
+      "categoria": "Completa",
+      "fonte": "Constantino K. Riemma",
+      "descricao": "Investiga todos os 12 departamentos da vida segundo a astrologia. Agrupamentos: Fogo (1,5,9), Terra (2,6,10), Ar (3,7,11), Água (4,8,12).",
+      "posicoes": [
+        {"numero": 1, "titulo": "Casa 1 (Áries)", "descricao": "Personalidade, aparência, vitalidade."},
+        {"numero": 2, "titulo": "Casa 2 (Touro)", "descricao": "Dinheiro, bens, ganhos e gestão."},
+        {"numero": 3, "titulo": "Casa 3 (Gêmeos)", "descricao": "Comunicação, estudos, pequenas viagens, irmãos."},
+        {"numero": 4, "titulo": "Casa 4 (Câncer)", "descricao": "Lar, passado, infância, raízes, mãe."},
+        {"numero": 5, "titulo": "Casa 5 (Leão)", "descricao": "Amores, criatividade, diversão, filhos."},
+        {"numero": 6, "titulo": "Casa 6 (Virgem)", "descricao": "Serviço diário, saúde, rotina, pets."},
+        {"numero": 7, "titulo": "Casa 7 (Libra)", "descricao": "Casamento, parcerias, contratos, sócios."},
+        {"numero": 8, "titulo": "Casa 8 (Escorpião)", "descricao": "Sexo, transmutação, heranças, psiquismo."},
+        {"numero": 9, "titulo": "Casa 9 (Sagitário)", "descricao": "Ideais, estudos superiores, grandes viagens, filosofia."},
+        {"numero": 10, "titulo": "Casa 10 (Capricórnio)", "descricao": "Carreira, vocação, prestígio, autoridades."},
+        {"numero": 11, "titulo": "Casa 11 (Aquário)", "descricao": "Amizades, esperanças, projetos, coletivo."},
+        {"numero": 12, "titulo": "Casa 12 (Peixes)", "descricao": "Espiritualidade, inconsciente, sacrifícios, oculto."}
+      ]
+    },
+    {
+      "id": "tarot-oitavas-superiores",
+      "nome": "Oitavas Superiores (9 Cartas)",
+      "deck": "tarot",
+      "numCartas": 9,
+      "categoria": "Autoconhecimento",
+      "fonte": "Stephan Milanez",
+      "descricao": "Retiram-se 5 cartas primeiro; após interpretá-las, sorteiam-se mais 4 cartas posicionadas entre cada par da primeira linha para revelar raízes e conselhos.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Consulente", "descricao": "Como se encontra emocional, física e espiritualmente."},
+        {"numero": 2, "titulo": "Momento", "descricao": "A situação presente."},
+        {"numero": 3, "titulo": "Interferências", "descricao": "O que atrapalha no momento."},
+        {"numero": 4, "titulo": "Auxílio", "descricao": "A ajuda imediata."},
+        {"numero": 5, "titulo": "Definição", "descricao": "O que acontecerá ou conselho final."},
+        {"numero": 6, "titulo": "A raiz (entre 1 e 2)", "descricao": "O que levou à situação atual."},
+        {"numero": 7, "titulo": "Ligação (entre 2 e 3)", "descricao": "Conecta o momento ao que atrapalha."},
+        {"numero": 8, "titulo": "A quem recorrer (entre 3 e 4)", "descricao": "Aproximar ou afastar para ativar o auxílio."},
+        {"numero": 9, "titulo": "Caminhos (entre 4 e 5)", "descricao": "O que mudar para alcançar ou afastar a definição."}
+      ]
+    },
+    {
+      "id": "tarot-desaparecido",
+      "nome": "Método – Desaparecido",
+      "deck": "tarot",
+      "numCartas": 6,
+      "categoria": "Especial",
+      "fonte": "cartasedestino.blogspot.com",
+      "descricao": "Finalidade de investigar pessoas ou animais desaparecidos usando os 4 signos fixos.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Escorpião (Águia)", "descricao": "Estado emocional e psicológico do desaparecido."},
+        {"numero": 2, "titulo": "Leão", "descricao": "Quem está com o desaparecido."},
+        {"numero": 3, "titulo": "Touro", "descricao": "Localização física (parado ou em movimento)."},
+        {"numero": 4, "titulo": "Aquário (Anjo)", "descricao": "Para onde planejam ir."},
+        {"numero": 5, "titulo": "Carta Central (?)", "descricao": "Representa a própria pessoa/animal."},
+        {"numero": 6, "titulo": "Conselho (0)", "descricao": "Corta a central: orientação sobre a busca."}
+      ]
+    },
+    {
+      "id": "tarot-crise-meia-idade",
+      "nome": "Crise da Meia-Idade (4 Cartas)",
+      "deck": "tarot",
+      "numCartas": 4,
+      "categoria": "Autoconhecimento",
+      "fonte": "Tarot Healing",
+      "descricao": "Reflexão amorosa sobre amadurecimento e autoaceitação.",
+      "posicoes": [
+        {"numero": 1, "titulo": "O que encarar", "descricao": "O que preciso encarar em relação a ficar mais velha?"},
+        {"numero": 2, "titulo": "Diálogo interno", "descricao": "Qual é meu diálogo interno neste momento?"},
+        {"numero": 3, "titulo": "Apreciar", "descricao": "O que posso apreciar sobre mim mesma agora?"},
+        {"numero": 4, "titulo": "Ações de aceitação", "descricao": "Ações para aceitar a mim mesma agora."}
+      ]
+    }
+  ],
+  "praticasRapidasTarot": [
+    {"titulo": "Propósito de Vida", "instrucao": "Embaralhe. A 13ª carta de cima para baixo é a mensagem que você precisa escutar agora."},
+    {"titulo": "Propósito de Vida 2", "instrucao": "Embaralhe. Procure o Ás de Paus: a carta abaixo mostra como dar o primeiro passo; a de cima, em que focar."},
+    {"titulo": "Auto Cura", "instrucao": "Embaralhe. Procure O Sol: acima está o que você precisa curar dentro de si; abaixo, como começar o processo."},
+    {"titulo": "Trazer Dinheiro", "instrucao": "Embaralhe. A 1ª, 5ª, 10ª, 20ª e 50ª cartas de baixo para cima mostram como atrair prosperidade."},
+    {"titulo": "Orientação Espiritual", "instrucao": "Embaralhe. Vá até A Sacerdotisa: as cartas acima e abaixo revelam o que seu espírito precisa agora."},
+    {"titulo": "Sentir-se Preso", "instrucao": "Embaralhe. Procure A Morte: a carta em cima mostra como sair; a de baixo, o que lhe aprisiona."},
+    {"titulo": "Conflito com Alguém", "instrucao": "Embaralhe. Vá até o 5 de Paus: as cartas acima e abaixo revelam a solução."},
+    {"titulo": "Indecisão", "instrucao": "Embaralhe. Procure o 2 de Espadas: as cartas acima e abaixo revelam as escolhas."},
+    {"titulo": "Indecisão entre Duas Escolhas", "instrucao": "Embaralhe. Procure A Justiça: abaixo revela onde a 1ª escolha leva; acima, a 2ª."},
+    {"titulo": "Aflição em uma Situação", "instrucao": "Embaralhe. Procure O Louco: as cartas acima e abaixo aconselham como resolver."},
+    {"titulo": "Mudanças de Vida", "instrucao": "Embaralhe. Vá até O Mundo: acima e abaixo aconselham o que precisa para este novo ciclo."},
+    {"titulo": "Conflitos Românticos", "instrucao": "Embaralhe. Vá até Os Enamorados: as cartas acima e abaixo mostram os conflitos."},
+    {"titulo": "Abandonar a Tristeza", "instrucao": "Embaralhe. As cartas entre A Lua e O Sol indicam os passos que você deve tomar."},
+    {"titulo": "Emoções Drenadas", "instrucao": "Embaralhe. Vá até o Ás de Copas: a carta atrás revela o que drena; a acima, como neutralizar."},
+    {"titulo": "Escassez", "instrucao": "Embaralhe. Vá até o 5 de Ouros: acima mostra como ter fluidez de abundância; atrás, a causa da escassez."},
+    {"titulo": "Pense em um Desejo", "instrucao": "Embaralhe e divida o monte nas duas mãos. Vire ambas: à esquerda, o que bloqueia; à direita, o que ajuda."}
+  ],
+  "mesaRealGuia": {
+    "titulo": "Mesa Real (Grand Tableau) – Guia Completo",
+    "duracao": "Em média de 3 a 6 meses (evite refazer em menos de 3 meses).",
+    "cantos": [
+      {"posicao": "Carta A (1ª carta – canto sup. esquerdo)", "significado": "A tônica do jogo: a energia que reina no momento e a razão da consulta."},
+      {"posicao": "Cartas B (outras 3 pontas)", "significado": "Apoiam e complementam a tônica do jogo (visão inicial)."}
+    ],
+    "posicoesConsulente": [
+      {"posicao": "1ª Linha", "significado": "Domínio da própria vida, no comando das situações."},
+      {"posicao": "1ª Coluna", "significado": "Foco no futuro, projetos e metas; o passado importa pouco."},
+      {"posicao": "Última Linha", "significado": "Carregando todo o peso nos ombros; cansaço e preocupações."},
+      {"posicao": "Última Coluna", "significado": "Coisas mal resolvidas no passado; dificuldade em olhar para o futuro."}
+    ],
+    "linhasTempo": [
+      {"direcao": "Esquerda", "significado": "Passado"},
+      {"direcao": "Coluna do consulente", "significado": "Presente"},
+      {"direcao": "Direita", "significado": "Futuro"}
+    ],
+    "cruzamentos4x8": [
+      "Jogada 1: (1 + 36) / (2 + 35)",
+      "Jogada 2: (3 + 34) / (4 + 33)",
+      "Jogada 3: (5 + 32) / (6 + 31)",
+      "Jogada 4: (7 + 30) / (8 + 29)",
+      "Jogada 5: (9 + 28) / (10 + 27)",
+      "Jogada 6: (11 + 26) / (12 + 25)",
+      "Jogada 7: (13 + 24) / (14 + 23)",
+      "Jogada 8: (15 + 22) / (16 + 21)",
+      "Jogada 9: (17 + 20) / (18 + 19)"
+    ],
+    "etapasLeitura": [
+      "1. Conheça os fundamentos do Baralho Cigano.",
+      "2. Encontre um local tranquilo e sem interrupções.",
+      "3. Conecte-se consigo ou com o consulente (respirar, acolher).",
+      "4. Concentre-se em perguntas claras e objetivas.",
+      "5. Embaralhe com atenção e calma.",
+      "6. Escolha o método de tiragem adequado.",
+      "7. Vire as cartas conforme a ordem do método.",
+      "8. Examine as cartas, polaridades e posições.",
+      "9. Combine significados + posição + pergunta + intuição.",
+      "10. Registre no Diário de Estudos para acompanhar sua evolução."
+    ],
+    "ritualEncerramento": [
+      "Agradeça às cartas pelas mensagens e orientações.",
+      "Guarde o baralho com cuidado e respeito.",
+      "Limpe o espaço físico (ex: incenso) para equilibrar a energia.",
+      "Medite sobre os aprendizados antes de retomar a rotina."
+    ]
+  },
+  "referencialCasas": [
+    {"casa": 1, "nome": "A Personalidade", "formula": "Dia do nascimento (1–22 direto; 23–31 reduzido)"},
+    {"casa": 2, "nome": "A Busca", "formula": "Mês do nascimento (1–12)"},
+    {"casa": 3, "nome": "O Pensamento", "formula": "Soma dos dígitos do ano de nascimento (base 22)"},
+    {"casa": 4, "nome": "A Ação (Missão)", "formula": "Dia + Mês + Ano (redução apenas no final, base 22)"},
+    {"casa": 5, "nome": "Passagem Obrigatória", "formula": "Casa 1 + Casa 2 + Casa 3 + Casa 4 (base 22)"},
+    {"casa": 6, "nome": "Os Recursos", "formula": "Casa 1 + Casa 2 (base 22)"},
+    {"casa": 7, "nome": "Os Desafios", "formula": "|Casa 2 − Casa 3| (se 0 = O Louco)"},
+    {"casa": 8, "nome": "Transformação (O Meteoro)", "formula": "Casa 6 + Ano Universal (base 9, mantendo 11 e 22)"},
+    {"casa": 9, "nome": "Si Mesmo (Êxito)", "formula": "Casa 6 + Casa 7 (base 22)"},
+    {"casa": 10, "titulo": "", "nome": "Fracassos e Experiências", "formula": "|22 − Casa 9| (se Casa 9 = 22, mantém 22)"},
+    {"casa": 11, "nome": "Memórias Antigas", "formula": "Hemisfério Sul: Casa 7 + Casa 3 + Casa 10 (base 22)"},
+    {"casa": 12, "nome": "Valor de Transmissão", "formula": "Hemisfério Norte: Casa 6 + Casa 2 + Casa 4 (base 22)"},
+    {"casa": 13, "nome": "Coração do Brasão", "formula": "(C9+C2+C5+C4) + (C11+C3+C5+C1+C12) (base 22)"}
+  ],
+  "cartasInvertidas": {
+    "fonte": "The Light Seer's Tarot (Chris-Anne)",
+    "modos": [
+      {"titulo": "Traços de Sombra", "texto": "Representam aspectos sombrios ou negativos da energia da carta (ex: poder de manifestação do Mago virando manipulação)."},
+      {"titulo": "Oposto do Direito", "texto": "Leitura invertida como o polo contrário do significado original."},
+      {"titulo": "Energia Bloqueada / Estagnada", "texto": "Indica bloqueios e oportunidades importantes de cura. Muitas inversões em uma mesma leitura sinalizam estagnação ou resistência."}
+    ]
+  }
+}

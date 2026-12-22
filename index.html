@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f0c1b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Tarot & Cigano" />
+  <title>Oráculo de Estudo — Tarot &amp; Baralho Cigano</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <span class="brand-glyph" aria-hidden="true">☾✦</span>
+        <div>
+          <h1 class="brand-title">Oráculo de Estudo</h1>
+          <p class="brand-subtitle" id="header-subtitle">Tarot &amp; Baralho Cigano</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btn-global-search" aria-label="Buscar em todo o app" title="Buscar">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn" id="btn-theme-toggle" aria-label="Alternar tema" title="Alternar tema">
+          <span id="theme-icon">☀</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main scrollable view -->
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Abrindo os Arcanos &amp; o Baralho Cigano…</p>
+      </div>
+    </main>
+
+    <!-- Bottom Tab Navigation -->
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <button class="nav-item active" data-tab="inicio" aria-current="page">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+        <span>Início</span>
+      </button>
+      <button class="nav-item" data-tab="tarot">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><circle cx="12" cy="10" r="2.6"/><path d="M12 5.2v1M12 13.8v1M7.8 17.5h8.4"/></svg>
+        <span>Tarot</span>
+      </button>
+      <button class="nav-item" data-tab="cigano">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="11.5" height="16" rx="2"/><path d="M15 6.5l4.2 1.2a2 2 0 0 1 1.4 2.5L17.5 19a2 2 0 0 1-2.4 1.4"/><path d="M9.2 9.5l1.3 2.7-1.3 2.7-1.3-2.7z"/></svg>
+        <span>Cigano</span>
+      </button>
+      <button class="nav-item" data-tab="pratica">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.6L20 10.8l-5.8 2.2L12 18.6l-2.2-5.6L4 10.8l5.8-2.2z"/><circle cx="19" cy="5" r="1"/><circle cx="5" cy="19" r="1"/></svg>
+        <span>Prática</span>
+      </button>
+      <button class="nav-item" data-tab="diario">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6M9 11h4"/></svg>
+        <span>Diário</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Card Detail Sheet / Modal -->
+  <div id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet">
+      <div class="modal-grabber" aria-hidden="true"></div>
+      <div class="modal-header">
+        <div id="modal-header-info"></div>
+        <div class="modal-header-actions">
+          <button class="icon-btn" id="btn-modal-fav" aria-label="Favoritar">☆</button>
+          <button class="icon-btn" id="btn-modal-close" aria-label="Fechar">✕</button>
+        </div>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Global Search Overlay -->
+  <div id="search-overlay" class="search-overlay hidden" role="dialog" aria-modal="true" aria-label="Busca global">
+    <div class="search-panel">
+      <div class="search-bar-row">
+        <input id="global-search-input" type="search" placeholder="Buscar carta, orixá, combinação, tiragem, símbolo…" autocomplete="off" />
+        <button class="icon-btn" id="btn-search-close" aria-label="Fechar busca">✕</button>
+      </div>
+      <div id="global-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+  <script type="module" src="native-app.js"></script>
+</body>
+</html>

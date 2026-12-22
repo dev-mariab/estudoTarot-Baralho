@@ -1,0 +1,4458 @@
+{
+  "matriz": {
+    "1-2": "uma boa notícia, um rapaz de sorte",
+    "1-3": "notícias sobre viagens, mensagem de longe",
+    "1-4": "um visitante para a Casa",
+    "1-5": "notícias relacionadas com a saúde",
+    "1-6": "uma mensagem confusa",
+    "1-7": "notícias de uma mulher, notícias difícil",
+    "1-8": "notícias negativas, notícias sobre um final",
+    "1-9": "um convite for recebido, feliz notícia",
+    "1-10": "notícia repentina, acidente, cirurgia",
+    "1-11": "a mediação, a notícia vai trazer brigas",
+    "1-12": "fofocas, notícias sobre o telefone",
+    "1-13": "o anúncio do nascimento, jovem rapaz",
+    "1-14": "falsa mensagem, notícias emprego",
+    "1-15": "de notícias financeiras",
+    "1-16": "esperança, mensagem de inspiração",
+    "1-17": "a notícia da mudança",
+    "1-18": "notícias de um amigo",
+    "1-19": "notícias de autoridades, um jovem Solitário",
+    "1-20": "notícias sobre o evento, novas pessoas",
+    "1-21": "notícias sobre os obstáculos",
+    "1-22": "notícias sobre uma decisão",
+    "1-23": "a mensagem preocupante",
+    "1-24": "mensagem de amor, namorico",
+    "1-25": "proposta de Casamento, novo contrato",
+    "1-26": "notícias segredo, descoberta",
+    "1-27": "documentos, correio, pacotes",
+    "1-28": "um novo homem, a notícia de um homem",
+    "1-29": "a nova mulher, a notícia de uma mulher",
+    "1-30": "a notícia de resto, um homem mais velho",
+    "1-31": "notícias de sucesso, a notícia da conquista",
+    "1-32": "a notícia emocional, um jovem romântico",
+    "1-33": "notícia certamente virá, a notícia do sucesso",
+    "1-34": "notícias de negócios, homem de negócios",
+    "1-35": "notícias relacionadas com o trabalho",
+    "1-36": "notícia fatídica, notícia preocupante",
+    "2-1": "uma boa notícia, atleta sorte",
+    "2-3": "viagem sorte",
+    "2-4": "família de sorte, Casa próspera",
+    "2-5": "recuperar de uma doença",
+    "2-6": "sorte é incerto, procrastinação, preguiça",
+    "2-7": "oportunista, mulher jogo, mulher de sorte",
+    "2-8": "sorte acabou, situação de risco",
+    "2-9": "resultado positivo, felicidade",
+    "2-10": "sorte repentina, a decisão de sorte",
+    "2-11": "ação sorte, sucesso atlético, vencedor",
+    "2-12": "boas discussões, telefonema feliz",
+    "2-13": "criança feliz, novo começo feliz",
+    "2-14": "oportunidade de trabalho, a sorte é passageira",
+    "2-15": "sucesso financeiro, a sorte do jogo",
+    "2-16": "boa sorte, sincronia positiva, sucesso",
+    "2-17": "mudança positiva, as melhorias",
+    "2-18": "amizade positiva, a ajuda de um amigo",
+    "2-19": "cassino, sorte com as autoridades públicas",
+    "2-20": "jogos, ganhos, se divertindo em um evento social",
+    "2-21": "sorte está bloqueada",
+    "2-22": "várias ofertas, avanço, decisão sorte",
+    "2-23": "sorte é perdida, a perda de jogo",
+    "2-24": "sorte no amor",
+    "2-25": "contrato de sorte, relacionamento sorte",
+    "2-26": "estudos vão bem, descoberta",
+    "2-27": "notícias positivas, bilhete de loteria",
+    "2-28": "homem de sorte, otimista",
+    "2-29": "mulher de sorte, otimista",
+    "2-30": "sucesso do negócio, aposentadoria sorte",
+    "2-31": "sucesso de noite, sorte",
+    "2-32": "valorização",
+    "2-33": "o sucesso, muita sorte",
+    "2-34": "o crescimento dos negócios, aumento financeiro",
+    "2-35": "sorte no trabalho, prosperidade à longo prazo",
+    "2-36": "final positivo, bênçãos",
+    "3-1": "mensagem de longe, sobre a viagem",
+    "3-2": "viagem sorte, jogos viagem",
+    "3-4": "viagem de volta para Casa, emigração / imigração",
+    "3-5": "longa viagem, doença do mar",
+    "3-6": "incerta viagem",
+    "3-7": "viagem com mulher, os problemas com viagem",
+    "3-8": "viagem é cancelada",
+    "3-9": "feliz jornada",
+    "3-10": "súbita viagem, acidente",
+    "3-11": "viagem conturbada, uma viagem muito ativa",
+    "3-12": "discussões sobre uma viagem",
+    "3-13": "novo começo em uma viagem, novo começo",
+    "3-14": "viagem de negócios",
+    "3-15": "o investimento estrangeiro, sucesso",
+    "3-16": "sonho de férias, viagem promissora",
+    "3-17": "mudança de residência, uma",
+    "3-18": "viajando com um amigo",
+    "3-19": "a viajar sozinho, viagens estrangeiro",
+    "3-20": "viajar para um evento, viagem internacional",
+    "3-21": "viagem está atrasada ou adiada, uma",
+    "3-22": "duas viagens, decisão sobre uma viagem",
+    "3-23": "viagem estressante, viagem é cancelada",
+    "3-24": "Lua de mel, viajando com um amor",
+    "3-25": "Lua de mel, Casamento exterior",
+    "3-26": "jornada educacional, viagem secreta, passaporte",
+    "3-27": "notícias de muito longe, de avião / trem /",
+    "3-28": "estrangeiro, viajante",
+    "3-29": "estrangeiro, viajante",
+    "3-30": "mais antigo homem estrangeiro, cruzeiro sênior",
+    "3-31": "férias de verão, viagem bem sucedida",
+    "3-32": "viajar à noite, viagem romântica",
+    "3-33": "importante viagem, viagem vai certamente",
+    "3-34": "viagem de pesca, o dinheiro chegar",
+    "3-35": "longa viagem, chegar ao seu destino, cruzeiro",
+    "3-36": "viagem destinada, a peregrinação",
+    "4-1": "notícias sobre uma Casa, um visitante",
+    "4-2": "sorte em Casa, Casa positivo",
+    "4-3": "mudança de residência, uma Casa de viagem",
+    "4-5": "Casa perto de árvores, Casa precisa de reparos",
+    "4-6": "a incerteza sobre uma Casa, problemas em Casa",
+    "4-7": "problemas em Casa",
+    "4-8": "a morte da família",
+    "4-9": "Casa feliz, festa em uma Casa",
+    "4-10": "a venda de uma Casa, a separação",
+    "4-11": "a violência doméstica, os argumentos",
+    "4-12": "problemas em Casa, ou romance em casa",
+    "4-13": "nova Casa, família com crianças",
+    "4-14": "tenha cuidado de comprar uma Casa, roubo",
+    "4-15": "investimento imobiliário, a compra de uma Casa",
+    "4-16": "Casa de sonho, Casa sorte",
+    "4-17": "mudança de residência, remodelação",
+    "4-18": "vizinhos, inquilinos",
+    "4-19": "edifício de apartamento, Casa grande",
+    "4-20": "Casa com um jardim, grande família, hotel",
+    "4-21": "os problemas de compra de uma Casa",
+    "4-22": "Decisão sobre uma Casa",
+    "4-23": "a perda de uma Casa, Casa com vida estressante",
+    "4-24": "família amorosa, linda Casa",
+    "4-25": "contrato imobiliário",
+    "4-26": "segredo sobre uma Casa ou família",
+    "4-27": "título de propriedade, contrato imobiliário",
+    "4-28": "dono da Casa, proprietário, homem estável",
+    "4-29": "dona da Casa, proprietário, corretor de imóveis",
+    "4-30": "antiga Casa",
+    "4-31": "o sucesso em Casa",
+    "4-32": "Casa de sonho, Casa populares",
+    "4-33": "Casa importante, Casa nova, o sucesso em Casa",
+    "4-34": "sucesso financeiro em Casa, Casa perto da água",
+    "4-35": "a segurança a longo prazo",
+    "4-36": "igreja, propriedade angustiado",
+    "5-1": "relacionadas com a saúde, um jovem doente",
+    "5-2": "a recuperação da doença",
+    "5-3": "o reparo do carro, ambulância, jornada espiritual",
+    "5-4": "Casa precisando de reparos, saúde estável",
+    "5-6": "a incerteza sobre uma doença, confusão mental",
+    "5-7": "médica, enfermeira, mulher doente",
+    "5-8": "depressão, doença grave",
+    "5-9": "a natureza, boa saúde",
+    "5-10": "cirurgia",
+    "5-11": "dor, exercício, doença de longa duração",
+    "5-12": "floresta, saúde ou espirituais conversas",
+    "5-13": "criança, novo começo na saúde",
+    "5-14": "trabalhador de saúde, diagnóstico errôneo",
+    "5-15": "dieta, obesidade, distúrbio alimentar, doença caro",
+    "5-16": "estar na natureza, à noite, tratamento médico",
+    "5-17": "recuperação",
+    "5-18": "médico, alma gêmea, Cachorro doente",
+    "5-19": "hospital, consultório médico",
+    "5-20": "jardim, hospital, spa",
+    "5-21": "fadiga, doença ligada a bloqueios",
+    "5-22": "uma mudança de vida decisão",
+    "5-23": "o estresse, doença, deterioração da saúde",
+    "5-24": "problemas de coração",
+    "5-25": "conexão espiritual, a vida longa parceria",
+    "5-26": "exame de saúde, problema de saúde",
+    "5-27": "prescrição, resultados de laboratório",
+    "5-28": "o homem doente, curador",
+    "5-29": "mulher doente, curandeiro",
+    "5-30": "doença sexual, problemas de saúde",
+    "5-31": "a grande saúde, energético",
+    "5-32": "depressão, saúde mental / emocional",
+    "5-33": "a recuperação, o destino",
+    "5-34": "um aumento no dinheiro",
+    "5-35": "a saúde estável",
+    "5-36": "o sofrimento, depressão",
+    "6-1": "confundindo mensagem, prejuízo",
+    "6-2": "incerto, decepção",
+    "6-3": "viagens incertas",
+    "6-4": "confusão sobre uma Casa, Casa desconfortável",
+    "6-5": "problemas de saúde, a doença mental",
+    "6-7": "problemas, complicações para a mulher",
+    "6-8": "clareza, algo está acontecendo",
+    "6-9": "a felicidade incerta",
+    "6-10": "confusão, decisão irracional, problemas cirurgia",
+    "6-11": "abuso, aborrecimento, argumentos",
+    "6-12": "telefonema chato, mentiras",
+    "6-13": "problemas com uma criança",
+    "6-14": "intrigas, falsidade ideológica, mentiras",
+    "6-15": "problemas com um chefe, oficial, ou figura",
+    "6-16": "procrastinar, droga / abuso de álcool",
+    "6-17": "jogada arriscada, um homem está mudando",
+    "6-18": "incerta amizade, o julgamento nublado",
+    "6-19": "problemas com as autoridades, em um hospital",
+    "6-20": "bêbado, inseguro, desconfortável em público",
+    "6-21": "os obstáculos, a falha",
+    "6-22": "indecisão, pisar com cuidado",
+    "6-23": "dúvidas, as coisas vão melhorar em breve",
+    "6-24": "apaixonado / ansiando por alguém",
+    "6-25": "problemas com um contrato ou a relação",
+    "6-26": "segredos incertos",
+    "6-27": "problemas com a mensagem",
+    "6-28": "com homem, o homem instável, 2 homens",
+    "6-29": "mulher enganosa, mulher instável",
+    "6-30": "a vida sexual insatisfatória, um caso",
+    "6-31": "as coisas vão melhorar",
+    "6-32": "alterações de humor, depressão",
+    "6-33": "o sucesso adiado",
+    "6-34": "a dívida, a incerteza sobre finanças",
+    "6-35": "objetivos incertos",
+    "6-36": "ansiedade, desespero, estresse",
+    "7-1": "ajuda, notícias de uma mulher",
+    "7-2": "mulher de sorte, reparação, boa oportunidade",
+    "7-3": "problemas com a viagem",
+    "7-4": "problemas em Casa, problemas de encanamento",
+    "7-5": "mulher doente, médico do sexo feminino",
+    "7-6": "confusão, nenhuma Solução",
+    "7-8": "fim de problemas, terminando por uma mulher",
+    "7-9": "duas mulheres, mulher feliz, resolução positiva",
+    "7-10": "a cirurgia, a recuperação, o ataque de uma mulher",
+    "7-11": "brigas, abuso, ferimento, a promiscuidade",
+    "7-12": "chamada de uma mulher, calúnia",
+    "7-13": "filho problemático, mulher com uma criança",
+    "7-14": "mentiras, rival do sexo feminino",
+    "7-15": "mulher de negócios, problemas financeiros",
+    "7-16": "mulher psíquica, desafiando projeto",
+    "7-17": "a mudança difícil, desvio",
+    "7-18": "mulher amigável",
+    "7-19": "ação judicial, executiva, mulher independente",
+    "7-20": "mulher aos olhos do público, má conexão social",
+    "7-21": "problemas irão durar por um tempo",
+    "7-22": "a incerteza, fugindo, se escondendo",
+    "7-23": "as coisas pioram, ansiedade mental",
+    "7-24": "rival do sexo feminino, a ex-namorada",
+    "7-25": "mulher comprometida, compromisso",
+    "7-26": "segredo desagradável, amante secreto",
+    "7-27": "mensagem de uma mulher, uma má notícia",
+    "7-28": "trapaceiro, homem com uma amante",
+    "7-29": "mulher com cabelo curto e escuro; trapaceiro",
+    "7-30": "a relação sexual",
+    "7-31": "mulher de sucesso, resolver problemas, mas é caro",
+    "7-32": "ilusão, engano, mulher populares",
+    "7-33": "sorte, sucesso para uma Solução mulher",
+    "7-34": "negócios ou problemas financeiros",
+    "7-35": "a insegurança",
+    "7-36": "sobrecarregado mulher, abuso",
+    "8-1": "novos começos, renascimento",
+    "8-2": "algo de bom vem de um fim, segunda chance",
+    "8-3": "em movimento, a emigração",
+    "8-4": "remodelação, mudança de residência",
+    "8-5": "doença, fragilidade",
+    "8-6": "doença mental, depressão",
+    "8-7": "grandes problemas, o médico",
+    "8-9": "recuperação, funeral",
+    "8-10": "acidente, sacrifício",
+    "8-11": "a violência, a destruição, ataque físico",
+    "8-12": "triste conversa, avançando",
+    "8-13": "criança destrutiva, criança doente",
+    "8-14": "perda de emprego, fim das mentiras",
+    "8-15": "herança, recuperação financeira, mãe doente",
+    "8-16": "a transformação positiva",
+    "8-17": "variação negativa, nenhuma mudança",
+    "8-18": "a amizade evolui, amigo precisa de ajuda",
+    "8-19": "falha com as autoridades, a prisão",
+    "8-20": "o evento é cancelado, cemitério",
+    "8-21": "nada está acontecendo, o isolamento, preso",
+    "8-22": "indo em uma nova direção",
+    "8-23": "fim de preocupação, depressão",
+    "8-24": "dor de cabeça, dor",
+    "8-25": "fim de um relacionamento/ contrato",
+    "8-26": "segredo é revelado",
+    "8-27": "a mensagem negativa, o cancelamento",
+    "8-28": "o homem doente, homem deprimido",
+    "8-29": "mulher negativo, mulher doente",
+    "8-30": "não vida sexual, idade avançada",
+    "8-31": "no final, não haverá sucesso",
+    "8-32": "emoções negativas",
+    "8-33": "as coisas vão melhorar, fim necessário",
+    "8-34": "perda de dinheiro, funeral",
+    "8-35": "fim de segurança, desejando",
+    "8-36": "dor, tristeza, sofrimento",
+    "9-2": "convite alegre, boa sorte",
+    "9-3": "ótimas férias, cruzeiro",
+    "9-4": "partido, celebração, linda Casa",
+    "9-5": "boa saúde, natureza",
+    "9-6": "convite claro, o devaneio, a preguiça",
+    "9-7": "duas mulheres, o ciúme",
+    "9-8": "decepção, encontro desagradável",
+    "9-10": "boa decisão, a cirurgia positiva",
+    "9-11": "noite de diversão, conversas felizes",
+    "9-12": "dois convites, diversão conversa",
+    "9-13": "encantador criança, festa infantil",
+    "9-14": "falsidade no trabalho",
+    "9-15": "finanças positivas",
+    "9-16": "conquistas, esperanças e sonhos",
+    "9-17": "a mudança positiva",
+    "9-18": "bom amigo, bom empresa",
+    "9-19": "memorial, alta sociedade",
+    "9-20": "parque, natureza, flores",
+    "9-21": "caminhadas, a felicidade vem devagar",
+    "9-22": "caminhada na natureza, as oportunidades",
+    "9-23": "a felicidade é curta, antecipação",
+    "9-24": "amor, noivado",
+    "9-25": "o Casamento feliz, bom contrato, proposta",
+    "9-26": "bons estudos, aprendendo algo agradável",
+    "9-27": "convite, feliz notícia",
+    "9-28": "homem encantador",
+    "9-29": "senhora encantadora",
+    "9-30": "a paz, a harmonia, contentamento",
+    "9-31": "grande sucesso, celebração",
+    "9-32": "mostra de arte, data agradável, satisfação",
+    "9-33": "grande sucesso, muito atraente",
+    "9-34": "presente em dinheiro, convite caros",
+    "9-35": "a felicidade a longo prazo, atingir metas",
+    "9-36": "a felicidade está destinado, a caridade",
+    "10-1": "a corte para permitir coisas novas a entrar",
+    "10-2": "decisão de sorte, sorte repentina",
+    "10-3": "viagem é cancelada, a emigração",
+    "10-4": "venda de Casa, dificuldades em Casa ou na família",
+    "10-5": "cirurgia, extração",
+    "10-6": "a incerteza, indecisão",
+    "10-7": "ataque, cirurgiã",
+    "10-8": "a rescisão, ponto final",
+    "10-9": "resultado positivo",
+    "10-11": "violência, ataque, arma, artes marciais",
+    "10-12": "argumento, gritando",
+    "10-13": "o aborto",
+    "10-14": "perda de emprego",
+    "10-15": "decisão financeira, a cirurgia para perda de peso",
+    "10-16": "a mudança do destino",
+    "10-17": "a mudança de início, mudança de residência",
+    "10-18": "fim de amizade, cirurgia de animal",
+    "10-19": "ensaio, sala do tribunal",
+    "10-20": "jardinagem, má companhia",
+    "10-21": "operação lenta, blocos de acabar",
+    "10-22": "decisão rápida, a separação",
+    "10-23": "emocional avaria / física, fim da preocupação",
+    "10-24": "desgosto, amor rompido, cirurgia cardíaca",
+    "10-25": "contrato termina, o relacionamento acabar",
+    "10-26": "segredo é revelado",
+    "10-27": "o cancelamento, o aviso prévio",
+    "10-28": "o homem decisivo, o líder",
+    "10-29": "mulher decisivo, cirurgião",
+    "10-30": "agressão sexual, cicatrização",
+    "10-31": "o sucesso, energia elétrica",
+    "10-32": "a instabilidade emocional, liberação de emoções",
+    "10-33": "decisão importante, necessária decisão",
+    "10-34": "decisão de negócios, impacta decisão finanças",
+    "10-35": "a decisão definitiva, a decisão traz segurança",
+    "10-36": "lesão, sacrifício, dor súbita",
+    "11-1": "incomodando notícias, feedback",
+    "11-2": "o jogo em um evento esportivo",
+    "11-3": "viagem conturbada, exploração",
+    "11-4": "a violência doméstica, os argumentos da família",
+    "11-5": "problemas de saúde difíceis",
+    "11-6": "não há certeza para onde ir, confusos",
+    "11-7": "encrenqueiro, quebrar-se de uma mulher, perigo",
+    "11-8": "destruição, luta",
+    "11-9": "a atividade física agradável, dança",
+    "11-10": "acidente, problemas, cancelamento",
+    "11-12": "argumentos, debate, muitas conversas",
+    "11-13": "novo começo problemático",
+    "11-14": "militar, atleta, problemas no trabalho",
+    "11-15": "atleta, construtor de corpo",
+    "11-16": "competição bem sucedida",
+    "11-17": "a mudança rápida, mudança problemático",
+    "11-18": "treinador, problemas com um amigo",
+    "11-19": "problemas com as autoridades, fortaleza",
+    "11-20": "evento esportivo público, estádio",
+    "11-21": "limitações, algo que não vai pra frente",
+    "11-22": "não sabe para onde ir, várias decisões",
+    "11-23": "a atividade física estressante, exaustão",
+    "11-24": "relação apaixonada, o conflito no amor",
+    "11-25": "problemas de relacionamento, abuso",
+    "11-26": "competição acadêmica",
+    "11-27": "ameaça, contrato assinado",
+    "11-28": "o homem fisicamente apto",
+    "11-29": "intenso, mulher sexy",
+    "11-30": "a atividade física diminui, artrite, cansaço",
+    "11-31": "carisma, vencendo",
+    "11-32": "obsessão, sedução sexual",
+    "11-33": "as medidas necessárias, discussões",
+    "11-34": "as discussões sobre dinheiro",
+    "11-35": "consistente, firme",
+    "11-36": "lições difíceis, desafios",
+    "12-1": "muitas mensagens, resposta, discussões",
+    "12-2": "conversas produtivas, telefonema sorte",
+    "12-3": "sobre uma viagem",
+    "12-4": "conversas sobre uma Casa, companheiros de",
+    "12-5": "conversas importantes, enfermeiros",
+    "12-6": "mal-entendido, conversa confusa",
+    "12-7": "fofocas, discussões difíceis",
+    "12-8": "romance que acabou, fim de fofoca",
+    "12-9": "a conversação feliz, data diversão",
+    "12-10": "divisões, difíceis negociações",
+    "12-11": "argumentos, desacordos",
+    "12-13": "dois filhos, gêmeos, irmãos",
+    "12-14": "mensagem desonesta",
+    "12-15": "conversas com uma figura chefe ou mãe",
+    "12-16": "prometendo telefonema",
+    "12-17": "conversas trazer a mudança",
+    "12-18": "conversando com amigos ou parentes",
+    "12-19": "discussões jurídicas",
+    "12-20": "convenções, seminários, discursos",
+    "12-21": "sem resposta",
+    "12-22": "sobre uma decisão, a separação",
+    "12-23": "o stress e a ansiedade, nada de discussões",
+    "12-24": "romances, fala sobre o amor",
+    "12-25": "acordo, vários contratos",
+    "12-26": "estudantes, professores, segredos",
+    "12-27": "meios de comunicação, muitas mensagens",
+    "12-28": "ele está traindo",
+    "12-29": "ela está traindo",
+    "12-30": "Casal de idosos, longas discussões",
+    "12-31": "entrevista bem sucedida, grande telefonema",
+    "12-32": "romance criativo",
+    "12-33": "uma boa comunicação, conexão promissor",
+    "12-34": "a indústria de vendas, dinheiro fugaz",
+    "12-35": "relação estável, reunião",
+    "12-36": "conversa difícil",
+    "13-1": "mensagem sobre uma criança, menino",
+    "13-2": "novo começo positivo, criança sorte",
+    "13-3": "curta viagem, nova viagem, novos negócios",
+    "13-4": "guarda, Casa nova, Casa pequena",
+    "13-5": "criança doente, fertilidade",
+    "13-6": "criança confusa, problemas com uma criança",
+    "13-7": "criança c/ problemas, mulher com uma criança",
+    "13-8": "aborto, o aborto, a criança doente",
+    "13-9": "criança feliz, presente para uma criança",
+    "13-10": "o aborto, a cirurgia, criança doente",
+    "13-11": "intimidação, novo começo problemático",
+    "13-12": "novas conversações, gêmeos, irmãos",
+    "13-14": "trabalhar com crianças, trabalho novo",
+    "13-15": "criança com excesso de peso, mãe e filho",
+    "13-16": "criança talentosa, estrela infantil",
+    "13-17": "gravidez, as novas alterações",
+    "13-18": "jovem amigo, amigo de infância",
+    "13-19": "a escola, bem-estar infantil, educação escritório",
+    "13-20": "creche, evento para crianças",
+    "13-21": "criança Solitária/ com bloqueios",
+    "13-22": "gêmeos, viagens curtas, novo caminho",
+    "13-23": "pequenas perdas, criança doente",
+    "13-24": "filho amoroso, novo amor, rival mais jovem",
+    "13-25": "novo contrato, a adoção",
+    "13-26": "a escola, uma criança tem um segredo",
+    "13-27": "o anúncio do nascimento, mensagem positiva",
+    "13-28": "homem imaturo, novo começo para homem",
+    "13-29": "mulher mais jovem do que ela, mulher imatura",
+    "13-30": "filho mais velho, mais velho do que aparência",
+    "13-31": "filho de sucesso, criança feliz",
+    "13-32": "criança criativo, novo começo é emocional",
+    "13-33": "importante novo começo, criança bem sucedida",
+    "13-34": "novos negócios, pequena quantidade de $",
+    "13-35": "trabalho com as crianças",
+    "13-36": "criança deprimida, difícil infância",
+    "14-1": "mensagem sobre um trabalho",
+    "14-2": "sorte no trabalho, promoção",
+    "14-3": "problemas com uma viagem",
+    "14-4": "problemas com uma Casa, alguém enganoso",
+    "14-5": "trabalhador da saúde, possível um diagnóstico",
+    "14-6": "funcionário desonesto, incerteza no trabalho",
+    "14-7": "mentiroso, decepção, perigo",
+    "14-8": "demitir, demissão, rescisão",
+    "14-9": "o trabalho na indústria da beleza",
+    "14-10": "demissão, rescisão, acidente de trabalho",
+    "14-11": "problemas causados pela desonestidade",
+    "14-12": "conversa desonesto, reunião de trabalho",
+    "14-13": "criança astuto, que trabalha com crianças",
+    "14-15": "problemas financeiros, astuto com dinheiro",
+    "14-16": "promoção, trabalho na indústria aeroespacial",
+    "14-17": "mudança de emprego, mudança com intrigas",
+    "14-18": "amigo desonesto",
+    "14-19": "funcionário do governo, segredos antigos",
+    "14-20": "trabalhar com o público, reunião de trabalho",
+    "14-21": "o desemprego, os problemas no trabalho",
+    "14-22": "decisão inteligente, perspicaz decisão",
+    "14-23": "perda de emprego, estresse no trabalho",
+    "14-24": "desonestidade em assuntos do coração",
+    "14-25": "negócios / relacionamento não é o que parece",
+    "14-26": "bibliotecário, contador, conspiração",
+    "14-27": "falsa mensagem, notícias emprego",
+    "14-28": "ruivo, o homem não confiável",
+    "14-29": "mulher inteligente, curta mulher, trapaceiro",
+    "14-30": "a carreira estabelecida, empregado mais velho",
+    "14-31": "sucesso não é tudo o que parece ser",
+    "14-32": "a desonestidade psíquica, emocional",
+    "14-33": "intriga, trabalho importante",
+    "14-34": "fraude financeira",
+    "14-35": "a desonestidade de longo prazo",
+    "14-36": "as mentiras são um fardo",
+    "15-1": "mensagem sobre o dinheiro",
+    "15-2": "prosperidade, boa sorte jogo",
+    "15-3": "viagem cara, o investimento internacional",
+    "15-4": "mediador imobiliário, a expansão Casa",
+    "15-5": "dieta saudável, nutrição",
+    "15-6": "incerteza financeira",
+    "15-7": "problemas financeiros, engano financeiro",
+    "15-8": "mãe / avó, perda financeira, doenças",
+    "15-9": "prosperidade, grande patrão",
+    "15-10": "decisão financeira, o dinheiro chegando ao fim",
+    "15-11": "problemas financeiros, discussões sobre dinheiro",
+    "15-12": "conversas com um chefe, as negociações",
+    "15-13": "criança com excesso de peso, novo começo",
+    "15-14": "mentiras financeiras, chefe desonesto",
+    "15-16": "melhoria financeira",
+    "15-17": "a mudança nas finanças, novo chefe",
+    "15-18": "chefe amigável",
+    "15-19": "tribunal, banco",
+    "15-20": "trabalhar fora",
+    "15-21": "blocos financeiros, a renda é adiada",
+    "15-22": "decisão financeira, múltiplas fontes de renda",
+    "15-23": "a perda financeira, preocupação financeira",
+    "15-24": "generoso com o dinheiro, ciúme no amor",
+    "15-25": "acordo financeiro, relacionamento pessoa poderosa",
+    "15-26": "segredo financeiro, homem desconhecido, auditoria",
+    "15-27": "fatura, notícias financeiras, cheque pelo correio",
+    "15-28": "homem poderoso, o homem acima do peso",
+    "15-29": "mãe, mulher e seu chefe, mulher poderosa",
+    "15-30": "pessoa mais velha com dinheiro, consultor",
+    "15-31": "o sucesso financeiro, a prosperidade",
+    "15-32": "o dinheiro de empreendimentos criativos",
+    "15-33": "o sucesso financeiro",
+    "15-34": "o negócio financeiro, um monte de dinheiro",
+    "15-35": "a estabilidade financeira, chefe de longo prazo",
+    "15-36": "encargos financeiros, doações",
+    "16-1": "uma grande notícia, inspiração, sonhos",
+    "16-2": "sucesso, boa sorte, felicidade",
+    "16-3": "sonho de férias, algo promissor vai acontecer",
+    "16-4": "Casa ideal, famosa Casa",
+    "16-5": "cura espiritual, o destino",
+    "16-6": "a incerteza, a confusão",
+    "16-7": "sexo, problemas para alcançar objetivos",
+    "16-8": "desistir, chegando ao fim",
+    "16-9": "celebridade, boa reputação, grande felicidade",
+    "16-10": "ação rápida, a implementação",
+    "16-11": "o sucesso, atleta",
+    "16-12": "orador público, conferência, contato",
+    "16-13": "filho famoso, novo começo bem sucedido",
+    "16-14": "idéia astúcia, promoção",
+    "16-15": "objetivos financeiros, idéias de investimento",
+    "16-17": "a mudança positiva, mudança de mente",
+    "16-18": "famoso amigo, amigo de sorte",
+    "16-19": "o sucesso com os funcionários, metas grandiosas",
+    "16-20": "evento público, partido",
+    "16-21": "progresso lento, os sonhos são bloqueados",
+    "16-22": "decisão importante, a decisão de sucesso",
+    "16-23": "o medo da fama, perda de respeito",
+    "16-24": "paixão, amor sorte",
+    "16-25": "assinatura do contrato, bom relacionamento",
+    "16-26": "sucesso nos estudos, trabalho, concursos",
+    "16-27": "recomendação, uma grande notícia",
+    "16-28": "homem bem sucedido, homem famoso",
+    "16-29": "mulher popular, mulher psíquica",
+    "16-30": "o sucesso com / para um homem mais velho",
+    "16-31": "grande vitória, honra",
+    "16-32": "honra, sucesso, fama, idéias criativas",
+    "16-33": "vencedor, prêmios, o sucesso",
+    "16-34": "o sucesso financeiro",
+    "16-35": "a fama de longo prazo, corredor da fama",
+    "16-36": "idéias espirituais, o destino",
+    "17-1": "A mudança traz nova pessoa em sua vida",
+    "17-2": "mudanças de sorte, boa jogada",
+    "17-3": "mudança de residência, planos mudam",
+    "17-4": "em movimento, renovação",
+    "17-5": "a melhoria da saúde, mudanças",
+    "17-6": "mudança incerto, falta de foco",
+    "17-7": "mudanças p/ mulher, mudança c/ problemas",
+    "17-8": "cancelado, sem alteração",
+    "17-9": "recordação, mudança positiva, melhorias",
+    "17-10": "mudança repentina, mudança permanente",
+    "17-11": "conversas trazem transformações",
+    "17-12": "a relação evolui, a mudança inquieta",
+    "17-13": "a gravidez, nascimento",
+    "17-14": "(relacionado a astúcia / intriga)",
+    "17-15": "aumento financeiro, novo chefe",
+    "17-16": "a fazer progressos, uma mudança positiva",
+    "17-18": "novo amigo(s)",
+    "17-19": "fim de Solidão, mudança de governo",
+    "17-20": "a mudança positiva",
+    "17-21": "progressos lentos",
+    "17-22": "mudança e decisão,caminhos separados",
+    "17-23": "a mudança estressante, desânimo",
+    "17-24": "mudanças nas relações positivas",
+    "17-25": "noivado, promessa, alterações contratuais",
+    "17-26": "segredo é revelado, a pesquisa",
+    "17-27": "a notícia da mudança",
+    "17-28": "o homem flexível",
+    "17-29": "a mudança para uma mulher",
+    "17-30": "homem mais velho provoca mudança",
+    "17-31": "a mudança positiva, sucesso, de alta energia",
+    "17-32": "a mudança bem sucedida",
+    "17-33": "uma mudança significativa",
+    "17-34": "a mudança financeira, a alteração rentável",
+    "17-35": "resultados a longo prazo, um bom progresso",
+    "17-36": "mudanças difíceis, alteração indesejada",
+    "18-1": "nova amizade",
+    "18-2": "amigo, amigo útil",
+    "18-3": "companheiro de viagem, visitas amigo",
+    "18-4": "animal de estimação, amigo da família, vizinho",
+    "18-5": "médico, enfermeiro, doente amigo",
+    "18-6": "amizade incerta, amigo indeciso",
+    "18-7": "amigo desonesto",
+    "18-8": "fim de amizade",
+    "18-9": "boa amizade, pessoas amigáveis",
+    "18-10": "alguém que você conhece tem um acidente",
+    "18-11": "argumentos com um amigo",
+    "18-12": "conversas, reuniões, socializar",
+    "18-13": "amigos da escola",
+    "18-14": "falso amigo, caçador",
+    "18-15": "conselheiro financeiro, poderoso amigo",
+    "18-16": "famoso amigo, amigo de sorte",
+    "18-17": "alterações de amizade",
+    "18-19": "amigo particular, amigo Solitário",
+    "18-20": "conhecimento social, amigo popular",
+    "18-21": "problemas de uma amizade, distância",
+    "18-22": "alguém que conhece enfrenta uma decisão",
+    "18-23": "a amizade estressante, a perda de um amigo",
+    "18-24": "a amizade se torna amor, amigo amoroso",
+    "18-25": "dedicação, compromisso, lealdade",
+    "18-26": "o amigo com um segredo",
+    "18-27": "mensagem de um amigo",
+    "18-28": "o homem cordial, companheiro",
+    "18-29": "Mulher Fiel, mulher de confiança",
+    "18-30": "velhos amigos, amigos com benefícios",
+    "18-31": "boa amizade, amigos fortes",
+    "18-32": "amigo criativo",
+    "18-33": "amigo importante, bom amigo",
+    "18-34": "parceiro de negócios, amigo financeiramente",
+    "18-35": "a amizade estável, a amizade de longo prazo",
+    "18-36": "amizade difícil, amigo apoia em tempos difíceis",
+    "19-1": "mensagens governamentais, correios",
+    "19-2": "oportunidade com as autoridades, escola sorte",
+    "19-3": "aeroporto, viagem de negócios",
+    "19-4": "Casa grande, edifício de apartamentos",
+    "19-5": "hospital, centro de meditação",
+    "19-6": "incerteza com as autoridades",
+    "19-7": "mulher independente",
+    "19-8": "cemitério, extremidades, Solidão",
+    "19-9": "festa de universidade, resultado legal positivo",
+    "19-10": "decisão legal, destruição",
+    "19-11": "pensamentos conturbados",
+    "19-12": "preocupações legais",
+    "19-13": "faculdade, universidade, agência de adoção",
+    "19-14": "funcionário da empresa, engano",
+    "19-15": "empresa financeira, bancária, finanças protegem",
+    "19-16": "a Solidão ao perseguir sonhos",
+    "19-17": "mudança de governo, a mudança segura",
+    "19-18": "proteger um amigo",
+    "19-20": "hospital, edifício público",
+    "19-21": "bloqueios de estradas do governo, a Solidão",
+    "19-22": "decisão Solitária, caminho Solitário",
+    "19-23": "perda corporativa, perda de universidade",
+    "19-24": "a relação Solitária, separação",
+    "19-25": "contrato com o governo",
+    "19-26": "professor, professor",
+    "19-27": "notar com autoridades",
+    "19-28": "homem alto, executivo",
+    "19-29": "mulher arrogante, mulher Solitária",
+    "19-30": "centro do idoso, senador",
+    "19-31": "sucesso com as autoridades públicas",
+    "19-32": "empresa criativa, proteção emocional",
+    "19-33": "o sucesso com as autoridades legais, proteção",
+    "19-34": "banco, centro de comércio",
+    "19-35": "porto, proteção a longo prazo",
+    "19-36": "problemas com as autoridades, igreja, templo",
+    "20-1": "encontrar alguém novo",
+    "20-2": "festa divertida, o sucesso da rede",
+    "20-3": "Navios de cruzeiro, partido em um Navios",
+    "20-4": "festa em Casa, visitas",
+    "20-5": "atividades com foco na saúde, hospital, spa",
+    "20-6": "perturbação pública, problemas com um evento",
+    "20-7": "encontrar uma mulher, perturbação",
+    "20-8": "destruição, evento cancelado",
+    "20-9": "evento feliz, boa reunião, popular",
+    "20-10": "decisão em grupo",
+    "20-11": "discussão pública, debate",
+    "20-12": "a fala, concerto, reunião pública",
+    "20-13": "evento com crianças, parque infantil",
+    "20-14": "colegas de trabalho, problemas em reunião",
+    "20-15": "fornecedor, loteria",
+    "20-16": "grupo de apoio, sucesso de público",
+    "20-17": "alterações públicas, o crescimento",
+    "20-18": "amigo popular, encontrar um amigo, reunião",
+    "20-19": "a sociedade, edifício público",
+    "20-21": "evento chato, reunião cancelada",
+    "20-22": "decisão pública, caminhadas",
+    "20-23": "evento preocupante, evento seja cancelado",
+    "20-24": "encontrar um amante, festa de noivado",
+    "20-25": "noivado, contrato público, Casamento",
+    "20-26": "escola, biblioteca, estudantes",
+    "20-27": "convite para um evento",
+    "20-28": "homem popular, homem público, jogador",
+    "20-29": "mulher em público, mulher Sociável, filantropo",
+    "20-30": "encontro com um homem mais velho",
+    "20-31": "o sucesso, a fama",
+    "20-32": "mostra de arte, celebridade",
+    "20-33": "o sucesso com o público, reunião importante",
+    "20-34": "banco, união",
+    "20-35": "a estabilidade",
+    "20-36": "a oração, o sepultamento, a terapia",
+    "21-1": "notícias chegam depois de atrasos",
+    "21-2": "problemas terminam bem",
+    "21-3": "viagem ocorre após atrasos",
+    "21-4": "a Solidão, a cabine",
+    "21-5": "problemas de saúde, doença prolongada",
+    "21-6": "perdido, procrastinação, confusão",
+    "21-7": "os principais problemas, a mulher é tarde",
+    "21-8": "os obstáculos acabam",
+    "21-9": "montanhas, alívio",
+    "21-10": "ação retardada",
+    "21-11": "a impaciência, argumentos de longo prazo",
+    "21-12": "telefonema muito aguardada",
+    "21-13": "criança Solitária, problemas em recomeçar",
+    "21-14": "licença de ausência, o desemprego",
+    "21-15": "restrições financeiras, dieta",
+    "21-16": "a falta de motivação, os sonhos bloqueados",
+    "21-17": "as coisas estão se movendo, reiniciando",
+    "21-18": "amigo Solteiro, a Solidão",
+    "21-19": "a prisão, restrições legais, o isolamento",
+    "21-20": "férias, reunião adiada",
+    "21-22": "decisão tardia, caminhadas, passeios",
+    "21-23": "problemas de acabar",
+    "21-24": "Solitário, coração frio",
+    "21-25": "a relação Solitária, dever",
+    "21-26": "estudos lentos",
+    "21-27": "notícias atrasadas, sem resposta",
+    "21-28": "o homem indiferente, o homem tem blocos",
+    "21-29": "mulher fria",
+    "21-30": "não vida sexual, isolamento, inverno",
+    "21-31": "o sucesso finalmente ocorre",
+    "21-32": "depressão, insensível",
+    "21-33": "os obstáculos são superados",
+    "21-34": "problemas financeiros, o dinheiro é tarde",
+    "21-35": "situações de longo prazo",
+    "21-36": "encargos, depressão",
+    "22-1": "uma mensagem que afeta uma decisão",
+    "22-2": "decisão de sorte, sorte caminho",
+    "22-3": "múltiplas opções de viagem, viagem de carro",
+    "22-4": "duas Casas, a decisão afeta a família",
+    "22-5": "a decisão sobre a saúde, a jornada cármica",
+    "22-6": "decisão incerta, nenhuma opção clara",
+    "22-7": "escolhas difíceis, problemas com uma decisão",
+    "22-8": "resultado negativo, final da estrada",
+    "22-9": "caminhada na natureza, resultado positivo",
+    "22-10": "a decisão final, decisão problemática, acidente",
+    "22-11": "decisão difícil, decisão com argumentos",
+    "22-12": "múltiplas decisões, discussões",
+    "22-13": "irmãos, a decisão traz um novo começo",
+    "22-14": "decisão relacionada ao trabalho",
+    "22-15": "decisão afeta as finanças",
+    "22-16": "resultado positivo, o líder",
+    "22-17": "a decisão traz mudança, progresso",
+    "22-18": "dois amigos, a decisão sobre um amigo",
+    "22-19": "decisão judicial, a decisão de ir sozinho",
+    "22-20": "a pé em um jardim, vários partidos",
+    "22-21": "adiada decisão, não houve resultados",
+    "22-23": "opções de estresse, cansaço, tensão",
+    "22-24": "parceiro, casal",
+    "22-25": "várias ofertas, acordo",
+    "22-26": "descoberta, dois livros",
+    "22-27": "várias letras, a notícia está a caminho",
+    "22-28": "o homem hesitante",
+    "22-29": "Mulher incerta, mulher instável",
+    "22-30": "a decisão traz paz",
+    "22-31": "resultado positivo, fazendo a escolha certa",
+    "22-32": "decisão emocional, decisão bem sucedida",
+    "22-33": "decisão importante, o destino",
+    "22-34": "múltiplos negócios, o comércio",
+    "22-35": "decisão com o trabalho, a confiança",
+    "22-36": "escolha difícil, o destino",
+    "23-1": "notícias incomodas",
+    "23-2": "excitação nervosa",
+    "23-3": "transporte problemas, o roubo do carro",
+    "23-4": "problema de pragas, fome em casa",
+    "23-5": "depressão, doença estressante",
+    "23-6": "suicida, depressão, perda de",
+    "23-7": "roubo com uma mulher, grandes problemas",
+    "23-8": "preocupações finais, o alívio, a exaustão",
+    "23-9": "antecipação, emoção",
+    "23-10": "a separação, decisão estressante",
+    "23-11": "argumentos estressantes",
+    "23-12": "conversas estressantes, energia nervosa",
+    "23-13": "criança hiper, melhorias",
+    "23-14": "trabalho estressante, perda de emprego",
+    "23-15": "a perda financeira, fazer dieta",
+    "23-16": "a pressão para atingir metas",
+    "23-17": "mudanças difíceis, alteração indesejada",
+    "23-18": "a amizade desgastante, amigo preocupado",
+    "23-19": "problemas com o governo ou lei",
+    "23-20": "evento estressante, cuidado com escolhas",
+    "23-21": "obstáculos de estresse, frustração",
+    "23-22": "escolhas incertas, decisão preocupante",
+    "23-24": "dor de cabeça, estresse emocional",
+    "23-25": "relacionamento rompido, relacionamento tenso",
+    "23-26": "segredo ruim revelado, estudos estressantes",
+    "23-27": "notícias estressantes, mensagem perdida",
+    "23-28": "o homem doente, homem deprimido",
+    "23-29": "mulher exausta",
+    "23-30": "fim de um caso, problemas de saúde",
+    "23-31": "a vitória vem depois de muito trabalho, sem energia",
+    "23-32": "o estresse emocional, temperamental, depressão",
+    "23-33": "melhorias, as coisas não são tão boas",
+    "23-34": "a perda financeira, problemas de negócios",
+    "23-35": "o desemprego, a situação difícil",
+    "23-36": "dor, perda, ansiedade",
+    "24-1": "novo amor, mensagem apaixonada",
+    "24-2": "sorte no amor",
+    "24-3": "de longa distância relacionamento, viagem romântica, Lua de mel",
+    "24-4": "família amorosa",
+    "24-5": "ligação cármica, problemas cardíacos",
+    "24-6": "o amor incerto, relacionamento desonesto",
+    "24-7": "caso, engano, mentiras, ciúmes",
+    "24-8": "dor de cabeça, fim de um relacionamento",
+    "24-9": "relacionamento feliz, o grande amor",
+    "24-10": "dor de cabeça, decisão na vida amorosa",
+    "24-11": "a paixão, o sexo",
+    "24-12": "Casal, conversas românticas",
+    "24-13": "o amor jovem, namorada do colégio",
+    "24-14": "desonesto, desonestidade emocional",
+    "24-15": "proteção, parceiro rico, ciúme, sócio arrogante",
+    "24-16": "amor positivo, homem / mulher dos sonhos",
+    "24-17": "evoluindo relacionamento",
+    "24-18": "o melhor amigo, amigos e romances",
+    "24-19": "grande amor, a Solidão na vida amorosa",
+    "24-20": "demonstrações públicas de afeto",
+    "24-21": "o coração frio, falta de esforço no amor",
+    "24-22": "múltiplos parceiros, a separação",
+    "24-23": "dor de cabeça, perda do amor",
+    "24-25": "o Casamento, a parceria (o)",
+    "24-26": "o amor secreto, caso escondido",
+    "24-27": "carta de amor, mensagem ligado ao amor",
+    "24-28": "homem amoroso, generoso, apaixonado",
+    "24-29": "mulher amorosa, gentil, suave",
+    "24-30": "o amor mais velho, a vida sexual apaixonado",
+    "24-31": "a relação de sucesso, amor apaixonado",
+    "24-32": "romance, amor profundo",
+    "24-33": "o amor significativo, certo amor",
+    "24-34": "amor ao dinheiro, amor profundo",
+    "24-35": "compromisso, relacionamento de longo prazo",
+    "24-36": "amor doloroso, angústia, insegurança",
+    "25-1": "novo parceiro (negócios ou romântico)",
+    "25-2": "acordo benéfico, ciclo de sorte",
+    "25-3": "compromisso com o internacional",
+    "25-4": "Casa de compra / venda / aluguel",
+    "25-5": "a relação melhora, acordo de longo prazo",
+    "25-6": "arranjo incerto, contrato suspeito",
+    "25-7": "acordo com uma mulher, a relação com o \"outro\"",
+    "25-8": "fim de um relacionamento, o contrato é rescindido",
+    "25-9": "noivado, proposta, acordo feliz",
+    "25-10": "o divórcio, contrato termina abruptamente",
+    "25-11": "relacionamento conturbado, negociações difíceis",
+    "25-12": "múltiplos parceiros, negociações",
+    "25-13": "acordo de adoção, contrato de custódia",
+    "25-14": "acordo desonesto",
+    "25-15": "acordo financeiro, parceiro de negócios",
+    "25-16": "contrato positivo, metas de relacionamento",
+    "25-17": "alterações contratuais, mudanças na relação",
+    "25-18": "sócio, parceiro de negócios",
+    "25-19": "a relação Solitária, acordo legal",
+    "25-20": "acordo público, Casamento, Casal público",
+    "25-21": "problema c/ contrato, com relacionamento",
+    "25-22": "múltiplos parceiros, vários contratos, separação",
+    "25-23": ", fim de um relacionamento",
+    "25-24": "o Casamento, a parceria, união civil",
+    "25-26": "contratos, relacionamento secreto",
+    "25-27": "notícias sobre um contrato, acordo escrito",
+    "25-28": "homem Casado, marido, noivo, sócio",
+    "25-29": "mulher Casada, esposa, noiva, parceiro",
+    "25-30": "caso com outro homem, antigo relacionamento",
+    "25-31": "acordo bem sucedido, boa parceria",
+    "25-32": "conexão emocional, acordo bem sucedido",
+    "25-33": "a relação bem-sucedida, o contrato será assinado",
+    "25-34": "acordo de negócios, relacionamento sólido",
+    "25-35": "acordo de longo prazo, relacionamento estável",
+    "25-36": "a relação difícil, doloroso relacionamento",
+    "26-1": "algo revela um segredo, visitante inesperado",
+    "26-2": "descoberta de sorte, avanço inesperado",
+    "26-3": "estudos internacionais, viagem secreta",
+    "26-4": "inspeção da Casa, os documentos para uma Casa",
+    "26-5": "estudos médicos, progresso",
+    "26-6": "informações confusas, informações inúteis",
+    "26-7": "sabedoria, mentiras, mal informado",
+    "26-8": "final de estudos, segredo é revelado",
+    "26-9": "feliz descoberta, estudos de grande sucesso",
+    "26-10": "segredo é revelado, final inesperado ou decisão",
+    "26-11": "segredo é difícil manter, exames",
+    "26-12": "falar em público, discussões",
+    "26-13": "estudante, criança segredo",
+    "26-14": "o professor, informações úteis",
+    "26-15": "livros de contabilidade, estudos financeiros",
+    "26-16": "estudos esotéricos, boa informação",
+    "26-17": "mudanças acontecem em segredo",
+    "26-18": "amigo inteligente, amigo com um segredo",
+    "26-19": "faculdade / universidade, estudos jurídicos",
+    "26-20": "livro publicado, oficina",
+    "26-21": "informação difícil recolher, estudos atrasados",
+    "26-22": "dois livros, a decisão sobre os próprios",
+    "26-23": "estudos estressantes, exames finais, falhou",
+    "26-24": "admirador secreto, esmagamento secreto",
+    "26-25": "diploma, relacionamento secreto",
+    "26-27": "mensagem secreta, documentos",
+    "26-28": "homem tímido, homem inteligente",
+    "26-29": "mulher com uma mulher segredo educado",
+    "26-30": "caso, o homem desconhecido, especialista",
+    "26-31": "altamente inteligente descoberta, positivo",
+    "26-32": "psicólogo, psiquiatra, escritor criativo",
+    "26-33": "descoberta importante, segredo é revelado",
+    "26-34": "grandes negócios, dinheiro inesperado",
+    "26-35": "Estudos de longa duração",
+    "26-36": "segredo é um fardo, estudos religiosos",
+    "27-1": "mensagens, informações",
+    "27-2": "uma notícia, bilhete de loteria, rifa",
+    "27-3": "informações a partir do estrangeiro",
+    "27-4": "notícias em casa (pode ser contrato)",
+    "27-5": "prescrição, seguro de saúde, diploma de médico",
+    "27-6": "informações confusas, incertas, o cancelamento",
+    "27-7": "má notícia, mensagem sobre uma mulher",
+    "27-8": "más notícias",
+    "27-9": "convite, uma boa notícia, informação útil",
+    "27-10": "mensagem traz uma decisão rápida",
+    "27-11": "carta furiosa, mensagem sexual, assinatura",
+    "27-12": "várias mensagens, muito falado informações",
+    "27-13": "anúncio do nascimento, sobre a criança",
+    "27-14": "mensagem não confiável",
+    "27-15": "notícia financeira, mensagem sobre a mãe ou avó",
+    "27-16": "e-mail, mensagem positiva",
+    "27-17": "mensagem traz mudança, atualização",
+    "27-18": "notícias sobre um amigo",
+    "27-19": "documento legal, carta do governo",
+    "27-20": "convite, marketing de mala direta, e-mail",
+    "27-21": "informações atraso, nenhuma mensagem",
+    "27-22": "várias mensagens, mensagem sobre a decisão",
+    "27-23": "mensagem perdida, informações estressante",
+    "27-24": "carta de amor, encontros pela internet",
+    "27-25": "contrato, acordo escrito, acordo pré-nupcial",
+    "27-26": "documentos, contratos, arquivos, pastas, cadernos",
+    "27-28": "mensagem sobre um homem",
+    "27-29": "mensagem sobre uma mulher",
+    "27-30": "notícia velha, ou de um homem mais velho",
+    "27-31": "uma grande notícia",
+    "27-32": "escrita criativa, notícias positivas, carta de amor",
+    "27-33": "mensagem importante, carta chega",
+    "27-34": "documentos de negócios, documentos",
+    "27-35": "notícias positivas, relacionada ao trabalho",
+    "27-36": "informações dolorosas, mensagem fadado",
+    "28-1": "homem ativo, o homem entrar na sua vida",
+    "28-2": "homem tirando proveito de uma oportunidade",
+    "28-3": "estrangeiro, homem que vai em uma viagem",
+    "28-4": "homem de família, corretor de imóveis",
+    "28-5": "homem que trabalha na medicina, ou doente",
+    "28-6": "confuso, instável, perturbada",
+    "28-7": "homem desonesto, que vai causar problemas",
+    "28-8": "o homem doente, homem deprimido",
+    "28-9": "feliz, charmoso, atraente",
+    "28-10": "cirurgião, homem de ação rápida e decisiva",
+    "28-11": "fisicamente abusivo, sexual, argumentativa",
+    "28-12": "dois homens, homem extrovertido",
+    "28-13": "de aparência jovem, imaturo",
+    "28-14": "desonesto, esperto, astuto",
+    "28-15": "homem com temperamento, de proteção, ciúmes",
+    "28-16": "homem bem sucedido, psíquico, sonhador",
+    "28-17": "o homem flexível, o homem traz mudanças",
+    "28-18": "dois homens, homem leal",
+    "28-19": "o homem privado, homem Solitário",
+    "28-20": "jogador, homem aos olhos do público, Sociável",
+    "28-21": "Solitário",
+    "28-22": "o homem diante de uma decisão, instável",
+    "28-23": "salientou o homem, nervoso, quebrou",
+    "28-24": "homem apaixonado, carinhoso, romântico",
+    "28-25": "Casado, contratado, comprometida",
+    "28-26": "educado, secreto, inteligente",
+    "28-27": "mensagem de um homem, trabalhador postal",
+    "28-29": "um Casal, conexão",
+    "28-30": "homem mais velho, doente, aposentado",
+    "28-31": "bem sucedido, otimista",
+    "28-32": "criativo, artístico, emocional",
+    "28-33": "bem sucedido, confiável homem importante",
+    "28-34": "empresário, rico",
+    "28-35": "estável, confiável, lento para agir",
+    "28-36": "religioso, sobrecarregado",
+    "29-1": "mulher em um novo relacionamento",
+    "29-2": "Mulher aproveitando a oportunidade",
+    "29-3": "estrangeiro, mulher em um cruzeiro",
+    "29-4": "dona de Casa, corretor de imóveis, estável",
+    "29-5": "mulher doente, o homem espiritual",
+    "29-6": "confuso, instável, perturbada",
+    "29-7": "mulher desonesta, problemática, mulher sedutora",
+    "29-8": "mulher doente, mulher deprimida",
+    "29-9": "feliz, carismático, atraente",
+    "29-10": "mulher decisivo, crítica, de ação rápida",
+    "29-11": "fisicamente abusivo, sexual, argumentativa",
+    "29-12": "duas mulheres, comunicativo",
+    "29-13": "mulher e criança, de aparência jovem, imaturo",
+    "29-14": "workaholic, desonesto, esperto, astuto",
+    "29-15": "a mãe, mulher e seu chefe, mulher e sua mãe /",
+    "29-16": "bem sucedido, famoso, psíquico, sonhador",
+    "29-17": "flexível, a mulher traz mudanças",
+    "29-18": "mulher amigável",
+    "29-19": "mulher privado, mulher Solitária, alto, orgulhoso",
+    "29-20": "mulher Solteira, mulher aos olhos do público",
+    "29-21": "Solitário, mulher experimenta atrasos",
+    "29-22": "mulher toma uma decisão, instável",
+    "29-23": "estressado, nervoso, quebrou",
+    "29-24": "mulher apaixonada, carinhoso, romântico",
+    "29-25": "Casado, contratado, comprometida",
+    "29-26": "educado, secreto, inteligente",
+    "29-27": "mensagem de uma mulher, trabalhador postal",
+    "29-28": "um Casal, conexão",
+    "29-30": "mulher mais velha, paciente",
+    "29-31": "bem sucedido, otimista",
+    "29-32": "criativo, artístico, emocional",
+    "29-33": "bem sucedido, confiável, mulher importante",
+    "29-34": "Mulher de negócios, rico",
+    "29-35": "estável, confiável, lento para agir",
+    "29-36": "religioso, sobrecarregados, ferido",
+    "30-1": "notícia velha, mensagem de um amante",
+    "30-2": "bons tempos, o bom sexo, um homem mais velho",
+    "30-3": "viagem tranquila, viagem de inverno",
+    "30-4": "Casa velha, a família do homem",
+    "30-5": "problemas de saúde relacionados com a idade",
+    "30-6": "descontentamento/incerteza, problemas sexuais",
+    "30-7": "parceiros sexuais, problemático homem mais velho",
+    "30-8": "sem vida sexual, esquecido, homem divorciado",
+    "30-9": "aposentadoria feliz, cara feliz",
+    "30-10": "acidente, cirurgião mais velho, harmonia termina",
+    "30-11": "argumentos mais difíceis, conflitos antigos",
+    "30-12": "Casal de idosos, aconselhamento",
+    "30-13": "o mais velho filho, avô e neto",
+    "30-14": "trabalho de longo prazo, caso, problemas",
+    "30-15": "pensão, aposentadoria, empresário agressivo",
+    "30-16": "homem famoso, bom sexo",
+    "30-17": "alterações finalmente acontecem, gravidez",
+    "30-18": "Cachorro velho, amigo de longa data",
+    "30-19": "centro de vida assistida, funcionário do governo",
+    "30-20": "centro da terceira idade, sexo em público",
+    "30-21": "nenhum movimento, bloqueado, sem vida",
+    "30-22": "o homem toma uma decisão",
+    "30-23": "a doença de Alzheimer, DST",
+    "30-24": "o amor mais velho, o amor apaixonado",
+    "30-25": "casou mais tarde na vida, o homem faz um acordo",
+    "30-26": "livros antigos, perícia, caso secreto",
+    "30-27": "cartas antigas, carta provocante",
+    "30-28": "homem mais velho, mentor, avô, dois homens",
+    "30-29": "mulher mais velha, homem e uma mulher, avó",
+    "30-31": "homem de sucesso, o sucesso vem no final da vida",
+    "30-32": "o encontro sexual, homem criativo",
+    "30-33": "homem importante, mentor, certeza",
+    "30-34": "empresa familiar, dinheiro velho",
+    "30-35": "as coisas não vão mudar por um tempo",
+    "30-36": "depressão, sexo ruim",
+    "31-1": "ótima visita à acontecer, uma boa notícia",
+    "31-2": "grande sorte, sucesso de jogo, bom timing",
+    "31-3": "viagem de verão, o sucesso no exterior",
+    "31-4": "o sucesso em Casa, Casa perfeita",
+    "31-5": "boa saúde, cheio de energia",
+    "31-6": "as coisas não são o que parecem",
+    "31-7": "mulheres de sucesso, o sucesso traz problemas",
+    "31-8": "final feliz, os problemas podem ocorrer",
+    "31-9": "o sucesso e felicidade",
+    "31-10": "decisão positiva, acabando rapidamente",
+    "31-11": "concorrência, sexo, debate",
+    "31-12": "boas conversas, grande discurso",
+    "31-13": "começo promissor, criança energética",
+    "31-14": "o sucesso com base no engano",
+    "31-15": "o dinheiro está a caminho, homem de sorte",
+    "31-16": "alguém famoso, honra, realização, prêmio",
+    "31-17": "a mudança positiva, resultado desejado",
+    "31-18": "amigo bem sucedido, bom amigo",
+    "31-19": "maior proteção",
+    "31-20": "evento de sucesso, boa festa",
+    "31-21": "o sucesso tardio, vulcão",
+    "31-22": "expandindo, agradável caminhada",
+    "31-23": "perda de energia, fadiga, falta de energia",
+    "31-24": "paixão, amor significativa",
+    "31-25": "ótimo relacionamento, contrato bem sucedida",
+    "31-26": "o sucesso escolar, informações importantes",
+    "31-27": "uma boa notícia, prêmio",
+    "31-28": "carismático, bem-sucedida",
+    "31-29": "alta energia, extrovertido, otimista",
+    "31-30": "o sucesso vem aos poucos, mais tarde na vida",
+    "31-32": "o sucesso criativo, grande amor",
+    "31-33": "certo sucesso, sim",
+    "31-34": "negócio bem sucedido, aumento financeiro",
+    "31-35": "objetivo seja alcançado",
+    "31-36": "o sucesso é um fardo, o sucesso é destinado",
+    "32-1": "romance com um novo interesse amoroso",
+    "32-2": "fama inesperada, boa sorte",
+    "32-3": "Lua de mel, noite do cruzeiro",
+    "32-4": "família bem-sucedida",
+    "32-5": "a saúde emocional, depressão",
+    "32-6": "depressão, a incerteza romântico, incerto fama",
+    "32-7": "Mulher emocional, desonestidade emocional, mulher",
+    "32-8": "a tristeza, a saúde mental, falta de criatividade",
+    "32-9": "a felicidade, trabalho de arte",
+    "32-10": "decisão emocional, a separação, a instabilidade",
+    "32-11": "em conflito",
+    "32-12": "romances, discussão prometendo",
+    "32-13": "a fertilidade, a criança criativa",
+    "32-14": "trabalho criativo, trabalho bem sucedido",
+    "32-15": "famoso chefe, projeto financeiramente compensador",
+    "32-16": "psíquica, honra, o céu noturno",
+    "32-17": "o sucesso traz mudança, criatividade",
+    "32-18": "apoio emocional, afeições para um amigo",
+    "32-19": "a proteção emocional, grande fama",
+    "32-20": "reunião à noite, vida noturna, popular",
+    "32-21": "falta de criatividade, Solidão, nenhum romance",
+    "32-22": "decisão emocional, falta de compromisso",
+    "32-23": "inseguro, depressão, insônia",
+    "32-24": "romance, amor profundo / paixão",
+    "32-25": "o Casamento, contrato criativo",
+    "32-26": "livro de sucesso, classe noite, livro de ficção",
+    "32-27": "carta de amor, concessão, aceitação",
+    "32-28": "encantador homem, o homem emocional",
+    "32-29": "mulher sensível, mulher intuitiva",
+    "32-30": "romance c/ homem maduro, segurança emocional",
+    "32-31": "química, grande sucesso",
+    "32-33": "o sucesso é certo, importante projeto",
+    "32-34": "negócio bem sucedido, ligação emocional",
+    "32-35": "sucesso a longo prazo, a estabilidade emocional",
+    "32-36": "carga emocional, criativo projeto desafiador",
+    "33-1": "mensagem importante, visitante",
+    "33-2": "sorte, vezes positivos, sincronia",
+    "33-3": "viagens de sucesso, negócios importantes",
+    "33-4": "família importante, literalmente chave de Casa",
+    "33-5": "melhorias de saúde necessários",
+    "33-6": "clareza necessária, a interferência",
+    "33-7": "mulher importante, perigo, agir com sabedoria",
+    "33-8": "a doença, a transformação importante",
+    "33-9": "ser feliz, bons tempos",
+    "33-10": "decisão importante, tenha cuidado",
+    "33-11": "conversas significativas, ações importantes",
+    "33-12": "o poder Casal, telefonema importante",
+    "33-13": "filho espiritual, necessário novo começo",
+    "33-14": "trabalho importante, precisa ser esperto",
+    "33-15": "o ganho financeiro, encarregar",
+    "33-16": "o sucesso e respeito, reconhecimento",
+    "33-17": "necessária mudança, mudança significativa",
+    "33-18": "a assistência necessária, importante amigo",
+    "33-19": "o sucesso com as autoridades, importante",
+    "33-20": "rede significativo, algo se torna público",
+    "33-21": "atrasos necessárias, retiro espiritual",
+    "33-22": "a decisão precisa ser feita",
+    "33-23": "cuidado com perdas ou danos, ser vigilante",
+    "33-24": "um interesse significativo",
+    "33-25": "o compromisso necessário, Romance",
+    "33-26": "segredo é revelado, estudos espirituais",
+    "33-27": "notícias necessária, mensagem importante",
+    "33-28": "Homem significativa, homem de confiança",
+    "33-29": "mulher segura, mulher importante",
+    "33-30": "Romance a calma, o homem mais velho",
+    "33-31": "o sucesso, você tem que fazer alcançar objetivos",
+    "33-32": "sonhos psíquicos, o sucesso",
+    "33-34": "o dinheiro necessário, estar alerta",
+    "33-35": "refúgio importante, alcance de metas",
+    "33-36": "o destino, sacrifício",
+    "34-1": "oportunidade financeira",
+    "34-2": "sorte financeira, bom parceiro de negócios",
+    "34-3": "negócios internacionais, o dinheiro de longe",
+    "34-4": "negócio em Casa, família rica",
+    "34-5": "forte de negócios, dinheiro velho, alcoolismo",
+    "34-6": "incerteza financeira",
+    "34-7": "mulher rica, problemas de negócios",
+    "34-8": "ressaca, a perda financeira, falência",
+    "34-9": "herança, doação de dinheiro",
+    "34-10": "decisão de negócios, dispensa",
+    "34-11": "argumentos financeiros, o conflito de negócios",
+    "34-12": "parceiros de negócios, discussões financeiras, duas fontes de renda",
+    "34-13": "novo funcionário, subsidiária",
+    "34-14": "fraudes empresariais, os funcionários",
+    "34-15": "finanças estáveis, um monte de dinheiro",
+    "34-16": "negócio bem conhecido, de negócios inovador",
+    "34-17": "o crescimento do negócio, a",
+    "34-18": "parceiro de negócios, amigo rico",
+    "34-19": "banco, cofre, reservas financeiras, poupança",
+    "34-20": "clientes, captação de recursos",
+    "34-21": "atraso dinheiro, negócio estagnado",
+    "34-22": "decisão financeira, decisão de negócios",
+    "34-23": "a perda de negócios, problemas financeiros",
+    "34-24": "o amor de dinheiro / trabalho",
+    "34-25": "o Casamento de conveniência, de negócios",
+    "34-26": "livros de contabilidade",
+    "34-27": "notícias financeiras, alvará de funcionamento",
+    "34-28": "rico, empresário, independente",
+    "34-29": "materialista, mulher de negócios, mulher rica",
+    "34-30": "estabelecido negócios",
+    "34-31": "o sucesso financeiro, o sucesso do negócio",
+    "34-32": "criatividade financeira, negócio se torna realidade",
+    "34-33": "o sucesso financeiro, negócios importantes",
+    "34-35": "estabelecido negócios, renda de longo prazo",
+    "34-36": "encargo financeiro, difícil de negócios",
+    "35-1": "notícias relacionadas com o trabalho",
+    "35-2": "boa sorte, destino agradável",
+    "35-3": "movimento, viagem longa",
+    "35-4": "lugar que você vai viver por um tempo",
+    "35-5": "longa e saudável vida, de trabalho em saúde",
+    "35-6": "a incerteza, instabilidade",
+    "35-7": "cuidado, os problemas, fêmea colega de trabalho",
+    "35-8": "as coisas vão mudar, a instabilidade",
+    "35-9": "celebração, trabalho bem feito",
+    "35-10": "mudança repentina, o descontentamento",
+    "35-11": "conflito de longa duração, o abuso físico",
+    "35-12": "parceiros ao longo da vida, discussões",
+    "35-13": "novo começo na vida, infância",
+    "35-14": "problemas no trabalho, trabalho",
+    "35-15": "renda de longo prazo, confiança viva",
+    "35-16": "o sucesso no alcance de metas",
+    "35-17": "mudança de carreira, a vida muda",
+    "35-18": "amigo de longa data, amizade estável",
+    "35-19": "empresa de idade, governo federal",
+    "35-20": "curtindo a vida, aposentadoria",
+    "35-21": "nenhum movimento, grandes obstáculos",
+    "35-22": "decisão relacionada ao trabalho",
+    "35-23": "preso, vida estressante, falta de trabalho",
+    "35-24": "o amor a longo prazo, fiel, leal, certo amor",
+    "35-25": "o compromisso, relacionamento de longo prazo",
+    "35-26": "a investigação, trabalho pesado",
+    "35-27": "os documentos relacionados com o trabalho",
+    "35-28": "fiel, estável, trabalho pesado",
+    "35-29": "determinada, de confiança, mentor",
+    "35-30": "chefe, contentamento",
+    "35-31": "o sucesso no trabalho, atingindo seus objetivos",
+    "35-32": "o trabalho popular, trabalhando à noite",
+    "35-33": "o sucesso no trabalho, certamente",
+    "35-34": "rico, os investimentos estáveis",
+    "35-36": "destinado, fardo a longo prazo",
+    "36-1": "a ajuda está a caminho, o visitante destinado",
+    "36-2": "melhorias, a esperança",
+    "36-3": "difícil jornada, viagem fadado",
+    "36-4": "igreja, mesquita, templo, sinagoga, Casa destinada",
+    "36-5": "dores nas costas, problemas de saúde",
+    "36-6": "culpa, depressão",
+    "36-7": "falta de controle, mulher sobrecarregada",
+    "36-8": "tristeza, depressão, transformação espiritual",
+    "36-9": "melhoria, o relevo, o destino desejado",
+    "36-10": "acidente, dor súbita",
+    "36-11": "abuso físico, o conflito inevitável",
+    "36-12": "conversas difíceis, aconselhamento",
+    "36-13": "filho espiritual, doloroso nascimento da criança",
+    "36-14": "trabalho difícil, vício",
+    "36-15": "poderoso aliado, encargos financeiros",
+    "36-16": "a oração, o destino",
+    "36-17": "melhoria, mudança destinado",
+    "36-18": "conselheiro, a ajuda de um amigo",
+    "36-19": "centro espiritual religiosa, os encargos legais",
+    "36-20": "rede, cemitério, reunião fadado apoio",
+    "36-21": "a Solidão, pensamentos suicidas",
+    "36-22": "decisão difícil, dolorosa despedida",
+    "36-23": "depressão, pensamentos suicidas",
+    "36-24": "dor de cabeça, o amor destinado",
+    "36-25": "o compromisso difícil, relacionamento doloroso",
+    "36-26": "problemas para Romance um segredo",
+    "36-27": "notícia difícil, más notícias, mensagem destinada",
+    "36-28": "homem religioso, culpado, deprimido",
+    "36-29": "mulher espiritual, na dor, cansado",
+    "36-30": "disfunção sexual, dores associadas com a velhice",
+    "36-31": "o sucesso destinado, alívio",
+    "36-32": "o auto-sacrifício, o reconhecimento fadado",
+    "36-33": "o destino",
+    "36-34": "a caridade, espiritual negócio / religioso",
+    "36-35": "um trabalho desafiador, arrependimento"
+  },
+  "extras": [
+    {
+      "cartas": [
+        30,
+        34
+      ],
+      "titulo": "Lírios + Peixes",
+      "texto": "Paz financeira; tranquilidade em questões materiais.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        4,
+        20
+      ],
+      "titulo": "Casa + Jardim",
+      "texto": "Reunião familiar agradável; harmonia no ambiente doméstico e social.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        23,
+        26
+      ],
+      "titulo": "Ratos + Livro",
+      "texto": "Segredo que corrói aos poucos; preocupação com algo não revelado.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        6,
+        22
+      ],
+      "titulo": "Nuvens + Caminhos",
+      "texto": "Dúvida profunda; indecisão que causa confusão e ansiedade.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        11,
+        19
+      ],
+      "titulo": "Chicote + Torre",
+      "texto": "Discussões internas; conflito emocional em isolamento.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        25,
+        34
+      ],
+      "titulo": "Anel + Peixes",
+      "texto": "Parceria ou contrato financeiro próspero.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        17,
+        25
+      ],
+      "titulo": "Cegonha + Anel",
+      "texto": "Início de um relacionamento sério ou renovação de um compromisso.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        33,
+        19
+      ],
+      "titulo": "Chave + Torre",
+      "texto": "Solução interior; libertação emocional por meio do autoconhecimento.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        30,
+        27
+      ],
+      "titulo": "Lírios + Carta",
+      "texto": "Mensagem serena, madura ou pacificadora.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        14,
+        15
+      ],
+      "titulo": "Raposa + Urso",
+      "texto": "Manipulação por parte de alguém controlador ou ciumento.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        10,
+        20
+      ],
+      "titulo": "Foice + Jardim",
+      "texto": "Corte social; afastamento de grupos ou círculos de convivência.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        36,
+        24
+      ],
+      "titulo": "Cruz + Coração",
+      "texto": "Sofrimento afetivo; amor que exige sacrifícios ou causa dor.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        31,
+        34,
+        33
+      ],
+      "titulo": "Sol + Peixes + Chave",
+      "texto": "Sucesso financeiro com oportunidade concreta de prosperar.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        4,
+        30,
+        35
+      ],
+      "titulo": "Casa + Lírios + Âncora",
+      "texto": "Lar harmonioso e estruturado; estabilidade emocional no ambiente familiar.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        7,
+        24,
+        14
+      ],
+      "titulo": "Cobra + Coração + Raposa",
+      "texto": "Amor com falsidade e manipulação emocional; atenção a triângulos amorosos ou relações tóxicas.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "cartas": [
+        14,
+        4,
+        20
+      ],
+      "titulo": "Raposa + Casa + Jardim",
+      "texto": "Falsidade no ambiente doméstico ou entre pessoas próximas; aparência de harmonia, mas com segundas intenções.",
+      "fonte": "Mapa do Baralho Cigano"
+    },
+    {
+      "titulo": "1 Cavaleiro + 3 Navio",
+      "cartas": [
+        1,
+        3
+      ],
+      "texto": "Boas mudanças ou viagem para breve",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 11 Chicote + 28 Homem ou 29 Mulher",
+      "cartas": [
+        1,
+        11,
+        28,
+        29
+      ],
+      "texto": "Mensageiro espiritual (protetor) influenciando o consulente e que o mesmo precisa canalizar sempre para o bem suas energias",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 19 Torre",
+      "cartas": [
+        1,
+        19
+      ],
+      "texto": "Ligação amorosa cármica pode ser também mensagens espirituais – Agir após refletir muito sobre algo, atitude que depende unicamente de você",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 23 Rato",
+      "cartas": [
+        1,
+        23
+      ],
+      "texto": "Falta de coragem",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 24 Coração",
+      "cartas": [
+        1,
+        24
+      ],
+      "texto": "Amor a caminho ou paixão arrebatadora",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 26 Livros",
+      "cartas": [
+        1,
+        26
+      ],
+      "texto": "Chegada de trabalho ou precisa mais determinação no trabalho",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 29 Mulher",
+      "cartas": [
+        1,
+        29
+      ],
+      "texto": "Mulher determinada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "2 Trevo + 6 Nuvens",
+      "cartas": [
+        2,
+        6
+      ],
+      "texto": "Obstáculos que promovem dificuldades / confusão",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "2 Trevo + 16 Estrela",
+      "cartas": [
+        2,
+        16
+      ],
+      "texto": "Problemas superados",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "2 Trevo + 19 Torre",
+      "cartas": [
+        2,
+        19
+      ],
+      "texto": "Problemas espirituais (se ligar com o seu “eu” superior) – Dificuldade a nível pessoal, íntimo, ou dificuldades com uma instituição",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "2 Trevo + 20 Jardim",
+      "cartas": [
+        2,
+        20
+      ],
+      "texto": "Parentes distantes",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "2 Trevo + 22 Caminhos",
+      "cartas": [
+        2,
+        22
+      ],
+      "texto": "Dificuldades na vida pessoal",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "2 Trevo + 27 Carta",
+      "cartas": [
+        2,
+        27
+      ],
+      "texto": "Dificuldade em se comunicar ou se expressar",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "2 Trevo + 34 Âncora",
+      "cartas": [
+        2,
+        34
+      ],
+      "texto": "Dificuldade nos negócios / trabalho",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "2 Trevo + 36 Cruz",
+      "cartas": [
+        2,
+        36
+      ],
+      "texto": "Provação",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 4 Casa",
+      "cartas": [
+        3,
+        4
+      ],
+      "texto": "Mudança de residência",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 4 Casa + 19 Torre",
+      "cartas": [
+        3,
+        4,
+        19
+      ],
+      "texto": "Mudança de residência para outra cidade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 4 Casa + 19 Torre + 36 Cruz",
+      "cartas": [
+        3,
+        4,
+        19,
+        36
+      ],
+      "texto": "Mudança de residência para outro país",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 9 Buquê",
+      "cartas": [
+        3,
+        9
+      ],
+      "texto": "Festas, passeios",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 10 Foice",
+      "cartas": [
+        3,
+        10
+      ],
+      "texto": "Viagem a ser evitada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 12 Corujas + 19 Torre",
+      "cartas": [
+        3,
+        12,
+        19
+      ],
+      "texto": "Lugar distante",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 20 Jardim + 28 Homem",
+      "cartas": [
+        3,
+        20,
+        28
+      ],
+      "texto": "Homem ligado a medicina",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 26 Livros",
+      "cartas": [
+        3,
+        26
+      ],
+      "texto": "Viagem a trabalho ou chegada de trabalho novo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 33 Chave",
+      "cartas": [
+        3,
+        33
+      ],
+      "texto": "Mudanças nos negócios",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 6 Nuvens",
+      "cartas": [
+        4,
+        6
+      ],
+      "texto": "Desequilíbrio ou confusão no lar",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 7 Serpente + 30 Lírios",
+      "cartas": [
+        4,
+        7,
+        30
+      ],
+      "texto": "Traição conjugal",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 8 Caixão + Carta Positiva",
+      "cartas": [
+        4,
+        8
+      ],
+      "texto": "Transformação na família",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 8 Caixão + Carta Negativa",
+      "cartas": [
+        4,
+        8
+      ],
+      "texto": "Doença na família",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 8 Caixão + 30 Lírios",
+      "cartas": [
+        4,
+        8,
+        30
+      ],
+      "texto": "Separação conjugal",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 8 Caixão + 21 Montanha + 23 Rato",
+      "cartas": [
+        4,
+        8,
+        21,
+        23
+      ],
+      "texto": "Aborrecimento com inventário / herança",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 9 Buquê",
+      "cartas": [
+        4,
+        9
+      ],
+      "texto": "Felicidade no lar",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 13 Criança + 18 Cachorro",
+      "cartas": [
+        4,
+        13,
+        18
+      ],
+      "texto": "Assunto referente a irmãos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 13 Criança + 21 Montanha + 23 Rato",
+      "cartas": [
+        4,
+        13,
+        21,
+        23
+      ],
+      "texto": "Aborrecimentos com pensão alimentícia",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 16 Estrela",
+      "cartas": [
+        4,
+        16
+      ],
+      "texto": "Realização na família / Família espiritual ou equilíbrio",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 19 Torre",
+      "cartas": [
+        4,
+        19
+      ],
+      "texto": "Equilíbrio espiritual / Reequilibrar-se pessoalmente, viver sozinho",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 20 Jardim",
+      "cartas": [
+        4,
+        20
+      ],
+      "texto": "Parente próximo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 21 Montanha + 23 Rato + 30 Lírios",
+      "cartas": [
+        4,
+        21,
+        23,
+        30
+      ],
+      "texto": "Aborrecimentos com justiça conjugal",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 24 Coração",
+      "cartas": [
+        4,
+        24
+      ],
+      "texto": "Equilíbrio emocional",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 27 Carta",
+      "cartas": [
+        4,
+        27
+      ],
+      "texto": "Notícia importante para a família ou para o consulente",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 26 Livros + 34 Peixes",
+      "cartas": [
+        4,
+        26,
+        34
+      ],
+      "texto": "Aquisição de bens materiais. Compra ou aluguel de imóvel. Trabalho profissional feito na residência.",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 28 Mulher",
+      "cartas": [
+        4,
+        28
+      ],
+      "texto": "Mãe ou mulher de atitudes de equilíbrio",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 36 Cruz",
+      "cartas": [
+        4,
+        36
+      ],
+      "texto": "Vitória familiar",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "5 Árvore + 19 Torre",
+      "cartas": [
+        5,
+        19
+      ],
+      "texto": "Crescimento interior, espiritual e intelectual / Planos individuais",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "5 Árvore + 23 Rato + 34 Peixes",
+      "cartas": [
+        5,
+        23,
+        34
+      ],
+      "texto": "Crescimento financeiro por meios ilícitos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "5 Árvore + 24 Coração",
+      "cartas": [
+        5,
+        24
+      ],
+      "texto": "Crescimento afetivo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "5 Árvore + 25 Anel + 32 Lua",
+      "cartas": [
+        5,
+        25,
+        32
+      ],
+      "texto": "Traição, amante",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "5 Árvore + 32 Lua",
+      "cartas": [
+        5,
+        32
+      ],
+      "texto": "Encontro secreto / oculto",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "5 Árvore + 34 Peixes",
+      "cartas": [
+        5,
+        34
+      ],
+      "texto": "Crescimento financeiro",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 7 Serpente",
+      "cartas": [
+        6,
+        7
+      ],
+      "texto": "Homossexualismo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 7 Serpente + 28 Homem",
+      "cartas": [
+        6,
+        7,
+        28
+      ],
+      "texto": "Homossexualismo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 11 Chicote",
+      "cartas": [
+        6,
+        11
+      ],
+      "texto": "Tristeza e sofrimento",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 13 Criança",
+      "cartas": [
+        6,
+        13
+      ],
+      "texto": "Problema com os filhos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 14 Raposa",
+      "cartas": [
+        6,
+        14
+      ],
+      "texto": "Caráter duvidoso",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 15 Urso",
+      "cartas": [
+        6,
+        15
+      ],
+      "texto": "Medo e insegurança",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 20 Jardim",
+      "cartas": [
+        6,
+        20
+      ],
+      "texto": "Projetos incertos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 23 Rato",
+      "cartas": [
+        6,
+        23
+      ],
+      "texto": "Problemas e desgastes",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 24 Coração",
+      "cartas": [
+        6,
+        24
+      ],
+      "texto": "Indecisão no amor",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 24 Coração + 19 Torre",
+      "cartas": [
+        6,
+        24,
+        19
+      ],
+      "texto": "Campo emocional afetado",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 26 Livros",
+      "cartas": [
+        6,
+        26
+      ],
+      "texto": "Problemas profissionais – Confusão mental",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 30 Lírios",
+      "cartas": [
+        6,
+        30
+      ],
+      "texto": "Intranquilidade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 32 Lua",
+      "cartas": [
+        6,
+        32
+      ],
+      "texto": "Méritos duvidosos – Instabilidade emocional, confusão, incerteza",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 33 Chave",
+      "cartas": [
+        6,
+        33
+      ],
+      "texto": "Soluções de problemas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvem + 36 Cruz",
+      "cartas": [
+        6,
+        36
+      ],
+      "texto": "Vitória incerta",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 10 Foice + 20 Jardim",
+      "cartas": [
+        7,
+        10,
+        20
+      ],
+      "texto": "Drogas ou vícios",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 10 Foice + 27 Carta + Carta Negativa",
+      "cartas": [
+        7,
+        10,
+        27
+      ],
+      "texto": "Aviso de acidente",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 13 Criança + Carta Positiva",
+      "cartas": [
+        7,
+        13
+      ],
+      "texto": "Gravidez",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 13 Criança + Carta Negativa",
+      "cartas": [
+        7,
+        13
+      ],
+      "texto": "Malícia",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 14 Raposa + Carta Positiva",
+      "cartas": [
+        7,
+        14
+      ],
+      "texto": "Cautela com relação a traição",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 14 Raposa + Carta Negativa",
+      "cartas": [
+        7,
+        14
+      ],
+      "texto": "Grande traição",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 24 Coração",
+      "cartas": [
+        7,
+        24
+      ],
+      "texto": "Ódio",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 36 Cruz",
+      "cartas": [
+        7,
+        36
+      ],
+      "texto": "Perigo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 10 Foice + Carta Positiva",
+      "cartas": [
+        8,
+        10
+      ],
+      "texto": "Mudanças radicais",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 10 Foice + Carta Negativa",
+      "cartas": [
+        8,
+        10
+      ],
+      "texto": "Doenças, Perda de emprego",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 10 Foice + 23 Rato",
+      "cartas": [
+        8,
+        10,
+        23
+      ],
+      "texto": "Doença grave",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 15 Urso",
+      "cartas": [
+        8,
+        15
+      ],
+      "texto": "Perdas e aborrecimentos – Pessoa passada para trás – Falta de energia vital, falta de paixão pela vida, pessoa sem força",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 23 Rato",
+      "cartas": [
+        8,
+        23
+      ],
+      "texto": "Perdas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 23 Rato + Carta Positiva",
+      "cartas": [
+        8,
+        23
+      ],
+      "texto": "Mudança de trabalho",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 25 Anel",
+      "cartas": [
+        8,
+        25
+      ],
+      "texto": "Ruptura de união – Separação / Dependendo da pergunta, perda de valores materiais",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 30 Lírio",
+      "cartas": [
+        8,
+        30
+      ],
+      "texto": "Perda de tranquilidade ou separação",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 31 Sol + Carta Positiva",
+      "cartas": [
+        8,
+        31
+      ],
+      "texto": "Renovação total",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 31 Sol + Carta Negativa",
+      "cartas": [
+        8,
+        31
+      ],
+      "texto": "Perda de energia",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 35 Âncora + Carta Positiva",
+      "cartas": [
+        8,
+        35
+      ],
+      "texto": "Mudança de trabalho",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 35 Âncora + Carta Negativa",
+      "cartas": [
+        8,
+        35
+      ],
+      "texto": "Perda de emprego",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 36 Cruz + Carta Positiva",
+      "cartas": [
+        8,
+        36
+      ],
+      "texto": "Transformação vitoriosa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 36 Cruz + Carta Negativa",
+      "cartas": [
+        8,
+        36
+      ],
+      "texto": "Doença grave ou agravamento de doença",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "9 Buquê + 23 Rato",
+      "cartas": [
+        9,
+        23
+      ],
+      "texto": "Surpresas desagradáveis",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "9 Buquê + 24 Coração",
+      "cartas": [
+        9,
+        24
+      ],
+      "texto": "Felicidade no amor",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "9 Buquê + 25 Anel",
+      "cartas": [
+        9,
+        25
+      ],
+      "texto": "Alma gêmea, felicidade e união",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "9 Buquê + 34 Peixes",
+      "cartas": [
+        9,
+        34
+      ],
+      "texto": "Presente de valor",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 11 Chicote + Carta Positiva",
+      "cartas": [
+        10,
+        11
+      ],
+      "texto": "Magia cortada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 11 Chicote + Carta Negativa",
+      "cartas": [
+        10,
+        11
+      ],
+      "texto": "Demandas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 18 Cachorro",
+      "cartas": [
+        10,
+        18
+      ],
+      "texto": "Mentira ou fidelidade cortada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 23 Ratos",
+      "cartas": [
+        10,
+        23
+      ],
+      "texto": "Doença",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 25 Anel",
+      "cartas": [
+        10,
+        25
+      ],
+      "texto": "Ruptura de união – Divórcio, término de contrato, sociedade desfeita",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 27 Carta",
+      "cartas": [
+        10,
+        27
+      ],
+      "texto": "Notícias cortadas ou falta de notícias",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 28 Homem + 31 Sol",
+      "cartas": [
+        10,
+        28,
+        31
+      ],
+      "texto": "Homem ligado a medicina",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 30 Lírios",
+      "cartas": [
+        10,
+        30
+      ],
+      "texto": "Separação ou intranquilidade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 32 Lua",
+      "cartas": [
+        10,
+        32
+      ],
+      "texto": "Merecimentos cortados",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 36 Cruz",
+      "cartas": [
+        10,
+        36
+      ],
+      "texto": "Transformação na vida do consulente",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + Carta Negativa",
+      "cartas": [
+        10
+      ],
+      "texto": "Aborrecimentos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 13 Criança",
+      "cartas": [
+        11,
+        13
+      ],
+      "texto": "Filhos contrariados",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 19 Torre + Carta Positiva",
+      "cartas": [
+        11,
+        19
+      ],
+      "texto": "Seria o sensitivo, o paranormal, o “mago”",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 19 Torre + Carta Negativa",
+      "cartas": [
+        11,
+        19
+      ],
+      "texto": "Aborrecimentos do passado",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 24 Coração",
+      "cartas": [
+        11,
+        24
+      ],
+      "texto": "Sentimentos contrariados ou sentimentos feridos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 25 Anel + 30 Lírio",
+      "cartas": [
+        11,
+        25,
+        30
+      ],
+      "texto": "Casamento contra a vontade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 26 Livros",
+      "cartas": [
+        11,
+        26
+      ],
+      "texto": "Trabalho de magia / Ciências ocultas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 29 Mulher + Carta Positiva",
+      "cartas": [
+        11,
+        29
+      ],
+      "texto": "Mulher ligada a espiritualidade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 29 Mulher + Carta Negativa",
+      "cartas": [
+        11,
+        29
+      ],
+      "texto": "Mulher contrariada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 34 Peixes",
+      "cartas": [
+        11,
+        34
+      ],
+      "texto": "Contrariedades com relação a dinheiro",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "12 Corujas + 14 Raposa",
+      "cartas": [
+        12,
+        14
+      ],
+      "texto": "Alerta em relação a união",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "12 Corujas + 15 Urso",
+      "cartas": [
+        12,
+        15
+      ],
+      "texto": "União que causa inveja, também pode representar ciúmes em uma relação",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "12 Corujas + 17 Cegonha",
+      "cartas": [
+        12,
+        17
+      ],
+      "texto": "Novidades que trazem alegria",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "12 Corujas + 19 Torre",
+      "cartas": [
+        12,
+        19
+      ],
+      "texto": "Alegrias do passado ou muita demora / Conversa sobre coisas íntimas, intimidade entre casal, paciência, espera",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "12 Corujas + 25 Anel",
+      "cartas": [
+        12,
+        25
+      ],
+      "texto": "União feliz ou carinho na união",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 17 Cegonha",
+      "cartas": [
+        13,
+        17
+      ],
+      "texto": "Gravidez",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 18 Cachorro",
+      "cartas": [
+        13,
+        18
+      ],
+      "texto": "Amor Sincero",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 19 Torre",
+      "cartas": [
+        13,
+        19
+      ],
+      "texto": "Forte Intuição",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 24 Coração",
+      "cartas": [
+        13,
+        24
+      ],
+      "texto": "Sinceridade no amor ou amor de uma pessoa jovem",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 28 Homem ou 13 Criança + 29 Mulher",
+      "cartas": [
+        13,
+        28,
+        29
+      ],
+      "texto": "Pessoas imaturas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 30 Lírio",
+      "cartas": [
+        13,
+        30
+      ],
+      "texto": "Casamento imaturo – Apressado – Antes da hora",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 31 Sol",
+      "cartas": [
+        13,
+        31
+      ],
+      "texto": "Gravidez desejada, criança agitada, início promissor",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 32 Lua",
+      "cartas": [
+        13,
+        32
+      ],
+      "texto": "Gravidez desejada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 35 Âncora",
+      "cartas": [
+        13,
+        35
+      ],
+      "texto": "Fase nova e segura",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 15 Urso",
+      "cartas": [
+        14,
+        15
+      ],
+      "texto": "Intrigas e falsidades – Pessoa manipuladora, investimentos não confiáveis, chefe desonesto",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 17 Cegonha",
+      "cartas": [
+        14,
+        17
+      ],
+      "texto": "Fofocas e intrigas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 19 Torre",
+      "cartas": [
+        14,
+        19
+      ],
+      "texto": "Falta de fé",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 21 Montanha + 23 Rato + 34 Peixes",
+      "cartas": [
+        14,
+        21,
+        23,
+        34
+      ],
+      "texto": "Estelionatário",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 22 Caminhos",
+      "cartas": [
+        14,
+        22
+      ],
+      "texto": "Alerta no caminho da pessoa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 23 Rato + 28 Homem",
+      "cartas": [
+        14,
+        23,
+        28
+      ],
+      "texto": "Homem de péssimo caráter",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 24 Coração + Carta Positiva",
+      "cartas": [
+        14,
+        24
+      ],
+      "texto": "Alerta com relação ao amor",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 24 Coração + Carta Negativa",
+      "cartas": [
+        14,
+        24
+      ],
+      "texto": "Falsos galanteios",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 26 Livros",
+      "cartas": [
+        14,
+        26
+      ],
+      "texto": "Pessoa Inteligente",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 28 Homem ou 14 Raposa + 29 Mulher",
+      "cartas": [
+        14,
+        28,
+        29
+      ],
+      "texto": "Pessoas Espertas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 18 Cachorro",
+      "cartas": [
+        15,
+        18
+      ],
+      "texto": "Falsa Amizade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 20 Jardim",
+      "cartas": [
+        15,
+        20
+      ],
+      "texto": "Projetos Ilusórios",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 23 Rato",
+      "cartas": [
+        15,
+        23
+      ],
+      "texto": "Pessoa mal intencionada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 24 Coração + Carta Positiva",
+      "cartas": [
+        15,
+        24
+      ],
+      "texto": "Ciúmes no amor",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 24 Coração + Carta Negativa",
+      "cartas": [
+        15,
+        24
+      ],
+      "texto": "Falsidade nos sentimentos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 24 Coração +31 Sol",
+      "cartas": [
+        15,
+        24,
+        31
+      ],
+      "texto": "Ciúmes doentio",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 29 Mulher + Carta Positiva",
+      "cartas": [
+        15,
+        29
+      ],
+      "texto": "Mulher ciumenta",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 29 Mulher + Carta Negativa",
+      "cartas": [
+        15,
+        29
+      ],
+      "texto": "Mulher falsa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 19 Torre",
+      "cartas": [
+        16,
+        19
+      ],
+      "texto": "Mentores espirituais ou linha cigana – Mediunidade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 20 Jardim",
+      "cartas": [
+        16,
+        20
+      ],
+      "texto": "Realização de projetos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 22 Caminhos",
+      "cartas": [
+        16,
+        22
+      ],
+      "texto": "Haverá realizações no caminho do consulente, proteção espiritual ou tarefas espirituais (missão)",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 26 Livros + 28 Homem ou 29 Mulher",
+      "cartas": [
+        16,
+        26,
+        28,
+        29
+      ],
+      "texto": "Atividade artística",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 29 Mulher",
+      "cartas": [
+        16,
+        29
+      ],
+      "texto": "Mentores espirituais ou linha cigana",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 31 Sol",
+      "cartas": [
+        16,
+        31
+      ],
+      "texto": "Mentores espirituais ou linha cigana / Sucesso e prestígio na área da matéria – Sonhos realizados, fama, boa sorte",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 32 Lua",
+      "cartas": [
+        16,
+        32
+      ],
+      "texto": "Mentores espirituais ou linha cigana – Sucesso, fama",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 33 Chave",
+      "cartas": [
+        16,
+        33
+      ],
+      "texto": "Exito nos negócios",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "17 Cegonha + 19 Torre",
+      "cartas": [
+        17,
+        19
+      ],
+      "texto": "Novidades referentes ao passado – Mudanças em nosso interior",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "17 Cegonha + 20 Jardim",
+      "cartas": [
+        17,
+        20
+      ],
+      "texto": "Novo Projeto",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "17 Cegonha + 25 Anel",
+      "cartas": [
+        17,
+        25
+      ],
+      "texto": "Novidades no setor afetivo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "17 Cegonha + 26 Livro",
+      "cartas": [
+        17,
+        26
+      ],
+      "texto": "Novidades ou mudança no trabalho",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "17 Cegonha + 31 Sol",
+      "cartas": [
+        17,
+        31
+      ],
+      "texto": "Gravidez",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "18 Cachorro + 19 Torre",
+      "cartas": [
+        18,
+        19
+      ],
+      "texto": "Amigo espiritual ou amizade do passado",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "18 Cachorro + 20 Jardim + 31 Sol",
+      "cartas": [
+        18,
+        20,
+        31
+      ],
+      "texto": "Assuntos referentes a parentes",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "18 Cachorro + 21 Montanha",
+      "cartas": [
+        18,
+        21
+      ],
+      "texto": "Amizades equilibradas – Amizade justa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "18 Cachorro + 25 Anel",
+      "cartas": [
+        18,
+        25
+      ],
+      "texto": "Sociedade entre amigos ou namoro entre amigos – Ajuda de amigos – Casamento perfeito, feito de confiança, fidelidade, companheirismo e amizade. Um amor que não é só carnal, mas também espiritual",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "18 Cachorro + 31 Sol",
+      "cartas": [
+        18,
+        31
+      ],
+      "texto": "Grande amizade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 20 Jardim",
+      "cartas": [
+        19,
+        20
+      ],
+      "texto": "Parente distante",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 21 Montanha",
+      "cartas": [
+        19,
+        21
+      ],
+      "texto": "Equilíbrio espiritual, justiça demorada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 24 Coração",
+      "cartas": [
+        19,
+        24
+      ],
+      "texto": "Amor do passado",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 26 Livros",
+      "cartas": [
+        19,
+        26
+      ],
+      "texto": "Revelação do passado, estudos e trabalhos relacionados a espiritualidade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 26 Livros + 32 Lua + 33 Chave",
+      "cartas": [
+        19,
+        26,
+        32,
+        33
+      ],
+      "texto": "Segredos íntimos revelados",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 26 Livros + Carta Negativa",
+      "cartas": [
+        19,
+        26
+      ],
+      "texto": "Intimidades reveladas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 27 Carta",
+      "cartas": [
+        19,
+        27
+      ],
+      "texto": "Avisos espirituais ou notícias vindo de longe",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 30 Lírios",
+      "cartas": [
+        19,
+        30
+      ],
+      "texto": "Paz interior",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "20 Jardim + 24 Coração",
+      "cartas": [
+        20,
+        24
+      ],
+      "texto": "Novo amor",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "20 Jardim + 25 Anel",
+      "cartas": [
+        20,
+        25
+      ],
+      "texto": "Representa nova sociedade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "20 Jardim + 33 Chave",
+      "cartas": [
+        20,
+        33
+      ],
+      "texto": "Cura através de medicina alternativa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "20 Jardim + 36 Cruz",
+      "cartas": [
+        20,
+        36
+      ],
+      "texto": "Realização de projetos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "21 Montanha + 22 Caminhos",
+      "cartas": [
+        21,
+        22
+      ],
+      "texto": "Justiça no caminho da pessoa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "21 Montanha + 23 Rato",
+      "cartas": [
+        21,
+        23
+      ],
+      "texto": "Aborrecimentos com justiça",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "21 Montanha + 23 Rato + 26 Livros",
+      "cartas": [
+        21,
+        23,
+        26
+      ],
+      "texto": "Aborrecimentos com justiça trabalhista",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "21 Montanha + 26 Livros",
+      "cartas": [
+        21,
+        26
+      ],
+      "texto": "Documentos em geral",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "21 Montanha + 26 Livros + Homem",
+      "cartas": [
+        21,
+        26
+      ],
+      "texto": "Homem ligado a justiça",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "22 Caminhos + 23 Ratos",
+      "cartas": [
+        22,
+        23
+      ],
+      "texto": "Desgastes, aborrecimentos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "22 Caminhos + 23 Ratos + 34 Peixes",
+      "cartas": [
+        22,
+        23,
+        34
+      ],
+      "texto": "Perda de dinheiro",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "22 Caminhos + 24 Coração",
+      "cartas": [
+        22,
+        24
+      ],
+      "texto": "Harmonia no caminho ou amor novo – Várias formas de amar; amor de pai, de mãe, de filha, de irmão",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "22 Caminhos + 26 Livros",
+      "cartas": [
+        22,
+        26
+      ],
+      "texto": "Revelação ou trabalho no caminho",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "22 Caminhos + 27 Carta",
+      "cartas": [
+        22,
+        27
+      ],
+      "texto": "Notícias importantes",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "22 Caminhos + 31 Sol",
+      "cartas": [
+        22,
+        31
+      ],
+      "texto": "Grande acontecimento / Saúde boa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "22 Caminhos + 33 Chave",
+      "cartas": [
+        22,
+        33
+      ],
+      "texto": "Solução ou abertura nos caminhos – Aberto ao público, algo que se tornou público – Decisão importante, várias meios de solucionar algo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "22 Caminhos + 34 Peixes",
+      "cartas": [
+        22,
+        34
+      ],
+      "texto": "Entrada de dinheiro",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "23 Rato + 24 Coração",
+      "cartas": [
+        23,
+        24
+      ],
+      "texto": "Desgaste sentimental",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "23 Rato + 26 Livros",
+      "cartas": [
+        23,
+        26
+      ],
+      "texto": "Trabalho desgastante",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "23 Rato + 31 Sol",
+      "cartas": [
+        23,
+        31
+      ],
+      "texto": "Grande aborrecimento – Perda de energia, anemia, fraqueza, doença",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "23 Rato + 32 Lua + 34 Peixes",
+      "cartas": [
+        23,
+        32,
+        34
+      ],
+      "texto": "Dinheiro ilícito",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "23 Rato + 34 Peixes",
+      "cartas": [
+        23,
+        34
+      ],
+      "texto": "Danos materiais",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "23 Rato + 35 Âncora",
+      "cartas": [
+        23,
+        35
+      ],
+      "texto": "Trabalho desonesto",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "24 Coração + 27 Carta",
+      "cartas": [
+        24,
+        27
+      ],
+      "texto": "Aviso a respeito de sentimentos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "24 Coração + 30 Lírio",
+      "cartas": [
+        24,
+        30
+      ],
+      "texto": "Forte paixão ou relacionamento sério. Relacionamento firme ou início de namoro",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "24 Coração + 36 Cruz",
+      "cartas": [
+        24,
+        36
+      ],
+      "texto": "Realização no amor",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "25 Anel + 26 Livros",
+      "cartas": [
+        25,
+        26
+      ],
+      "texto": "Sociedade profissional",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "25 Anel + 30 Lírio",
+      "cartas": [
+        25,
+        30
+      ],
+      "texto": "Relacionamento sério",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "25 Anel + 31 Sol",
+      "cartas": [
+        25,
+        31
+      ],
+      "texto": "Grande entrada de valores",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "25 Anel + 35 Âncora",
+      "cartas": [
+        25,
+        35
+      ],
+      "texto": "Sociedade profissional",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "26 Livro + 27 Carta",
+      "cartas": [
+        26,
+        27
+      ],
+      "texto": "Notícias / Avisos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "26 Livro + 28 Homem",
+      "cartas": [
+        26,
+        28
+      ],
+      "texto": "Chefe ou superior",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "26 Livro + 29 Mulher",
+      "cartas": [
+        26,
+        29
+      ],
+      "texto": "Mulher reveladora",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "26 Livro + 32 Lua",
+      "cartas": [
+        26,
+        32
+      ],
+      "texto": "Méritos e promoção profissional – segredo, algo oculto",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "26 Livro + 32 Lua + 33 Chave",
+      "cartas": [
+        26,
+        32,
+        33
+      ],
+      "texto": "Segredos íntimos revelados – Revelação de segredo muito escondido",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "26 Livro + 35 Âncora",
+      "cartas": [
+        26,
+        35
+      ],
+      "texto": "Trabalho seguro",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "27 Carta + 31 Sol",
+      "cartas": [
+        27,
+        31
+      ],
+      "texto": "Grandes notícias",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "27 Carta + 32 Lua",
+      "cartas": [
+        27,
+        32
+      ],
+      "texto": "Mensagens anônimas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "28 Homem + 31 Sol",
+      "cartas": [
+        28,
+        31
+      ],
+      "texto": "Homem saudável e progressista",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "28 Homem + 34 Peixes",
+      "cartas": [
+        28,
+        34
+      ],
+      "texto": "Homem ligado a negócios – Empresário",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "29 Dama + 34 Peixes",
+      "cartas": [
+        29,
+        34
+      ],
+      "texto": "Mulher materialista ou ligada aos negócios",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "30 Lírios + 31 Sol",
+      "cartas": [
+        30,
+        31
+      ],
+      "texto": "Paz que traz progresso e crescimento no casamento ou casamento de filhos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "31 Sol + 33 Chave",
+      "cartas": [
+        31,
+        33
+      ],
+      "texto": "Abertura para progresso ou progresso nos negócios",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "31 Sol + 34 Peixes",
+      "cartas": [
+        31,
+        34
+      ],
+      "texto": "Grande entrada de dinheiro",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "32 Lua + 33 Chave",
+      "cartas": [
+        32,
+        33
+      ],
+      "texto": "Solução com méritos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "32 Lua + 34 Peixes",
+      "cartas": [
+        32,
+        34
+      ],
+      "texto": "Méritos ou êxito nos negócios – Reconhecimento financeiro, negócios criativos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "32 Lua + 36 Cruz",
+      "cartas": [
+        32,
+        36
+      ],
+      "texto": "Triunfo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "33 Chave + 34 Peixes",
+      "cartas": [
+        33,
+        34
+      ],
+      "texto": "Riqueza e prosperidade na vida",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "33 Chave + 35 Âncora",
+      "cartas": [
+        33,
+        35
+      ],
+      "texto": "Soluções seguras, sucesso garantido",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "33 Chave + 36 Cruz",
+      "cartas": [
+        33,
+        36
+      ],
+      "texto": "Soluções que traz vitórias para facilitar a consulta. muitas cartas negativas perto de duas positivas deixam a situação mais negativa e complicada. como material didático, a leitura tem que se basear, e muito, na intuição de quem as está abrindo.",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 16 Estrela + 36 Cruz",
+      "cartas": [
+        1,
+        16,
+        36
+      ],
+      "texto": "Líder espiritual",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 31 Sol",
+      "cartas": [
+        1,
+        31
+      ],
+      "texto": "Novo amor, chegada de alguém de sucesso, boa notícia",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 32 Lua",
+      "cartas": [
+        1,
+        32
+      ],
+      "texto": "Chegada ou concretização de um amor ou romance",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 33 Chave",
+      "cartas": [
+        1,
+        33
+      ],
+      "texto": "Mensagem importante, visita importante, jovem importante – Homem importante, homem de confiança",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "1 Cavaleiro + 34 Peixes",
+      "cartas": [
+        1,
+        34
+      ],
+      "texto": "Oportunidade de negócios, realizações materiais, um dinheiro que está chegando",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 18 Cachorro",
+      "cartas": [
+        3,
+        18
+      ],
+      "texto": "Amigo de distante",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 19 Torre",
+      "cartas": [
+        3,
+        19
+      ],
+      "texto": "Mudança interior, novo horizonte, viajar sozinho",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 31 Sol",
+      "cartas": [
+        3,
+        31
+      ],
+      "texto": "Viagem no verão, sucesso no exterior, novo horizonte",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "3 Navio + 32 Lua",
+      "cartas": [
+        3,
+        32
+      ],
+      "texto": "Lua de mel, viagem romântica",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 13 Criança",
+      "cartas": [
+        4,
+        13
+      ],
+      "texto": "Casa nova ou renovação da casa com possibilidade de reformas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 13 Criança + 20 Jardim",
+      "cartas": [
+        4,
+        13,
+        20
+      ],
+      "texto": "Lugar de passeio ao ar livre, situação aberta",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 25 Anel",
+      "cartas": [
+        4,
+        25
+      ],
+      "texto": "Constituição de família, compra, venda ou aluguel de imóvel",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 29 Dama",
+      "cartas": [
+        4,
+        29
+      ],
+      "texto": "Mulher voltada para o lar, mulher caseira",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 33 Chave",
+      "cartas": [
+        4,
+        33
+      ],
+      "texto": "Família importante, compra de imóvel",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "4 Casa + 34 Peixes",
+      "cartas": [
+        4,
+        34
+      ],
+      "texto": "Família rica, casa comercial",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "5 Árvore + 16 Estrela",
+      "cartas": [
+        5,
+        16
+      ],
+      "texto": "Cura, tratamento espiritual",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "5 Árvore + 25 Anel",
+      "cartas": [
+        5,
+        25
+      ],
+      "texto": "Acordo a longo prazo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "5 Árvore + 31 Sol",
+      "cartas": [
+        5,
+        31
+      ],
+      "texto": "Cura física e espiritual",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvens + 19 Torre",
+      "cartas": [
+        6,
+        19
+      ],
+      "texto": "Depressão, confusão mental ou psicológica",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvens + 22 Caminhos",
+      "cartas": [
+        6,
+        22
+      ],
+      "texto": "Indecisão, caminhos confusos, as opções não estão bem claras",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvens + 32 Lua",
+      "cartas": [
+        6,
+        32
+      ],
+      "texto": "Instabilidade emocional, confusão, incerteza",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "6 Nuvens + 34 Peixes",
+      "cartas": [
+        6,
+        34
+      ],
+      "texto": "Incertezas financeiras, época desfavorável para assuntos financeiros",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 19 Torre",
+      "cartas": [
+        7,
+        19
+      ],
+      "texto": "Pensamentos negativos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 32 Lua",
+      "cartas": [
+        7,
+        32
+      ],
+      "texto": "Decepção",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 13 Criança",
+      "cartas": [
+        7,
+        13
+      ],
+      "texto": "Não fale de seus planos para pessoas falsas, ou cuidado com quem se relaciona",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 13 Criança + 17 Cegonha",
+      "cartas": [
+        7,
+        13,
+        17
+      ],
+      "texto": "Gravidez indesejada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Serpente + 15 Urso",
+      "cartas": [
+        7,
+        15
+      ],
+      "texto": "Traição afetiva",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Cobra + 21 Montanha",
+      "cartas": [
+        7,
+        21
+      ],
+      "texto": "Inimigo poderoso promovendo traições",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "7 Cobra + 29 Dama",
+      "cartas": [
+        7,
+        29
+      ],
+      "texto": "Mulher sedutora, sensual, falsa, astuta e inteligente",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 13 Criança",
+      "cartas": [
+        8,
+        13
+      ],
+      "texto": "Fim da infância para iniciar a fase da maturidade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 13 Criança + 17 Cegonha",
+      "cartas": [
+        8,
+        13,
+        17
+      ],
+      "texto": "Aborto espontâneo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 17 Cegonha",
+      "cartas": [
+        8,
+        17
+      ],
+      "texto": "Tédio, monotonia, falta de metas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 19 Torre",
+      "cartas": [
+        8,
+        19
+      ],
+      "texto": "Fim da solidão",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 21 Montanha",
+      "cartas": [
+        8,
+        21
+      ],
+      "texto": "Perdas na justiça",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 22 Caminhos",
+      "cartas": [
+        8,
+        22
+      ],
+      "texto": "Fim da estrada, caminhos fechados, não há opções",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 27 Carta",
+      "cartas": [
+        8,
+        27
+      ],
+      "texto": "Mensagem perdida, falta de comunicação",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 29 Dama",
+      "cartas": [
+        8,
+        29
+      ],
+      "texto": "Mulher deprimida, doente",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "8 Caixão + 32 Lua",
+      "cartas": [
+        8,
+        32
+      ],
+      "texto": "Perda da criatividade, doença mental",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "9 Buquê + 19 Torre",
+      "cartas": [
+        9,
+        19
+      ],
+      "texto": "Estar de bem consigo mesmo, sair da solidão, conseguir exteriorizar sua alegria",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "9 Buquê + 26 Livro",
+      "cartas": [
+        9,
+        26
+      ],
+      "texto": "Estudos bem sucedidos, grande aprendizado",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "9 Buquê + 29 Dama",
+      "cartas": [
+        9,
+        29
+      ],
+      "texto": "Mulher bonita, feliz e atraente",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 6 Nuvem",
+      "cartas": [
+        10,
+        6
+      ],
+      "texto": "Fim de tristeza com sofrimento e lágrimas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 11 Chicote",
+      "cartas": [
+        10,
+        11
+      ],
+      "texto": "Fim de sofrimento",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 13 Criança",
+      "cartas": [
+        10,
+        13
+      ],
+      "texto": "Renovação de vida com eliminação de velhos hábitos ou vícios",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 13 Criança + 17 Cegonha",
+      "cartas": [
+        10,
+        13,
+        17
+      ],
+      "texto": "Aborto provocado",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 19 Torre",
+      "cartas": [
+        10,
+        19
+      ],
+      "texto": "Isolamento interrompido",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "10 Foice + 31 Sol",
+      "cartas": [
+        10,
+        31
+      ],
+      "texto": "Sucesso rápido sem muita estabilidade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 19 Torre",
+      "cartas": [
+        11,
+        19
+      ],
+      "texto": "Autoridade policial, autoflagelo, autopunição, perturbação espiritual",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 28 Homem + 29 Dama",
+      "cartas": [
+        11,
+        28,
+        29
+      ],
+      "texto": "Influencias negativas no relacionamento",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 31 Sol",
+      "cartas": [
+        11,
+        31
+      ],
+      "texto": "Competição, sexo",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "11 Chicote + 32 Lua",
+      "cartas": [
+        11,
+        32
+      ],
+      "texto": "Pode indicar magia, trabalho feito, conflito",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "12 Corujas + 16 Estrela",
+      "cartas": [
+        12,
+        16
+      ],
+      "texto": "Encontro de almas gêmeas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "12 Corujas + 18 Cachorro",
+      "cartas": [
+        12,
+        18
+      ],
+      "texto": "Confraternização",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "12 Coruja + 20 Jardim + 24 Coração",
+      "cartas": [
+        12,
+        20,
+        24
+      ],
+      "texto": "Grupo de pessoas reunidas para prática do bem, da caridade – Casal de namorados em situação amorosa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 14 Raposa",
+      "cartas": [
+        13,
+        14
+      ],
+      "texto": "Não ser ingênuo diante de pessoas espertas e mentirosas, use sua intuição para identificar tais pessoas",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 16 Estrela",
+      "cartas": [
+        13,
+        16
+      ],
+      "texto": "Proteção do anjo de guarda",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 22 Caminhos",
+      "cartas": [
+        13,
+        22
+      ],
+      "texto": "Irmãos gêmeos, várias novidades",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 25 Anel",
+      "cartas": [
+        13,
+        25
+      ],
+      "texto": "Adoção de criança",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "13 Criança + 26 Livro",
+      "cartas": [
+        13,
+        26
+      ],
+      "texto": "Adolescente em fase escolar",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 18 Cachorro",
+      "cartas": [
+        14,
+        18
+      ],
+      "texto": "Amigo falso, interesseiro",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "14 Raposa + 21 Montanha",
+      "cartas": [
+        14,
+        21
+      ],
+      "texto": "Advogado astuto, homem ligado a justiça sem princípios morais",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 16 Estrela",
+      "cartas": [
+        15,
+        16
+      ],
+      "texto": "Pessoa dotada de grande força, proteção espiritual",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 21 Montanha",
+      "cartas": [
+        15,
+        21
+      ],
+      "texto": "Capacidade para vencer obstáculos – Disputa judicial",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 22 Caminhos",
+      "cartas": [
+        15,
+        22
+      ],
+      "texto": "Bissexualidade, paixão dupla, pessoa dividida na vida amorosa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 23 Rato + 24 Coração",
+      "cartas": [
+        15,
+        23,
+        24
+      ],
+      "texto": "Amor doentio",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 25 Anel",
+      "cartas": [
+        15,
+        25
+      ],
+      "texto": "Acordo financeiro ruim, relacionamento onde impera o ciúme, brigas e atração sexual",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "15 Urso + 26 Livro",
+      "cartas": [
+        15,
+        26
+      ],
+      "texto": "Documentos financeiros importantes",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 18 Cachorro",
+      "cartas": [
+        16,
+        18
+      ],
+      "texto": "Amigo ou mentor espiritual, proteção, amigo famoso",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 21 Montanha",
+      "cartas": [
+        16,
+        21
+      ],
+      "texto": "Justiça divina",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 23 Rato",
+      "cartas": [
+        16,
+        23
+      ],
+      "texto": "Falta de brilho pessoal, pessoa sem proteção espiritual, males espirituais, pessoa vampirizada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrelas + 26 Livro",
+      "cartas": [
+        16,
+        26
+      ],
+      "texto": "Estudos esotéricos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 27 Carta",
+      "cartas": [
+        16,
+        27
+      ],
+      "texto": "Comunicação mediúnica, canal aberto com a espiritualidade",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 28 Homem",
+      "cartas": [
+        16,
+        28
+      ],
+      "texto": "Homem famoso, homem de destaque na sua área de atuação",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "16 Estrela + 32 Lua",
+      "cartas": [
+        16,
+        32
+      ],
+      "texto": "Sucesso, fama",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "17 Cegonha + 10 Foice",
+      "cartas": [
+        17,
+        10
+      ],
+      "texto": "Mudança repentina",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "17 Cegonha + 21 Montanha",
+      "cartas": [
+        17,
+        21
+      ],
+      "texto": "Novidade sobre papelada, documentos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "17 Cegonha + 29 Dama",
+      "cartas": [
+        17,
+        29
+      ],
+      "texto": "Mulher flexível, de mente aberta",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "17 Cegonha + 34 Peixes",
+      "cartas": [
+        17,
+        34
+      ],
+      "texto": "Gravidez",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "18 Cachorro + 26 Livro",
+      "cartas": [
+        18,
+        26
+      ],
+      "texto": "Amigo inteligente, tímido",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 22 Caminhos",
+      "cartas": [
+        19,
+        22
+      ],
+      "texto": "Seguir sozinho",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 29 Dama",
+      "cartas": [
+        19,
+        29
+      ],
+      "texto": "Mulher solitária",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "19 Torre + 31 Sol",
+      "cartas": [
+        19,
+        31
+      ],
+      "texto": "Proteção espiritual, fortalecimento da estrutura pessoal",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "20 Jardim + 27 Carta",
+      "cartas": [
+        20,
+        27
+      ],
+      "texto": "Convite para evento público, convite para festa grande",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "20 Jardim + 31 Sol",
+      "cartas": [
+        20,
+        31
+      ],
+      "texto": "Sucesso público ou um evento de sucesso",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "20 Jardim + 32 Lua",
+      "cartas": [
+        20,
+        32
+      ],
+      "texto": "Reconhecimento social",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "20 Jardim + 34 Peixes",
+      "cartas": [
+        20,
+        34
+      ],
+      "texto": "Aumento grande de clientes",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "21 Montanha + 24 Coração",
+      "cartas": [
+        21,
+        24
+      ],
+      "texto": "Sentimentos bloqueados, coração endurecido",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "21 Montanha + 32 Lua",
+      "cartas": [
+        21,
+        32
+      ],
+      "texto": "Inimigo oculto",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "22 Caminhos + 25 Aliança",
+      "cartas": [
+        22,
+        25
+      ],
+      "texto": "Várias ofertas, essa combinação quando aparece é porque um dos cônjuges está pensando em separação",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "23 Ratos + 27 Carta",
+      "cartas": [
+        23,
+        27
+      ],
+      "texto": "Falta de notícias, correspondência extraviada, perda de documentos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "23 Rato + 28 Homem + 29 Dama",
+      "cartas": [
+        23,
+        28,
+        29
+      ],
+      "texto": "Fim de relacionamento amoroso, relacionamento muito desgastado",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "23 Ratos + 32 Lua",
+      "cartas": [
+        23,
+        32
+      ],
+      "texto": "Depressão, insegurança, insônia",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "24 Coração + 25 Anel + 26 Livro",
+      "cartas": [
+        24,
+        25,
+        26
+      ],
+      "texto": "Dedicação, entrega e compromisso com o trabalho, típico “vestir a camisa da empresa”",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "24 Coração + 29 Dama",
+      "cartas": [
+        24,
+        29
+      ],
+      "texto": "Mulher apaixonada, dedicada",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "24 Coração + 31 Sol",
+      "cartas": [
+        24,
+        31
+      ],
+      "texto": "Romance sexual, novo amor, paixão",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "24 Coração + 32 Lua",
+      "cartas": [
+        24,
+        32
+      ],
+      "texto": "Romance que pode se transformar em algo duradouro",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "24 Coração + 33 Chave",
+      "cartas": [
+        24,
+        33
+      ],
+      "texto": "Alguém abrirá o coração, sentimentos serão revelados, alguém de coração aberto",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "24 Coração + 34 Peixes",
+      "cartas": [
+        24,
+        34
+      ],
+      "texto": "Satisfação material, profundeza de sentimentos, pessoa apegada a matéria",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "25 Anel + 27 Carta",
+      "cartas": [
+        25,
+        27
+      ],
+      "texto": "Acordo escrito, convite de casamento – Declaração de amor, carta de amor, início de relacionamento – Proposta de casamento, sociedade ou emprego",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "25 Anel + 29 Dama",
+      "cartas": [
+        25,
+        29
+      ],
+      "texto": "Mulher casada, comprometida",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "26 Livros + 31 Sol",
+      "cartas": [
+        26,
+        31
+      ],
+      "texto": "Sucesso nos estudos, informações importantes",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "26 Livros + 33 Chave",
+      "cartas": [
+        26,
+        33
+      ],
+      "texto": "Segredo que será revelado, documento importante, portas abertas para emprego",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "26 Livros + 34 Peixes",
+      "cartas": [
+        26,
+        34
+      ],
+      "texto": "Multiplicação de conhecimento",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "27 Carta + 34 Peixes",
+      "cartas": [
+        27,
+        34
+      ],
+      "texto": "Documentos financeiros",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "29 Dama + 30 Lírios",
+      "cartas": [
+        29,
+        30
+      ],
+      "texto": "Mulher aposentada, paciente, tranquila",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "29 Dama + 32 Lua",
+      "cartas": [
+        29,
+        32
+      ],
+      "texto": "Mulher intuitiva, mulher criativa",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "29 Dama + 34 Peixes",
+      "cartas": [
+        29,
+        34
+      ],
+      "texto": "Mulher de negócios, mulher rica",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "29 Dama + 36 Cruz",
+      "cartas": [
+        29,
+        36
+      ],
+      "texto": "Mulher religiosa, sobrecarregada ou sofrida",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "30 Lírios + 32 Lua",
+      "cartas": [
+        30,
+        32
+      ],
+      "texto": "Romance com um homem maduro, segurança emocional",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "30 Lírio + 34 Peixes",
+      "cartas": [
+        30,
+        34
+      ],
+      "texto": "Negócios honestos",
+      "fonte": "Linha das Águas"
+    },
+    {
+      "titulo": "34 Peixes + 36 Cruz",
+      "cartas": [
+        34,
+        36
+      ],
+      "texto": "Negócio difícil",
+      "fonte": "Linha das Águas"
+    }
+  ],
+  "polaridadeLinhaAguas": {
+    "positivas": [
+      1,
+      3,
+      5,
+      9,
+      12,
+      13,
+      16,
+      17,
+      18,
+      21,
+      24,
+      25,
+      26,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "neutras": [
+      11,
+      19,
+      20,
+      22,
+      27,
+      28,
+      29
+    ],
+    "negativas": [
+      2,
+      6,
+      7,
+      8,
+      10,
+      14,
+      15,
+      23
+    ]
+  }
+}
