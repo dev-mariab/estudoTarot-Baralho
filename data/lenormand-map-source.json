@@ -1,0 +1,664 @@
+{
+  "titulo": "Mapa do Baralho Cigano",
+  "aviso": "Transcrição do conteúdo textual das páginas do PDF. A organização visual original pode alterar a ordem do texto extraído. Leituras simbólicas não substituem orientação profissional.",
+  "paginas": [
+    {
+      "pagina": 1,
+      "categoria": "Apresentação",
+      "titulo": "Mapa do Baralho Cigano",
+      "texto": "Mapa do Baralho Cigano"
+    },
+    {
+      "pagina": 2,
+      "categoria": "Carta",
+      "titulo": "01 • O Cavaleiro",
+      "texto": "Significado Geral: Representa movimento, chegada de novidades, alguém ou algo se aproximando. Traz ação, atitude, mudanças rápidas e notícias. Costuma ser um aviso de que algo está vindo em sua direção.\nPalavras-chave: Mudança • Agilidade • Visita • Proatividade • Notícia\nNaipe Associado: 9 de Copas: Desejos se realizando, satisfação emocional, boas notícias a caminho. Essa carta intensifica o aspecto positivo do Cavaleiro, especialmente em assuntos do coração\nPontos positivos X Negativos: Positivos: Boas notícias, ação rápida, avanço em alguma área da vida. Negativos: Impulsividade, atitudes apressadas que geram arrependimento.\nConselho: Mova-se! Não espere, tome inciativa.\nExemplo de Combinação: O Cavaleiro + O Coração Uma nova paixão está chegando ou um pretendente se aproxima com boas intenções.",
+      "carta": 1,
+      "imagem": "images/lenormand/card-01.webp"
+    },
+    {
+      "pagina": 3,
+      "categoria": "Carta",
+      "titulo": "02 • O Trevo",
+      "texto": "Significado Geral: Representa sorte passageira, oportunidades inesperadas, situações temporárias e leves. Também pode indicar obstáculos pequenos ou resolvíveis. É a carta dos imprevistos que tanto podem ser positivos quanto exigirem atenção rápida.\nPalavras-chave: Sorte • Oportunidade • Leveza • Improviso • Obstáculo pequeno\nNaipe Associado: 6 de Ouros : Generosidade, ajuda recebida ou oferecida, equilíbrio de trocas. Traz a ideia de ganhar algo sem esperar ou uma segunda chance.\nPontos positivos X Negativos: Positivos: Sorte momentânea, solução rápida, bênçãos inesperadas. Negativos: Instabilidade, distração, problemas passageiros que se repetem.\nConselho: Aproveite a oportunidade, mas aja com rapidez!\nExemplo de Combinação: O Trevo + O Caminho Uma escolha repentina traz sorte ou resolve um impasse inesperadamente.",
+      "carta": 2,
+      "imagem": "images/lenormand/card-02.webp"
+    },
+    {
+      "pagina": 4,
+      "categoria": "Carta",
+      "titulo": "03 • O Navio",
+      "texto": "Significado Geral: Representa viagens, mudanças, deslocamentos físicos ou emocionais. Também fala de progresso, comércio, trocas com o exterior e chegada de algo que está distante. É uma carta de movimento lento, mas constante.\nPalavras-chave: Viagem • Mudança • Distância • Progresso • Transição\nNaipe Associado: 10 de espadas: Finalizações, término de ciclos, afastamentos. Potencializa o lado mais doloroso do Navio quando há separação ou rupturas necessárias para seguir em frente.\nPontos positivos X Negativos: Positivos: Novos horizontes, evolução, chegada de algo desejado. Negativos: Demora, distanciamento, frieza emocional.\nConselho: Aceite o movimento da vida, mesmo mudanças lentas te levam adiante.\nExemplo de Combinação: Navio + Livro Viagem para estudo ou aprendizado à distância. Pode indicar intercâmbio ou evolução intelectual.",
+      "carta": 3,
+      "imagem": "images/lenormand/card-03.webp"
+    },
+    {
+      "pagina": 5,
+      "categoria": "Carta",
+      "titulo": "04 • A Casa",
+      "texto": "Significado Geral: Simboliza o lar, a família, segurança, estrutura e tudo que é familiar. Também pode representar o interior da pessoa, sua zona de conforto ou imóveis em geral.\nPalavras-chave: Lar • Segurança • Estabilidade • Intimidade • Família\nNaipe Associado: Rei de Copas: Figura paterna, emocionalmente estável, alguém confiável. Intensifica os aspectos de proteção, apoio familiar e maturidade emocional da carta.\nPontos positivos X Negativos: Positivos: Proteção, estrutura sólida, confiança nos laços familiares. Negativos: Estagnação, medo de sair da zona de conforto, possessividade.\nConselho: Valorize suas raízes, mas não se prenda a tudo que é seguro demais.\nExemplo de Combinação: Casa + Árvore Estabilidade sólida e duradoura; um lar saudável e com raízes profundas.",
+      "carta": 4,
+      "imagem": "images/lenormand/card-04.webp"
+    },
+    {
+      "pagina": 6,
+      "categoria": "Carta",
+      "titulo": "05 • A Árvore",
+      "texto": "Significado Geral: Representa crescimento, saúde, espiritualidade, raízes e conexões profundas. Fala de processos lentos e duradouros, com foco em equilíbrio, estabilidade e evolução pessoal ou familiar.\nPalavras-chave: Saúde • Crescimento • Espiritualidade • Raízes • Tempo\nNaipe Associado: 7 de Copas: Sonhos, intuição, escolhas emocionais. Traz um aspecto mais espiritual e subjetivo à carta, reforçando conexões profundas e reflexões internas.\nPontos positivos X Negativos: Positivos: Evolução consistente, estabilidade emocional, cura. Negativos: Estagnação, lentidão, problemas crônicos (especialmente de saúde).\nConselho: Confie no processo. Tudo o que é sólido leva tempo para crescer.\nExemplo de Combinação: Árvore + Nuvens Problemas de saúde emocional ou confusão espiritual; necessidade de clareza para alcançar equilíbrio.",
+      "carta": 5,
+      "imagem": "images/lenormand/card-05.webp"
+    },
+    {
+      "pagina": 7,
+      "categoria": "Carta",
+      "titulo": "06 • As Nuvens",
+      "texto": "Significado Geral: Simboliza confusão, dúvidas, incertezas, instabilidade mental ou emocional. Representa também momentos de pouca clareza, desentendimentos e fases nebulosas. A carta alerta sobre a falta de visão ou entendimento completo de uma situação.\nPalavras-chave: Dúvida • Confusão • Instabilidade • Ansiedade • Ilusão\nNaipe Associado: Rei de Paus: Figura impulsiva, autoritária, mas com grande energia de ação. Pode representar alguém dominante que influencia a confusão mental ou gera desentendimento.\nPontos positivos X Negativos: Positivos: Capacidade de questionar, alerta contra ilusões. Negativos: Falta de clareza, pensamentos negativos,.\nConselho: Espere as nuvens se dissiparem antes de tomar qualquer decisão.\nExemplo de Combinação: Nuvens + Chicote Discussões acaloradas causadas por mal-entendidos ou pensamentos distorcidos.",
+      "carta": 6,
+      "imagem": "images/lenormand/card-06.webp"
+    },
+    {
+      "pagina": 8,
+      "categoria": "Carta",
+      "titulo": "07 • A Cobra",
+      "texto": "Significado Geral: Representa falsidade, traição, sedução, manipulação e energia feminina intensa. Pode indicar pessoas invejosas ou situações que exigem cautela e instinto de autopreservação. Também carrega aspectos de sabedoria e estratégia.\nPalavras-chave: Traição • Inveja • Sedução • Manipulação • Cautela\nNaipe Associado: Dama de Paus: Mulher forte, estratégica, envolvente, mas que também pode ser rival ou falsa. Potencializa o lado sedutor e manipulador da carta.\nPontos positivos X Negativos: Positivos: Astúcia, inteligência estratégica, poder de atração. Negativos: Mentiras, rivalidades, armadilhas, relações tóxicas..\nConselho: Nem toda beleza é confiável. Siga seu instinto e mantenha distância do que te causa dúvida.\nExemplo de Combinação: Cobra + Peixes Manipulação por interesse financeiro ou sedução ligada a ganhos materiais.",
+      "carta": 7,
+      "imagem": "images/lenormand/card-07.webp"
+    },
+    {
+      "pagina": 9,
+      "categoria": "Carta",
+      "titulo": "08 • O Caixão",
+      "texto": "Significado Geral: Representa encerramentos, transformações profundas, perdas e términos necessários. Pode indicar luto, fim de ciclos ou mudanças inevitáveis que abrem espaço para algo novo. Está associada à regeneração e renascimento após o fim.\nPalavras-chave: Fim • Transformação • Perda • Desapego • Transição\nNaipe Associado: 9 de Ouros: Isolamento, independência, colheita após esforço. Pode representar o fim de uma dependência ou o encerramento de algo que agora precisa andar sozinho.\nPontos positivos X Negativos: Positivos: Libertação, encerramento de ciclos negativos, recomeços. Negativos: Luto, estagnação, depressão, resistência à mudança.\nConselho: Nem todo fim é perda. Às vezes, é só o início de um novo ciclo.\nExemplo de Combinação: Caixão + Criança Fim da inocência ou de uma fase leve; amadurecimento forçado ou renascimento após dor.",
+      "carta": 8,
+      "imagem": "images/lenormand/card-08.webp"
+    },
+    {
+      "pagina": 10,
+      "categoria": "Carta",
+      "titulo": "09 • O Buquê",
+      "texto": "Significado Geral: Simboliza alegria, presente, gentileza, beleza e harmonia. É uma carta positiva que fala de recompensas, reconhecimento, momentos felizes e relações agradáveis. Também pode indicar alguém encantador ou um gesto carinhoso.\nPalavras-chave: Alegria • Presente • Gratidão • Harmonia • Encanto\nNaipe Associado: Rainha de Espadas: Mulher inteligente, independente, que pode parecer fria, mas busca harmonia. Acrescenta racionalidade à beleza do Buquê.\nPontos positivos X Negativos: Positivos: Bênçãos inesperadas, celebrações, reconciliação, elogios. Negativos: Carência de validação, relações que agradam apenas na aparência.\nConselho: Valorize os pequenos gestos, eles tornam a vida mais leve e bonita.\nExemplo de Combinação: Buquê + Montanha A alegria pode demorar a chegar, mas será conquistada após superar desafios.",
+      "carta": 9,
+      "imagem": "images/lenormand/card-09.webp"
+    },
+    {
+      "pagina": 11,
+      "categoria": "Carta",
+      "titulo": "10 • A Foice",
+      "texto": "Significado Geral: Representa cortes rápidos, decisões bruscas, rupturas e colheitas. Pode indicar algo que chega ao fim de forma inesperada, acidentes, separações ou a necessidade de agir com firmeza. Também está ligada a mudanças súbitas e definitivas.\nPalavras-chave: Corte • Fim repentino • Ruptura • Colheita • Decisão\nNaipe Associado: Valete de Ouros: Juventude prática, novas ideias que podem substituir o velho. Traz o aviso de que o corte pode ser necessário para abrir espaço ao novo.\nPontos positivos X Negativos: Positivos: Libertação rápida, limpeza necessária, final de situações desgastantes. Negativos: Perdas inesperadas, decisões impulsivas, rompimentos dolorosos.\nConselho: Algumas coisas precisam ser cortadas para que outras possam florescer.\nExemplo de Combinação: Foice + Torre Corte drástico em algo institucional ou encerramento de um ciclo solitário e rígido.",
+      "carta": 10,
+      "imagem": "images/lenormand/card-10.webp"
+    },
+    {
+      "pagina": 12,
+      "categoria": "Carta",
+      "titulo": "11 • O Chicote",
+      "texto": "Significado Geral: Simboliza conflitos, repetições, vícios, discussões, tensões e padrões que se repetem. Pode indicar brigas, excesso de cobrança, autossabotagem ou hábitos nocivos. Também está ligada à energia sexual intensa ou reprimida.\nPalavras-chave: Conflito • Repetição • Vício • Tensão • Disciplina\nNaipe Associado: Valete de Paus: Jovem impulsivo, cheio de energia, às vezes imaturo. Reforça a pressa, explosões e comportamento repetitivo.\nPontos positivos X Negativos: Positivos: Força de vontade para romper padrões, energia intensa canalizada de forma produtiva. Negativos: Discussões, agressividade, vícios, insistência em algo destrutivo.\nConselho: Pare de repetir o que te machuca. Quebre o ciclo antes que ele se quebre com você.\nExemplo de Combinação: Chicote + Cegonha Mudanças causadas por conflitos ou por rompimento com padrões repetitivos.",
+      "carta": 11,
+      "imagem": "images/lenormand/card-11.webp"
+    },
+    {
+      "pagina": 13,
+      "categoria": "Carta",
+      "titulo": "12 • Os Pássaros",
+      "texto": "Significado Geral: Representa comunicação, conversa, ansiedade, movimentação mental, reuniões ou troca de ideias. Pode indicar um casal, fofocas, nervosismo ou agitação emocional. É uma carta dinâmica, ligada à expressão e ao pensamento rápido.\nPalavras-chave: Comunicação • Ansiedade • Diálogo • Nervosismo • Parcerias\nNaipe Associado: 7 de Ouros – Espera com expectativa, ansiedade por resultados. Traz um tom de impaciência ou preocupação com o futuro.\nPontos positivos X Negativos: Positivos: Conversas esclarecedoras, trocas produtivas, leveza e socialização. Negativos: Fofocas, excesso de pensamentos, preocupações desnecessárias.\nConselho: Fale, mas também escute. O equilíbrio está na troca, não no excesso.\nExemplo de Combinação: Pássaros + Urso Conversas tensas com pessoas controladoras; fofocas que envolvem autoridade ou ciúmes.",
+      "carta": 12,
+      "imagem": "images/lenormand/card-12.webp"
+    },
+    {
+      "pagina": 14,
+      "categoria": "Carta",
+      "titulo": "13 • A Criança",
+      "texto": "Significado Geral: Simboliza novos começos, inocência, pureza, imaturidade e leveza. Pode representar uma criança literal, um novo projeto ou uma fase inicial. Também indica ingenuidade ou atitudes despreocupadas.\nPalavras-chave: Início • Inocência • Leveza • Imaturidade • Renovação\nNaipe Associado: Valete de Espadas: Jovem curioso, observador, inteligente, mas impulsivo. Reforça o aspecto mental e de aprendizado da criança.\nPontos positivos X Negativos: Positivos: Renovação, espontaneidade, criatividade, abertura ao novo. Negativos: Imaturidade, falta de responsabilidade, ingenuidade perigosa.\nConselho: Permita-se recomeçar com leveza, mas sem perder a consciência dos riscos.\nExemplo de Combinação: Criança + Foice Corte súbito em algo que estava começando ou perda de inocência diante de uma situação inesperada.",
+      "carta": 13,
+      "imagem": "images/lenormand/card-13.webp"
+    },
+    {
+      "pagina": 15,
+      "categoria": "Carta",
+      "titulo": "14 • A Raposa",
+      "texto": "Significado Geral: Representa astúcia, desconfiança, esperteza, estratégias ocultas e falsidade. Pode indicar alguém manipulador, situações enganosas ou a necessidade de observar melhor antes de agir. Também remete ao trabalho, principalmente rotinas.\nPalavras-chave: Astúcia • Desconfiança • Manipulação • Cautela\nNaipe Associado: 9 de Paus: Alerta, cautela, preparação para lidar com conflitos. Reforça o senso de vigilância da carta.\nPontos positivos X Negativos: Positivos: Inteligência estratégica, instinto apurado, proteção contra enganos. Negativos: Mentiras, sabotagem, inveja, atitudes dissimuladas.\nConselho: Nem tudo é o que parece. Observe antes de confiar e aja com inteligência.\nExemplo de Combinação: Raposa + Coração Relação amorosa marcada por desconfiança ou manipulação emocional.",
+      "carta": 14,
+      "imagem": "images/lenormand/card-14.webp"
+    },
+    {
+      "pagina": 16,
+      "categoria": "Carta",
+      "titulo": "15 • O Urso",
+      "texto": "Significado Geral: Representa força, poder, autoridade, ciúmes, possessividade e excesso. Pode indicar uma figura controladora (mãe, chefe, parceiro), mas também proteção intensa. Está ligada a questões de domínio, gula ou finanças.\nPalavras-chave: Força • Ciúmes • Controle • Proteção • Excesso\nNaipe Associado: 10 de Paus: Peso, sobrecarga, esforço exagerado. Amplifica a energia de excesso e domínio da carta.\nPontos positivos X Negativos: Positivos: Apoio poderoso, proteção forte, liderança assertiva. Negativos: Invasão, possessividade, manipulação emocional ou financeira.\nConselho: Use sua força com sabedoria — poder sem equilíbrio se torna opressão.\nExemplo de Combinação: Urso + Carta Alguém tenta controlar ou manipular por meio de mensagens, comunicações ou documentos.",
+      "carta": 15,
+      "imagem": "images/lenormand/card-15.webp"
+    },
+    {
+      "pagina": 17,
+      "categoria": "Carta",
+      "titulo": "16 • A Estrela",
+      "texto": "Significado Geral: Simboliza esperança, fé, espiritualidade, proteção divina, inspiração e conexão com o universo. É uma carta altamente positiva, que indica luz no fim do túnel, caminhos iluminados e direção espiritual.\nPalavras-chave: Esperança • Fé • Intuição • Inspiração • Proteção\nNaipe Associado: 6 de Copas: Memórias, nostalgia, pureza emocional. Reforça a sensibilidade e o aspecto emocional da Estrela, ligada à fé e à confiança no bem.\nPontos positivos X Negativos: Positivos: Conexão espiritual, orientação segura, realização de sonhos. Negativos: Idealização excessiva, fuga da realidade, falsas esperanças.\nConselho: Mantenha a fé. Mesmo que você não veja, há uma força maior guiando seus passos.\nExemplo de Combinação: Estrela + Livro Revelações espirituais ou estudos ligados à fé e à sabedoria oculta.",
+      "carta": 16,
+      "imagem": "images/lenormand/card-16.webp"
+    },
+    {
+      "pagina": 18,
+      "categoria": "Carta",
+      "titulo": "17 • A Cegonha",
+      "texto": "Significado Geral: Representa mudanças, transformações positivas, novidades, evolução e chegada de algo novo. Pode indicar gravidez, mudança de residência ou avanço em alguma área da vida. Traz movimento, renovação e adaptação.\nPalavras-chave: Mudança • Renovação • Novidade • Evolução • Transição\nNaipe Associado: Rainha de Copas: Mulher sensível, empática e ligada ao emocional. Reforça o acolhimento e a natureza cíclica e emocional das mudanças representadas pela carta.\nPontos positivos X Negativos: Positivos: Transformações favoráveis, novas oportunidades, crescimento pessoal. Negativos: Instabilidade, medo de mudança, insegurança\nConselho: Aceite o novo com confiança. Mudanças trazem crescimento, mesmo que assustem no começo.\nExemplo de Combinação: Cegonha + Jardim Novidades em eventos sociais ou círculos de amizade; convite para um novo ambiente ou grupo.",
+      "carta": 17,
+      "imagem": "images/lenormand/card-17.webp"
+    },
+    {
+      "pagina": 19,
+      "categoria": "Carta",
+      "titulo": "18 • O Cachorro",
+      "texto": "Significado Geral: Simboliza amizade verdadeira, lealdade, apoio, fidelidade e confiança. Pode representar um amigo próximo, um parceiro leal ou uma relação baseada em respeito mútuo. Também fala de companheirismo e proteção.\nPalavras-chave: Amizade • Lealdade • Companheirismo • Confiança • Apoio\nNaipe Associado: 10 de Copas: Felicidade emocional, harmonia em relações afetivas. Reforça o aspecto afetivo e positivo do Cachorro, destacando alegria nas conexões verdadeiras.\nPontos positivos X Negativos: Positivos: Fidelidade, amizades sinceras, alianças fortes, proteção desinteressada. Negativos: Dependência emocional, submissão, dificuldade de impor limites.\nConselho: Cerque-se de quem é leal. Relações sinceras são tesouros raros, valorize-as.\nExemplo de Combinação: Cachorro + Torre Amizade solitária ou amizade que resiste à distância e ao tempo.",
+      "carta": 18,
+      "imagem": "images/lenormand/card-18.webp"
+    },
+    {
+      "pagina": 20,
+      "categoria": "Carta",
+      "titulo": "19 • A Torre",
+      "texto": "Significado Geral: Representa isolamento, proteção, estruturas rígidas, instituições, limites e introspecção. Também pode indicar a necessidade de se afastar para refletir ou a presença de barreiras emocionais. Está ligada a governos, empresas, espiritualidade e solidão.\nPalavras-chave: Isolamento • Estrutura • Proteção • Distância • Reflexão\nNaipe Associado: 6 de Espadas: Transição mental, afastamento necessário, reflexão antes da mudança. Amplifica o aspecto de recolhimento e necessidade de distância para clareza.\nPontos positivos X Negativos: Positivos: Autonomia, maturidade, visão estratégica, proteção contra confusão externa. Negativos: Solidão, frieza, rigidez, afastamento emocional.\nConselho: Retirar-se às vezes é necessário. Recolha-se para enxergar mais longe.\nExemplo de Combinação: Torre + Estrela Conexão espiritual profunda conquistada na solitude; crescimento interior silencioso.",
+      "carta": 19,
+      "imagem": "images/lenormand/card-19.webp"
+    },
+    {
+      "pagina": 21,
+      "categoria": "Carta",
+      "titulo": "20 • O Jardim",
+      "texto": "Significado Geral: Simboliza o coletivo, eventos sociais, exposição, vida pública, redes, encontros e ambiente externo. Pode indicar convívio, comunidade, visibilidade ou a necessidade de se abrir mais para o mundo.\nPalavras-chave: Social • Evento • Coletivo • Visibilidade • Conexões\nNaipe Associado: 8 de Espadas: Sentimento de prisão mental, julgamentos, medo do olhar externo. Reforça o alerta para os riscos da superexposição ou do julgamento público.\nPontos positivos X Negativos: Positivos: Networking, oportunidades em grupo, visibilidade positiva, conexões agradáveis. Negativos: Exposição excessiva, fofocas, superficialidade nas\nConselho: Escolha bem com quem se conecta. Nem todo convite é uma oportunidade verdadeira.\nExemplo de Combinação: Jardim + Raposa Ambientes sociais com pessoas falsas; cuidado com quem se aproxima em público.",
+      "carta": 20,
+      "imagem": "images/lenormand/card-20.webp"
+    },
+    {
+      "pagina": 22,
+      "categoria": "Carta",
+      "titulo": "21 • A Montanha",
+      "texto": "Significado Geral: Representa obstáculos, desafios, bloqueios e lentidão. Também simboliza resistência, solidez e algo que exige esforço contínuo para ser superado. Pode indicar frieza emocional ou distanciamento entre pessoas.\nPalavras-chave: Obstáculo • Bloqueio • Desafio • Resistência • Lentidão\nNaipe Associado: 8 de Paus: Movimento rápido e oportunidades que podem ser bloqueadas pela Montanha. A combinação mostra contraste: enquanto o 8 de Paus quer agilidade, a Montanha trava e exige paciência.\nPontos positivos X Negativos: Positivos: Persistência, força para superar, estrutura sólida diante das dificuldades. Negativos: Estagnação, distanciamento, rigidez, obstáculos difíceis de transpor.\nConselho: Não desista. Subidas íngremes exigem mais esforço, mas também levam aos melhores pontos de vista.\nExemplo de Combinação: Montanha + Cegonha Mudanças dificultadas ou atrasadas; renovação que exige superação antes de acontecer.",
+      "carta": 21,
+      "imagem": "images/lenormand/card-21.webp"
+    },
+    {
+      "pagina": 23,
+      "categoria": "Carta",
+      "titulo": "22 • Os Caminhos",
+      "texto": "Significado Geral: Simboliza escolhas, decisões, possibilidades e livre-arbítrio. Indica que o consulente está ou estará diante de uma encruzilhada, precisando optar por um rumo. Também fala sobre dúvidas e caminhos alternativos.\nPalavras-chave: Decisão • Escolha • Direção • Alternativas • Livre-arbítrio\nNaipe Associado: Rainha de Ouros: Mulher prática, confiável, que toma decisões pensando na estabilidade. Reforça a importância de escolhas sólidas e conscientes.\nPontos positivos X Negativos: Positivos: Oportunidades, autonomia, novas direções, expansão de possibilidades. Negativos: Indecisão, dúvidas, confusão mental, risco de arrependimento.\nConselho: Você sempre pode escolher, mas toda escolha traz uma renúncia. Decida com clareza.\nExemplo de Combinação: Caminhos + Lua Decisões tomadas por impulso ou intuição confusa; cuidado com ilusões ao escolher um caminho.",
+      "carta": 22,
+      "imagem": "images/lenormand/card-22.webp"
+    },
+    {
+      "pagina": 24,
+      "categoria": "Carta",
+      "titulo": "23 • Os Ratos",
+      "texto": "Significado Geral: Representa perdas, desgaste, ansiedade, roubo, preocupações e deterioração. Pode indicar algo que está sendo corroído aos poucos, seja material, emocional ou energético. Também alerta para pequenas coisas que causam grandes impactos ao longo do tempo.\nPalavras-chave: Perda • Roubo • Desgaste • Ansiedade • Esgotamento\nNaipe Associado: 7 de Paus: Luta constante, estresse, necessidade de defesa. Reforça o cansaço e o enfrentamento de situações que minam energia.\nPontos positivos X Negativos: Positivos: Percepção de algo que precisa ser corrigido antes que se agrave; alerta útil. Negativos: Desperdício, prejuízo, sabotagem silenciosa, estresse acumulado.\nConselho: Pare de ignorar o que está corroendo você aos poucos. Pequenas perdas também machucam.\nExemplo de Combinação: Ratos + Buquê Felicidade sendo desgastada aos poucos; algo aparentemente bom que está te esgotando por trás.",
+      "carta": 23,
+      "imagem": "images/lenormand/card-23.webp"
+    },
+    {
+      "pagina": 25,
+      "categoria": "Carta",
+      "titulo": "24 • O Coração",
+      "texto": "Significado Geral: Simboliza amor, sentimentos profundos, emoções, vínculos afetivos e entrega. Pode indicar uma relação amorosa, paixões, compaixão, afetividade ou tudo aquilo que toca emocionalmente o consulente.\nPalavras-chave: Amor • Emoção • Paixão • Relacionamento • Sentimento\nNaipe Associado: Valete de Copas: Mensageiro romântico, sensível e sonhador. Traz leveza emocional, mas também a possibilidade de ingenuidade no amor.\nPontos positivos X Negativos: Positivos: Afeto verdadeiro, conexão emocional sincera, envolvimento amoroso. Negativos: Emoções desequilibradas, dependência afetiva, ilusão romântica.\nConselho: Ouça seu coração, mas leve sua mente com você. Sentir é importante, desde que não te cegue.\nExemplo de Combinação: Coração + Chicote Relação amorosa marcada por discussões, intensidade ou padrões repetitivos de conflito.",
+      "carta": 24,
+      "imagem": "images/lenormand/card-24.webp"
+    },
+    {
+      "pagina": 26,
+      "categoria": "Carta",
+      "titulo": "25 • O Anel",
+      "texto": "Significado Geral: Representa compromissos, acordos, alianças, contratos e ciclos. Está associada a parcerias duradouras, relacionamentos sérios ou obrigações formais. Também simboliza repetição e continuidade.\nPalavras-chave: Amor • Emoção • Paixão • Relacionamento • Sentimento\nNaipe Associado: Ás de Paus: Início de algo com energia e entusiasmo, especialmente em parcerias. Traz impulso para assumir compromissos com paixão.\nPontos positivos X Negativos: Positivos: Estabilidade em relações, acordos firmes, fidelidade, vínculo confiável. Negativos: Relacionamentos por obrigação, ciclos repetitivos, dificuldade em\nConselho: Assuma compromissos com consciência. Um laço verdadeiro fortalece, mas não deve aprisionar.\nExemplo de Combinação: Anel + Livro Compromisso ou contrato que ainda está oculto; relação ou acordo mantido em segredo.",
+      "carta": 25,
+      "imagem": "images/lenormand/card-25.webp"
+    },
+    {
+      "pagina": 27,
+      "categoria": "Carta",
+      "titulo": "26 • O Livro",
+      "texto": "Significado Geral: Simboliza segredos, conhecimento oculto, estudos, mistérios e aquilo que ainda não foi revelado. Pode indicar aprendizado, documentos, pesquisas ou algo que está sendo mantido em silêncio.\nPalavras-chave: Segredo • Mistério • Estudo • Conhecimento • Ocultação\nNaipe Associado: 10 de Ouros: Estabilidade, heranças, documentos importantes. Traz peso material à carta, indicando registros formais, contratos ou legados.\nPontos positivos X Negativos: Positivos: Sabedoria, aprofundamento, revelações importantes, aprendizado. Negativos: Ocultação, falta de transparência, informações escondidas.\nConselho: Nem tudo está visível. Investigue com calma, a verdade logo será revelada.\nExemplo de Combinação: Livro + Cegonha Revelações trazem mudanças; algo que estava oculto vem à tona e gera transformação.",
+      "carta": 26,
+      "imagem": "images/lenormand/card-26.webp"
+    },
+    {
+      "pagina": 28,
+      "categoria": "Carta",
+      "titulo": "27 • A Carta",
+      "texto": "Significado Geral: Simboliza mensagens, notícias, comunicações, documentos, informações e revelações. Pode indicar conversas importantes, convites, contratos ou qualquer tipo de contato escrito, falado ou virtual.\nPalavras-chave: Mensagem • Notícia • Documento • Comunicação • Revelação\nNaipe Associado: 7 de Espadas: Astúcia, sigilo, desconfiança. Alerta para mensagens com segundas intenções ou comunicações ocultas.\nPontos positivos X Negativos: Positivos: Informações importantes chegando, clareza, abertura de diálogo. Negativos: Mal-entendidos, comunicações distorcidas, notícias inesperadas.\nConselho: Leia nas entrelinhas. Às vezes, a mensagem mais importante é a que não foi dita.\nExemplo de Combinação: Carta + Nuvens Mensagem confusa ou mal interpretada; dificuldade em entender a verdadeira intenção por trás da comunicação.",
+      "carta": 27,
+      "imagem": "images/lenormand/card-27.webp"
+    },
+    {
+      "pagina": 29,
+      "categoria": "Carta",
+      "titulo": "28 • O Homem",
+      "texto": "Significado Geral: Representa o consulente (se for homem) ou um homem importante na situação, como parceiro, amigo, chefe, pai ou figura masculina relevante. A carta mostra atitudes, ações ou influências masculinas no contexto da leitura.\nPalavras-chave: Homem • Atitude • Presença • Racionalidade • Masculinidade\nNaipe Associado: Ás de Copas: Emoções sinceras, início de relação, sentimentos despertando. Acrescenta sensibilidade e conexão emocional ao homem representado.\nPontos positivos X Negativos: Positivos: Ação, iniciativa, presença firme, racionalidade, proteção. Negativos: Rigidez, controle, frieza emocional, ego exagerado.\nConselho: Observe a postura masculina envolvida, atitudes dizem mais que palavras.\nExemplo de Combinação: Homem + Trevo Homem passageiro, oportunidade rápida com figura masculina, ou atitude impulsiva por parte de um homem.",
+      "carta": 28,
+      "imagem": "images/lenormand/card-28.webp"
+    },
+    {
+      "pagina": 30,
+      "categoria": "Carta",
+      "titulo": "29 • A Mulher",
+      "texto": "Significado Geral: Representa a consulente (se for mulher) ou uma mulher importante na situação, como parceira, mãe, amiga, chefe ou figura feminina influente. Também remete à sensibilidade, receptividade e intuição.\nPalavras-chave: Mulher • Intuição • Receptividade • Sensibilidade • Presença feminina\nNaipe Associado: Ás de Espadas: Clareza mental, decisões firmes, comunicação direta. Traz à carta uma mulher que une intuição com racionalidade e coragem.\nPontos positivos X Negativos: Positivos: Empatia, conexão afetiva, intuição aguçada, presença acolhedora. Negativos: Excesso de sensibilidade, passividade, dependência emocional.\nConselho: Confie em sua intuição, ela é sua arma mais forte nesse momento.\nExemplo de Combinação: Mulher + Chicote Mulher envolvida em conflitos repetitivos, discussões ou ciclos emocionais intensos.",
+      "carta": 29,
+      "imagem": "images/lenormand/card-29.webp"
+    },
+    {
+      "pagina": 31,
+      "categoria": "Carta",
+      "titulo": "30 • Os Lírios",
+      "texto": "Significado Geral: Simboliza paz, harmonia, maturidade, pureza, equilíbrio emocional e, em certos contextos, sensualidade. Também pode representar uma figura mais velha, como um mentor, pai ou alguém com sabedoria.\nPalavras-chave: Paz • Harmonia • Maturidade • Serenidade • Sensualidade\nNaipe Associado: Rei de Espadas: Figura sábia, racional, justa, mas distante. Reforça o aspecto de maturidade, lógica e imparcialidade.\nPontos positivos X Negativos: Positivos: Tranquilidade, sabedoria, equilíbrio, resolução pacífica. Negativos: Lentidão, frieza emocional, repressão de desejos ou emoções.\nConselho: Busque equilíbrio e serenidade antes de agir. Maturidade é agir com paz, não com pressa.\nExemplo de Combinação: Lírios + Raposa Aparente calma que esconde intenções manipuladoras; paz fingida ou sabedoria usada com malícia.",
+      "carta": 30,
+      "imagem": "images/lenormand/card-30.webp"
+    },
+    {
+      "pagina": 32,
+      "categoria": "Carta",
+      "titulo": "31 • O Sol",
+      "texto": "Significado Geral: Simboliza sucesso, clareza, vitalidade, força, alegria e conquistas. É uma das cartas mais positivas do baralho, indicando luz sobre qualquer situação e energia para vencer desafios. Ilumina o caminho e dissipa dúvidas.\nPalavras-chave: Sucesso • Clareza • Energia • Alegria • Vitória\nNaipe Associado: Ás de Ouros: Novas oportunidades materiais, prosperidade, estabilidade. Amplifica o brilho do Sol com promessas concretas de sucesso e abundância.\nPontos positivos X Negativos: Positivos: Realizações, conquistas, felicidade plena, verdade revelada. Negativos: Excesso de ego, orgulho, querer controlar tudo com racionalidade.\nConselho: Aproveite a luz que te guia agora, é tempo de brilhar sem medo.\nExemplo de Combinação: Sol + Nuvens Clareza chegando após um período de confusão; a verdade aparece mesmo após incertezas.",
+      "carta": 31,
+      "imagem": "images/lenormand/card-31.webp"
+    },
+    {
+      "pagina": 33,
+      "categoria": "Carta",
+      "titulo": "32 • A Lua",
+      "texto": "Significado Geral: Simboliza emoções, intuição, reconhecimento, sonhos, fases e sensibilidade. Fala sobre o mundo interior, inspiração artística, oscilações emocionais e também sobre prestígio e reputação.\nPalavras-chave: Intuição • Emoção • Reconhecimento • Ciclos\nNaipe Associado: 8 de Copas: Desapego, introspecção, busca interior. Reforça o aspecto emocional e a necessidade de compreender sentimentos profundos.\nPontos positivos X Negativos: Positivos: Sensibilidade aguçada, reconhecimento merecido, conexão espiritual. Negativos: Oscilações de humor, ilusões, confusão emocional, carência.\nConselho: Nem tudo que brilha é razão, confie na sua intuição, mas evite idealizar demais.\nExemplo de Combinação: Lua + Peixes Intuição financeira forte ou instabilidade emocional ligada ao dinheiro; sonhos com abundância.",
+      "carta": 32,
+      "imagem": "images/lenormand/card-32.webp"
+    },
+    {
+      "pagina": 34,
+      "categoria": "Carta",
+      "titulo": "33 • A Chave",
+      "texto": "Significado Geral: Simboliza solução, resposta, oportunidade, acesso e libertação. Indica que algo será resolvido, desvendado ou conquistado. Representa poder de decisão e abertura de caminhos antes bloqueados.\nPalavras-chave: Solução • Resposta • Oportunidade • Liberação • Acesso\nNaipe Associado: 8 de Ouros: Trabalho, esforço contínuo, especialização. Reforça a ideia de que o caminho para a solução passa pelo esforço e dedicação.\nPontos positivos X Negativos: Positivos: Portas se abrindo, resposta clara, superação de obstáculos. Negativos: Negligenciar soluções, abrir o que deveria permanecer fechado, excesso de controle.\nConselho: A resposta que você busca já existe, você só precisa ter coragem de girar a chave.\nExemplo de Combinação: Chave + Coração Solução emocional, resposta sobre assuntos amorosos ou abertura para amar novamente.",
+      "carta": 33,
+      "imagem": "images/lenormand/card-33.webp"
+    },
+    {
+      "pagina": 35,
+      "categoria": "Carta",
+      "titulo": "34 • Os Peixes",
+      "texto": "Significado Geral: Simboliza dinheiro, abundância, fluxo, prosperidade, negócios e liberdade. Está ligada à vida financeira, ganhos, lucros, movimentações econômicas e, em alguns contextos, à espiritualidade fluida.\nPalavras-chave: Dinheiro • Abundância • Lucro • Liberdade • Fluxo\nNaipe Associado: Rei de Ouros: Homem próspero, bom gestor financeiro, voltado à estabilidade material. Traz segurança e sabedoria nos negócios.\nPontos positivos X Negativos: Positivos: Prosperidade, crescimento financeiro, fluidez nas oportunidades. Negativos: Gastos descontrolados, ambição excessiva, perda financeira.\nConselho: Deixe o dinheiro fluir com consciência e equilíbrio entre ganho e propósito é a chave da prosperidade.\nExemplo de Combinação: Peixes + Chicote Discussões por dinheiro, conflitos sobre gastos ou vícios financeiros.",
+      "carta": 34,
+      "imagem": "images/lenormand/card-34.webp"
+    },
+    {
+      "pagina": 36,
+      "categoria": "Carta",
+      "titulo": "35 • A Âncora",
+      "texto": "Significado Geral: Simboliza estabilidade, segurança, firmeza, permanência e conquistas duradouras. Pode representar trabalho, metas alcançadas ou algo que chegou para ficar. Também pode indicar estagnação ou apego excessivo.\nPalavras-chave: Estabilidade • Segurança • Persistência • Firmeza\nNaipe Associado: 9 de Espadas: Ansiedade, preocupações, medo de perder o controle. Alerta para os riscos de se manter preso ao que traz sofrimento.\nPontos positivos X Negativos: Positivos: Base sólida, realização duradoura, confiança no caminho trilhado. Negativos: Estagnação, resistência à mudança, apego a situações que já deveriam ter terminado.\nConselho: Estabilidade é essencial, só não confunda segurança com apego ao que te impede de crescer.\nExemplo de Combinação: Âncora + Casa Estabilidade familiar ou conquista de um lar seguro e duradouro.",
+      "carta": 35,
+      "imagem": "images/lenormand/card-35.webp"
+    },
+    {
+      "pagina": 37,
+      "categoria": "Carta",
+      "titulo": "36 • A Cruz",
+      "texto": "Significado Geral: Simboliza destino, sofrimento, sacrifício, fé, carma e provações. É uma carta profunda, que indica desafios inevitáveis, mas também superações espirituais. Representa aquilo que não pode ser evitado e precisa ser enfrentado com coragem e fé.\nPalavras-chave: Destino • Sacrifício • Fé • Provação • Fim de ciclo\nNaipe Associado: 6 de Paus: Superação, reconhecimento, vitória após esforço. Reforça que o sofrimento traz crescimento e que a conquista virá após a provação.\nPontos positivos X Negativos: Positivos: Resiliência, força espiritual, aprendizado através da dor. Negativos: Sofrimento prolongado, peso emocional, vitimismo, dor cármica.\nConselho: A dor não é o fim, ela é parte do caminho. Tenha fé: há luz depois da cruz.\nExemplo de Combinação: Cruz + Sol Superação de uma fase difícil; sucesso e iluminação após provações profundas.",
+      "carta": 36,
+      "imagem": "images/lenormand/card-36.webp"
+    },
+    {
+      "pagina": 38,
+      "categoria": "Combinações",
+      "titulo": "Combinações — página 38",
+      "texto": "Lírios + Peixes Paz financeira; tranquilidade em questões materiais. \nExemplo de Combinação: Casa + Jardim Reunião familiar agradável; harmonia no ambiente doméstico e social. \nExemplo de Combinação: Ratos + Livro Segredo que corrói aos poucos; preocupação com algo não revelado. \nExemplo de Combinação: Nuvens + Caminhos Dúvida profunda; indecisão que causa confusão e ansiedade. \nExemplo de Combinação: Chicote + Torre Discussões internas; conflito emocional em isolamento. \nExemplo de Combinação: Anel + Peixes Parceria ou contrato financeiro próspero. \nExemplo de Combinação:",
+      "combinacoes": [
+        {
+          "cartas": [
+            30,
+            34
+          ],
+          "titulo": "Lírios + Peixes",
+          "texto": "Paz financeira; tranquilidade em questões materiais.",
+          "pagina": 38
+        },
+        {
+          "cartas": [
+            4,
+            20
+          ],
+          "titulo": "Casa + Jardim",
+          "texto": "Reunião familiar agradável; harmonia no ambiente doméstico e social.",
+          "pagina": 38
+        },
+        {
+          "cartas": [
+            23,
+            26
+          ],
+          "titulo": "Ratos + Livro",
+          "texto": "Segredo que corrói aos poucos; preocupação com algo não revelado.",
+          "pagina": 38
+        },
+        {
+          "cartas": [
+            6,
+            22
+          ],
+          "titulo": "Nuvens + Caminhos",
+          "texto": "Dúvida profunda; indecisão que causa confusão e ansiedade.",
+          "pagina": 38
+        },
+        {
+          "cartas": [
+            11,
+            19
+          ],
+          "titulo": "Chicote + Torre",
+          "texto": "Discussões internas; conflito emocional em isolamento.",
+          "pagina": 38
+        },
+        {
+          "cartas": [
+            25,
+            34
+          ],
+          "titulo": "Anel + Peixes",
+          "texto": "Parceria ou contrato financeiro próspero.",
+          "pagina": 38
+        }
+      ]
+    },
+    {
+      "pagina": 39,
+      "categoria": "Combinações",
+      "titulo": "Combinações — página 39",
+      "texto": "Cegonha + Anel Início de um relacionamento sério ou renovação de um compromisso. \nExemplo de Combinação: Chave + Torre Solução interior; libertação emocional por meio do autoconhecimento. \nExemplo de Combinação: Lírios + Carta Mensagem serena, madura ou pacificadora. \nExemplo de Combinação: Raposa + Urso Manipulação por parte de alguém controlador ou ciumento. \nExemplo de Combinação: Foice + Jardim Corte social; afastamento de grupos ou círculos de convivência. \nExemplo de Combinação: Cruz + Coração Sofrimento afetivo; amor que exige sacrifícios ou causa dor. \nExemplo de Combinação:",
+      "combinacoes": [
+        {
+          "cartas": [
+            17,
+            25
+          ],
+          "titulo": "Cegonha + Anel",
+          "texto": "Início de um relacionamento sério ou renovação de um compromisso.",
+          "pagina": 39
+        },
+        {
+          "cartas": [
+            33,
+            19
+          ],
+          "titulo": "Chave + Torre",
+          "texto": "Solução interior; libertação emocional por meio do autoconhecimento.",
+          "pagina": 39
+        },
+        {
+          "cartas": [
+            30,
+            27
+          ],
+          "titulo": "Lírios + Carta",
+          "texto": "Mensagem serena, madura ou pacificadora.",
+          "pagina": 39
+        },
+        {
+          "cartas": [
+            14,
+            15
+          ],
+          "titulo": "Raposa + Urso",
+          "texto": "Manipulação por parte de alguém controlador ou ciumento.",
+          "pagina": 39
+        },
+        {
+          "cartas": [
+            10,
+            20
+          ],
+          "titulo": "Foice + Jardim",
+          "texto": "Corte social; afastamento de grupos ou círculos de convivência.",
+          "pagina": 39
+        },
+        {
+          "cartas": [
+            36,
+            24
+          ],
+          "titulo": "Cruz + Coração",
+          "texto": "Sofrimento afetivo; amor que exige sacrifícios ou causa dor.",
+          "pagina": 39
+        }
+      ]
+    },
+    {
+      "pagina": 40,
+      "categoria": "Combinações",
+      "titulo": "Combinações — página 40",
+      "texto": "Sol + Peixes + Chave Sucesso financeiro com oportunidade concreta de prosperar. \nExemplo de Combinação: Casa + Lírios + Âncora Lar harmonioso e estruturado; estabilidade emocional no ambiente familiar. \nExemplo de Combinação: Cobra + Coração + Raposa Amor com falsidade e manipulação emocional; atenção a triângulos amorosos ou relações tóxicas. \nExemplo de Combinação: Raposa + Casa + Jardim Falsidade no ambiente doméstico ou entre pessoas próximas; aparência de harmonia, mas com segundas intenções. \nExemplo de Combinação:",
+      "combinacoes": [
+        {
+          "cartas": [
+            31,
+            34,
+            33
+          ],
+          "titulo": "Sol + Peixes + Chave",
+          "texto": "Sucesso financeiro com oportunidade concreta de prosperar.",
+          "pagina": 40
+        },
+        {
+          "cartas": [
+            4,
+            30,
+            35
+          ],
+          "titulo": "Casa + Lírios + Âncora",
+          "texto": "Lar harmonioso e estruturado; estabilidade emocional no ambiente familiar.",
+          "pagina": 40
+        },
+        {
+          "cartas": [
+            7,
+            24,
+            14
+          ],
+          "titulo": "Cobra + Coração + Raposa",
+          "texto": "Amor com falsidade e manipulação emocional; atenção a triângulos amorosos ou relações tóxicas.",
+          "pagina": 40
+        },
+        {
+          "cartas": [
+            14,
+            4,
+            20
+          ],
+          "titulo": "Raposa + Casa + Jardim",
+          "texto": "Falsidade no ambiente doméstico ou entre pessoas próximas; aparência de harmonia, mas com segundas intenções.",
+          "pagina": 40
+        }
+      ]
+    },
+    {
+      "pagina": 41,
+      "categoria": "Tiragens",
+      "titulo": "Tiragem — Qual caminho seguir?",
+      "texto": "Caminho 1 Caminho 2 Carta 1: O que favorece na escolha deste caminho? Carta 2: O que precisa ser trabalhado, ou melhorar nesta escolha? Carta 3: Qual é a perspectiva na escolha deste caminho? Carta 4: Qual é o conselho na escolha deste caminho? \nTiragem “Qual caminho seguir?”"
+    },
+    {
+      "pagina": 42,
+      "categoria": "Tiragens",
+      "titulo": "Exemplo da tiragem — Qual caminho seguir?",
+      "texto": "1: Montanha – O que favorece: Resiliência e superação. Pode ser um caminho que te fortalece. 2: Nuvens – O que precisa ser trabalhado: Incertezas e confusão mental; falta de clareza. 3: Livro – Perspectiva: Segredos, aprendizados ou algo ainda oculto nesse caminho. 4: Rato – Conselho: Evite esse caminho por agora; ele pode trazer desgaste ou frustração. 1: Coração – O que favorece: Emoções verdadeiras, há amor ou forte envolvimento afetivo. 2: Âncora – O que precisa ser trabalhado: Medo de mudanças ou estagnação emocional. 3: Sol – Perspectiva: Sucesso, clareza e felicidade nesse caminho. 4: Cavaleiro – Conselho: Avance com coragem, siga esse caminho com atitude. Caminho 1 baseado em sentimentos sinceros. Apesar da necessidade de sair da zona de conforto, tem grandes chances de realização emocional e sucesso. Caminho 2 com obstáculos e dúvidas. Pode envolver algo que ainda não foi revelado. Exige cuidado e pode ser mais desgastante. Depois de analisar cada um dos caminhos, observando o que favorece, o que precisa ser trabalhado, a perspectiva e o conselho, cabe ao consulente ou ao cartomante avaliar qual caminho oferece maior clareza, equilíbrio e possibilidade de realização. Essa tiragem não aponta diretamente “o melhor”, mas oferece luz sobre os prós e contras de cada escolha, para que a decisão final seja feita com mais consciência e sabedoria. Caminho 1 Caminho 2"
+    },
+    {
+      "pagina": 43,
+      "categoria": "Tiragens",
+      "titulo": "Tiragem — Define uma questão",
+      "texto": "Tiragem “Define uma questão” 70% 70% 5% 5% 25% Essa tiragem é usada para responder uma pergunta direta. Três cartas são tiradas e cada uma tem um peso diferente na resposta final: Carta 1: 70% da resposta (a mais importante) Carta 2: 25% da resposta Carta 3: 5% da resposta (influência mínima, detalhe extra)"
+    },
+    {
+      "pagina": 44,
+      "categoria": "Tiragens",
+      "titulo": "Exemplo da tiragem — Define uma questão",
+      "texto": "70% 70% 25% 25% 5% 5% Exemplo de pergunta: \"Vou conseguir um novo emprego ainda este ano?\" A resposta é positiva com ressalvas. Sim, existe chance de conseguir o emprego, mas você precisará ter firmeza emocional, clareza e agir com força estratégica. A oportunidade pode vir, mas exige preparação e superação de inseguranças. 70% da resposta – Urso: Você tem força para conseguir, mas pode estar enfrentando um ambiente competitivo ou com alguém \"dominando\" a situação (ex: chefe rígido, mercado fechado). Ainda assim, essa carta mostra potencial e resistência para alcançar o objetivo. 25% da resposta – Nuvens: Há incertezas e instabilidades no caminho. Talvez você ainda não tenha clareza sobre o que quer ou onde buscar, ou está em um momento de dúvida emocional. 5% da resposta – Cavaleiro: Traz uma luz no fim do túnel. Boas notícias podem chegar, talvez uma proposta inesperada ou alguém te indicando para uma vaga."
+    },
+    {
+      "pagina": 45,
+      "categoria": "Tiragens",
+      "titulo": "Tiragem — Aspectos",
+      "texto": "Tiragem “Aspectos” Positivo Positivo Síntese Síntese Negativo Você faz uma pergunta clara e objetiva, que pode ser respondida com sim, não ou talvez. As cartas são interpretadas da seguinte forma: Carta 1: Positivo – O que favorece a situação. Carta 2: Negativo – O que atrapalha ou dificulta. Carta 3: Síntese – Uma visão geral, o conselho ou tendência da situação."
+    },
+    {
+      "pagina": 46,
+      "categoria": "Tiragens",
+      "titulo": "Exemplo da tiragem — Aspectos",
+      "texto": "Exemplo de pergunta: “Devo fazer essa cirurgia agora ou devo esperar?” Resposta: Talvez, espere mais um pouco. Apesar da cirurgia parecer segura (âncora), você ainda não tem informações suficientes para decidir com firmeza (carta). O Trevo sugere que outra solução menos invasiva pode surgir, ou que esse procedimento traria apenas um alívio temporário. Ponto Positivo (Âncora): A cirurgia traz estabilidade e segurança a longo prazo, sendo algo confiável e sólido. Pode representar que os médicos e estrutura hospitalar são competentes e experientes. Ponto Negativo (Carta): Talvez você não tenha recebido todas as informações corretamente. Pode haver dúvidas, omissões ou comunicação falha sobre riscos, alternativas ou recuperação. Síntese (Trevo): A tendência é positiva, mas leve e a pode trazer alívio rápido ou resolver algo menor, mas não é garantia de solução definitiva. Pode haver uma outra abordagem mais eficaz a médio prazo. Positivo Positivo Síntese Síntese Negativo"
+    },
+    {
+      "pagina": 47,
+      "categoria": "Tiragens",
+      "titulo": "Tiragem — Sim ou Não",
+      "texto": "Faça uma pergunta direta, que possa ser respondida com \"sim\" ou \"não\". Exemplos: “Ele vai me procurar ainda essa semana?” “Vou conseguir o emprego?” “Devo confiar nessa pessoa?” Em resumo: uma carta positiva (boa sorte, apoio, crescimento) tende ao \"SIM\", uma carta neutra (obstáculos temporários, necessidade de reflexão) tende a \"DEPENDE\", e uma carta negativa (perda, engano, atraso) tende ao \"NÃO\". Pode utilizar cartas de apoio para justificar. Tire uma carta: Nesse caso, você interpreta: Cartas positivas → tendência ao Sim Cartas negativas → tendência ao Não \nTiragem “SIM ou NÃO”"
+    }
+  ],
+  "combinacoes": [
+    {
+      "cartas": [
+        30,
+        34
+      ],
+      "titulo": "Lírios + Peixes",
+      "texto": "Paz financeira; tranquilidade em questões materiais.",
+      "pagina": 38
+    },
+    {
+      "cartas": [
+        4,
+        20
+      ],
+      "titulo": "Casa + Jardim",
+      "texto": "Reunião familiar agradável; harmonia no ambiente doméstico e social.",
+      "pagina": 38
+    },
+    {
+      "cartas": [
+        23,
+        26
+      ],
+      "titulo": "Ratos + Livro",
+      "texto": "Segredo que corrói aos poucos; preocupação com algo não revelado.",
+      "pagina": 38
+    },
+    {
+      "cartas": [
+        6,
+        22
+      ],
+      "titulo": "Nuvens + Caminhos",
+      "texto": "Dúvida profunda; indecisão que causa confusão e ansiedade.",
+      "pagina": 38
+    },
+    {
+      "cartas": [
+        11,
+        19
+      ],
+      "titulo": "Chicote + Torre",
+      "texto": "Discussões internas; conflito emocional em isolamento.",
+      "pagina": 38
+    },
+    {
+      "cartas": [
+        25,
+        34
+      ],
+      "titulo": "Anel + Peixes",
+      "texto": "Parceria ou contrato financeiro próspero.",
+      "pagina": 38
+    },
+    {
+      "cartas": [
+        17,
+        25
+      ],
+      "titulo": "Cegonha + Anel",
+      "texto": "Início de um relacionamento sério ou renovação de um compromisso.",
+      "pagina": 39
+    },
+    {
+      "cartas": [
+        33,
+        19
+      ],
+      "titulo": "Chave + Torre",
+      "texto": "Solução interior; libertação emocional por meio do autoconhecimento.",
+      "pagina": 39
+    },
+    {
+      "cartas": [
+        30,
+        27
+      ],
+      "titulo": "Lírios + Carta",
+      "texto": "Mensagem serena, madura ou pacificadora.",
+      "pagina": 39
+    },
+    {
+      "cartas": [
+        14,
+        15
+      ],
+      "titulo": "Raposa + Urso",
+      "texto": "Manipulação por parte de alguém controlador ou ciumento.",
+      "pagina": 39
+    },
+    {
+      "cartas": [
+        10,
+        20
+      ],
+      "titulo": "Foice + Jardim",
+      "texto": "Corte social; afastamento de grupos ou círculos de convivência.",
+      "pagina": 39
+    },
+    {
+      "cartas": [
+        36,
+        24
+      ],
+      "titulo": "Cruz + Coração",
+      "texto": "Sofrimento afetivo; amor que exige sacrifícios ou causa dor.",
+      "pagina": 39
+    },
+    {
+      "cartas": [
+        31,
+        34,
+        33
+      ],
+      "titulo": "Sol + Peixes + Chave",
+      "texto": "Sucesso financeiro com oportunidade concreta de prosperar.",
+      "pagina": 40
+    },
+    {
+      "cartas": [
+        4,
+        30,
+        35
+      ],
+      "titulo": "Casa + Lírios + Âncora",
+      "texto": "Lar harmonioso e estruturado; estabilidade emocional no ambiente familiar.",
+      "pagina": 40
+    },
+    {
+      "cartas": [
+        7,
+        24,
+        14
+      ],
+      "titulo": "Cobra + Coração + Raposa",
+      "texto": "Amor com falsidade e manipulação emocional; atenção a triângulos amorosos ou relações tóxicas.",
+      "pagina": 40
+    },
+    {
+      "cartas": [
+        14,
+        4,
+        20
+      ],
+      "titulo": "Raposa + Casa + Jardim",
+      "texto": "Falsidade no ambiente doméstico ou entre pessoas próximas; aparência de harmonia, mas com segundas intenções.",
+      "pagina": 40
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 /* =====================================================================
-   Oráculo de Estudo — Mobile-First Mystical Luxury Design System
+   Estudo dos Oráculos — Mobile-First Mystical Luxury Design System
    Dark Theme: Obsidian Velvet + Antique Gold + Rose Quartz
    Light Theme: Warm Parchment + Deep Plum + Burnished Gold
    ===================================================================== */
@@ -568,6 +568,56 @@ body.theme-light .chip.active { color: #ffffff; }
 .oracle-card:active { transform: scale(0.97); }
 .oracle-card:hover { border-color: var(--border-strong); box-shadow: 0 6px 20px rgba(0,0,0,0.22); }
 
+.tarot-card-art {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  border-radius: 9px;
+  background: rgba(0, 0, 0, 0.12);
+  margin: 4px 0;
+}
+
+.tarot-card-art-panel {
+  text-align: center;
+  margin: 4px 0 14px;
+}
+
+.tarot-card-art-panel img {
+  width: min(100%, 260px);
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.tarot-card-art-panel .text-muted {
+  margin: 5px 0 0;
+}
+
+.source-book-card-art {
+  display: block;
+  width: min(100%, 180px);
+  max-height: 300px;
+  object-fit: contain;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+
+.lenormand-source-art-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+  padding: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.lenormand-source-art {
+  width: min(100%, 220px);
+  max-height: 320px;
+  object-fit: contain;
+}
+
 .oracle-card-top {
   display: flex;
   justify-content: space-between;
@@ -673,6 +723,7 @@ body.theme-light .chip.active { color: #ffffff; }
 
 .btn-sm { padding: 8px 12px; font-size: 12.5px; border-radius: 10px; }
 .btn-block { width: 100%; }
+a.btn { display: block; box-sizing: border-box; text-align: center; text-decoration: none; }
 
 /* Practice Tools Tabs */
 .tool-grid {
@@ -1033,6 +1084,101 @@ body.theme-light .drawn-slot.facedown {
 }
 
 .detail-block p:last-child { margin-bottom: 0; }
+
+.source-card-transcription {
+  padding: 15px;
+}
+
+.source-card-transcription-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid var(--border);
+}
+
+.source-transcription-kicker {
+  margin: 0 0 4px !important;
+  color: var(--gold-bright) !important;
+  font-size: 10px !important;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.source-card-transcription-header h3 {
+  margin: 0;
+  color: var(--text);
+  font-family: 'Cinzel', serif;
+  font-size: 17px;
+}
+
+.source-card-transcription-subtitle {
+  margin: 3px 0 0 !important;
+  color: var(--text-muted) !important;
+  font-size: 11.5px !important;
+}
+
+.source-card-page-count {
+  flex: 0 0 auto;
+}
+
+.source-transcription-page {
+  margin-top: 13px;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+}
+
+.source-card-transcription > .source-transcription-page:first-of-type {
+  margin-top: 0;
+  padding-top: 13px;
+  border-top: 0;
+}
+
+.source-transcription-page h4 {
+  margin: 0 0 4px;
+  color: var(--gold-bright);
+  font-family: 'Cinzel', serif;
+  font-size: 12.5px;
+}
+
+.source-page-topic {
+  margin: 0 0 9px !important;
+  color: var(--text-muted) !important;
+  font-size: 11.5px !important;
+}
+
+.source-transcription-text {
+  display: grid;
+  gap: 8px;
+}
+
+.source-text-paragraph,
+.source-text-section p {
+  margin: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  color: var(--text) !important;
+}
+
+.source-text-section {
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.source-text-section:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.source-text-section h5 {
+  margin: 0 0 5px;
+  color: var(--gold-bright);
+  font-family: 'Cinzel', serif;
+  font-size: 11.5px;
+  letter-spacing: 0.4px;
+}
 
 .detail-list {
   margin: 0;

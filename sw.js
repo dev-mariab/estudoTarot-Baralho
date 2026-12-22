@@ -1,4 +1,13 @@
-const CACHE_NAME = 'tarot-cigano-v5';
+const CACHE_NAME = 'tarot-cigano-v23';
+const TAROT_IMAGES = [
+  ...Array.from({ length: 22 }, (_, index) => `./images/tarot/major-${index}.webp`),
+  ...['paus', 'copas', 'espadas', 'ouros'].flatMap((suit) =>
+    Array.from({ length: 14 }, (_, index) => `./images/tarot/${suit}-${index + 1}.webp`)
+  ),
+];
+const LENORMAND_IMAGES = Array.from({ length: 36 }, (_, index) =>
+  `./images/lenormand/card-${String(index + 1).padStart(2, '0')}.webp`
+);
 const ASSETS = [
   './',
   './index.html',
@@ -8,12 +17,19 @@ const ASSETS = [
   './manifest.webmanifest',
   './icons/icon.svg',
   './data/lenormand.json',
+  './data/lenormand-author-original.json',
+  './data/lenormand-map-source.json',
   './data/lenormand-combos.json',
   './data/source-combinations.json',
   './data/tarot-major.json',
   './data/tarot-minor.json',
   './data/spreads-and-guides.json',
-  './data/court-study.json'
+  './data/court-study.json',
+  './data/correspondencias.json',
+  './data/tarot-contextos.json',
+  './data/tarot-source-book.json',
+  ...TAROT_IMAGES,
+  ...LENORMAND_IMAGES,
 ];
 
 self.addEventListener('install', (event) => {

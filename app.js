@@ -1,9 +1,24 @@
 /* =====================================================================
-   Oráculo de Estudo — Tarot & Baralho Cigano (Mobile-First PWA)
+   Estudo dos Oráculos — Tarot & Baralho Cigano (Mobile-First PWA)
    Offline-first, zero dependencies, 100% client-side.
    ===================================================================== */
 
 const STORAGE_KEY = 'oraculo_estudo_state_v1';
+const TAROT_SOURCE_CARD_PAGES = {
+  major: [1, 2, 3, 5, 6, 7, 9, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26],
+  suits: {
+    paus: [28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 41, 39, 40],
+    copas: [43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56],
+    espadas: [58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71],
+    ouros: [73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86],
+  },
+};
+const TAROT_SOURCE_CONTINUATION_CARD_PAGES = {
+  4: 'major-2',
+  8: 'major-5',
+  10: 'major-6',
+  12: 'major-7',
+};
 
 const state = {
   tab: 'inicio',
@@ -11,11 +26,16 @@ const state = {
     lenormand: [],
     combos: { matriz: {}, extras: [], polaridadeLinhaAguas: { positivas: [], neutras: [], negativas: [] } },
     sourceCombos: { lenormand: [], tarot: [] },
+    lenormandAuthor: { fonte: '', autoria: '', aviso: '', cartas: [] },
+    lenormandMapSource: { titulo: '', aviso: '', paginas: [], combinacoes: [] },
     tarotMajor: [],
     tarotMinor: [],
     tarotAll: [],
     spreads: { spreadsCigano: [], spreadsTarot: [], praticasRapidasTarot: [], mesaRealGuia: {}, referencialCasas: [], cartasInvertidas: {} },
     courtStudy: [],
+    correspondencias: { cartas: [], referencias: [], fontes: [], aviso: '' },
+    tarotContextos: { cartas: {}, fonte: '' },
+    tarotSourceBook: { fonte: '', aviso: '', paginas: [] },
   },
   tarotFilter: 'todos',
   tarotQuery: '',
@@ -44,6 +64,8 @@ const state = {
   refBirth: '',
   refYear: new Date().getFullYear(),
   diaryTab: 'leituras',
+  sourceBookQuery: '',
+  lenormandMapQuery: '',
   modal: { type: null, id: null, tab: 'geral' },
   persisted: loadPersisted(),
 };
@@ -117,7 +139,7 @@ function exportStudyBackup() {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = `oraculo-estudo-backup-${todayStr()}.json`;
+  link.download = `estudo-dos-oraculos-backup-${todayStr()}.json`;
   document.body.appendChild(link);
   link.click();
   link.remove();
@@ -235,7 +257,45 @@ function toggleStudied(key) {
 }
 
 function getTarotCard(id) { return state.data.tarotAll.find((c) => c.id === id); }
+function tarotImagePath(card) { return `images/tarot/${card.id}.webp`; }
+function getLenormandReadingPolarity(card) { return card.polaridadePessoal || card.polaridadeLinhaAguas; }
+function tarotSourceCardIdForPage(pageNumber) {
+  const continuationCardId = TAROT_SOURCE_CONTINUATION_CARD_PAGES[pageNumber];
+  if (continuationCardId) return continuationCardId;
+  const majorIndex = TAROT_SOURCE_CARD_PAGES.major.indexOf(pageNumber);
+  if (majorIndex >= 0) return `major-${majorIndex}`;
+  for (const [suit, pages] of Object.entries(TAROT_SOURCE_CARD_PAGES.suits)) {
+    const cardIndex = pages.indexOf(pageNumber);
+    if (cardIndex >= 0) return `${suit}-${cardIndex + 1}`;
+  }
+  return null;
+}
+function tarotSourcePagesForCard(cardId) {
+  return state.data.tarotSourceBook.paginas.filter((page) => tarotSourceCardIdForPage(page.pagina) === cardId);
+}
+function formatTarotSourceText(text, card, pageTitle) {
+  const sectionPattern = /^(ATRIBUTOS|DESAFIOS|SIGNIFICADO GERAL DA CARTA|SIGNIFICADO DOS SÍMBOLOS|PLANO ESPIRITUAL|PLANO PSICOLÓGICO|PLANO CONCRETO|RISCO|OBJETIVO|TAREFA|ARQUÉTIPO|ANOTAÇÕES)(:)?\s*(.*)$/i;
+  const paragraphs = String(text || '')
+    .replace(/\r\n?/g, '\n')
+    .split(/\n[ \t]*\n+/)
+    .map((paragraph) => paragraph.replace(/[ \t]*\n[ \t]*/g, ' ').replace(/[ \t]{2,}/g, ' ').trim())
+    .filter((paragraph) => paragraph && !/^\d{1,3}$/.test(paragraph));
+  const repeatedHeadings = [card.nome, card.nomeEn, card.tema, pageTitle]
+    .map((heading) => norm(heading).replace(/[^a-z0-9]+/g, ' ').trim());
+  const firstHeading = norm(paragraphs[0] || '').replace(/[^a-z0-9]+/g, ' ').trim();
+  if (repeatedHeadings.includes(firstHeading)) paragraphs.shift();
+
+  return paragraphs.map((paragraph) => {
+    const section = paragraph.match(sectionPattern);
+    if (!section) return `<p class="source-text-paragraph">${esc(paragraph)}</p>`;
+    const heading = `${section[1]}${section[2] || ''}`;
+    return `<section class="source-text-section"><h5>${esc(heading)}</h5>${section[3] ? `<p>${esc(section[3])}</p>` : ''}</section>`;
+  }).join('');
+}
 function getCiganoCard(num) { return state.data.lenormand.find((c) => c.numero === Number(num)); }
+function getLenormandAuthorText(num) {
+  return state.data.lenormandAuthor.cartas.find((card) => card.numero === Number(num));
+}
 function getAllSpreads() { return [...state.data.spreads.spreadsCigano, ...state.data.spreads.spreadsTarot]; }
 function combineLenormandCards(first, second) {
   const sourceSummary = state.data.combos.matriz[`${first.numero}-${second.numero}`];
@@ -245,19 +305,64 @@ function combineLenormandCards(first, second) {
   return `${first.nome} destaca ${firstTerms}; ${second.nome} acrescenta ${secondTerms}. Relacione os dois temas à pergunta e às posições da tiragem.`;
 }
 
+/* Páginas externas do Oráculo dos Deuses (apenas links; o conteúdo permanece no site). */
+const ORACULO_URL = 'https://oraculodosdeuses.com.br';
+const ORACULO_CIGANO = ['o-cavaleiro', 'o-trevo', 'o-navio', 'a-casa', 'arvore', 'as-nuvens', 'a-cobra', 'o-caixao', 'o-buque', 'a-foice', 'o-chicote', 'os-passaros', 'a-crianca', 'a-raposa', 'o-urso', 'a-estrela', 'a-cegonha', 'o-cachorro', 'a-torre', 'o-jardim', 'a-montanha', 'os-caminhos', 'os-ratos', 'o-coracao', 'o-anel', 'o-livro', 'a-carta', 'o-cigano', 'a-cigana', 'os-lirios', 'o-sol', 'a-lua', 'a-chave', 'os-peixes', 'a-ancora', 'a-cruz'];
+const ORACULO_MAIORES = ['o-louco', 'o-mago', 'a-sacerdotisa', 'a-imperatriz', 'o-imperador', 'o-hierofante', 'os-amantes', 'o-carro', 'a-forca', 'o-eremita', 'a-roda-da-fortuna', 'a-justica', 'o-enforcado', 'a-morte', 'a-temperanca', 'o-diabo', 'a-torre', 'a-estrela', 'a-lua', 'o-sol', 'o-julgamento', 'o-mundo'];
+const ORACULO_POSTOS = ['as', 'dois', 'tres', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'valete', 'cavaleiro', 'rainha', 'rei'];
+
+function oraculoTarotUrl(card) {
+  const slug = card.arcano === 'maior' ? ORACULO_MAIORES[card.numero] : `${ORACULO_POSTOS[Number(card.id.split('-')[1]) - 1]}-de-${card.naipe}`;
+  return `${ORACULO_URL}/combinacoes/${slug}`;
+}
+
+function externalLink(url, label) {
+  return `<a class="btn btn-secondary btn-block mt-1" href="${url}" target="_blank" rel="noopener noreferrer" data-oraculo-link>${label} ↗</a>`;
+}
+
+function kvBlock(title, rows) {
+  const filled = rows.filter(([, value]) => value);
+  if (!filled.length) return '';
+  return `<div class="detail-block"><h4>${esc(title)}</h4>${filled.map(([label, value]) => `<p><strong>${esc(label)}:</strong> ${esc(value)}</p>`).join('')}</div>`;
+}
+
+function getCorrespondence(num) {
+  return state.data.correspondencias.cartas.find((c) => c.numero === Number(num)) || {};
+}
+
+/* Pares temáticos (Caixão, Coração, Carta e Urso) que envolvem as duas cartas, em qualquer ordem. */
+function themedPairs(first, second) {
+  return state.data.sourceCombos.lenormand.filter((e) => e.tema
+    && ((e.cartas[0] === first && e.cartas[1] === second) || (e.cartas[0] === second && e.cartas[1] === first)));
+}
+
+/* Carta pessoal: soma dia + mês + ano (e o ano atual, para a carta do ano) e soma os algarismos. */
+function personalCard(day, month, year, currentYear = 0) {
+  let total = day + month + year + currentYear;
+  do { total = String(total).split('').reduce((sum, digit) => sum + Number(digit), 0); } while (total > 36);
+  return total;
+}
+
+function comboSearchText(entry) {
+  return `${entry.titulo} ${entry.tema || ''} ${entry.texto} ${entry.fonte} ${entry.cards.map((card) => `${card.nome} ${card.numero ?? card.romano ?? ''}`).join(' ')}`;
+}
+
 function getSourceComboCatalog() {
   const entries = [];
   const addEntries = (deck, sourceEntries) => {
     sourceEntries.forEach((entry) => {
       const cards = entry.cartas.map((id) => deck === 'lenormand' ? getCiganoCard(id) : getTarotCard(id)).filter(Boolean);
       if (cards.length < 2) return;
+      const sequence = cards.map((card) => `${deck === 'lenormand' ? card.numero : card.romano || card.numero} ${card.nome}`).join(' + ');
       entries.push({
         deck,
         cards,
+        tema: entry.tema || '',
+        obs: entry.obs || '',
         fonte: entry.fonte,
         pagina: entry.pagina,
         texto: entry.texto || '',
-        titulo: entry.titulo || cards.map((card) => `${deck === 'lenormand' ? card.numero : card.romano || card.numero} ${card.nome}`).join(' + '),
+        titulo: entry.titulo || (entry.tema ? `${entry.tema}: ${sequence}` : sequence),
       });
     });
   };
@@ -269,6 +374,7 @@ function getSourceComboCatalog() {
 
 function sourceComboSummary(entry) {
   if (entry.texto) return entry.texto;
+  if (entry.tema) return `Associação indicada na fonte para o tema “${entry.tema}”. ${entry.obs || 'Confirme com a pergunta e o restante da tiragem.'}`;
   if (entry.deck === 'lenormand' && entry.cards.length === 2) {
     return combineLenormandCards(entry.cards[0], entry.cards[1]);
   }
@@ -332,23 +438,33 @@ async function init() {
   applyTheme();
   wireShellEvents();
   try {
-    const [lenormand, combos, sourceCombos, tarotMajor, tarotMinor, spreads, courtStudy] = await Promise.all([
+    const [lenormand, combos, sourceCombos, lenormandAuthor, lenormandMapSource, tarotMajor, tarotMinor, spreads, courtStudy, correspondencias, tarotContextos, tarotSourceBook] = await Promise.all([
       fetch('data/lenormand.json').then((r) => r.json()),
       fetch('data/lenormand-combos.json').then((r) => r.json()),
       fetch('data/source-combinations.json').then((r) => r.json()),
+      fetch('data/lenormand-author-original.json').then((r) => r.json()),
+      fetch('data/lenormand-map-source.json').then((r) => r.json()),
       fetch('data/tarot-major.json').then((r) => r.json()),
       fetch('data/tarot-minor.json').then((r) => r.json()),
       fetch('data/spreads-and-guides.json').then((r) => r.json()),
       fetch('data/court-study.json').then((r) => r.json()),
+      fetch('data/correspondencias.json').then((r) => r.json()),
+      fetch('data/tarot-contextos.json').then((r) => r.json()),
+      fetch('data/tarot-source-book.json').then((r) => r.json()),
     ]);
     state.data.lenormand = lenormand;
     state.data.combos = combos;
     state.data.sourceCombos = sourceCombos;
+    state.data.lenormandAuthor = lenormandAuthor;
+    state.data.lenormandMapSource = lenormandMapSource;
     state.data.tarotMajor = tarotMajor;
     state.data.tarotMinor = tarotMinor;
     state.data.tarotAll = [...tarotMajor, ...tarotMinor];
     state.data.spreads = spreads;
     state.data.courtStudy = courtStudy;
+    state.data.correspondencias = correspondencias;
+    state.data.tarotContextos = tarotContextos;
+    state.data.tarotSourceBook = tarotSourceBook;
     state.mesaCards = shuffle(lenormand.map((c) => c.numero));
     resetFlashOrder();
     ensureDailyCards();
@@ -635,6 +751,7 @@ function renderTarot(main) {
                 <span class="card-num-badge">${esc(badgeNum)}</span>
                 <span class="card-suit-icon">${c.arcano === 'maior' ? '✦' : suitIcon(c.naipe)}</span>
               </div>
+              <img class="tarot-card-art" src="${tarotImagePath(c)}" alt="${esc(c.nome)}" loading="lazy" decoding="async">
               <div>
                 <div class="oracle-card-name">${esc(c.nome)}</div>
                 <div class="oracle-card-theme">${esc(c.tema)}</div>
@@ -700,15 +817,17 @@ function renderCigano(main) {
     const q = norm(state.ciganoQuery);
     const items = state.data.lenormand.filter((c) => {
       const f = state.ciganoFilter;
-      if (f === 'pos' && c.polaridadeLinhaAguas !== 'positiva') return false;
+      if (f === 'pos' && getLenormandReadingPolarity(c) !== 'positiva') return false;
       if (f === 'estudar' && isStudied(`cigano:${c.numero}`)) return false;
-      if (f === 'neu' && c.polaridadeLinhaAguas !== 'neutra') return false;
-      if (f === 'neg' && c.polaridadeLinhaAguas !== 'negativa') return false;
+      if (f === 'neu' && getLenormandReadingPolarity(c) !== 'neutra') return false;
+      if (f === 'neg' && getLenormandReadingPolarity(c) !== 'negativa') return false;
       if (f === 'pessoas' && !c.cartaPessoa) return false;
       if (['terra', 'agua', 'ar', 'fogo'].includes(f) && !norm(c.elemento).includes(f)) return false;
       if (f === 'fav' && !isFav(`cigano:${c.numero}`)) return false;
       if (!q) return true;
-      const hay = norm(`${c.numero} ${c.nome} ${c.orixa} ${c.signo} ${c.planeta} ${c.cartaNaipe} ${c.elemento} ${(c.palavrasChave || []).join(' ')} ${(c.palavrasChaveMapa || []).join(' ')} ${c.frase} ${c.mapa.significadoGeral}`);
+      const authoredText = getLenormandAuthorText(c.numero);
+      const mapPage = state.data.lenormandMapSource.paginas.find((page) => page.carta === c.numero);
+      const hay = norm(`${c.numero} ${c.nome} ${c.orixa} ${c.signo} ${c.planeta} ${c.cartaNaipe} ${c.elemento} ${(c.palavrasChave || []).join(' ')} ${(c.palavrasChaveMapa || []).join(' ')} ${c.frase} ${c.mapa.significadoGeral} ${mapPage?.texto || ''} ${Object.values(authoredText || {}).join(' ')} ${Object.values(getCorrespondence(c.numero)).join(' ')}`);
       return hay.includes(q);
     });
 
@@ -735,7 +854,7 @@ function renderCigano(main) {
                 <div class="oracle-card-theme">${esc(c.cartaNaipe || c.elemento)}</div>
               </div>
               <div class="card-badges">
-                ${polBadge(c.polaridadeLinhaAguas)}
+                ${polBadge(getLenormandReadingPolarity(c))}
                 ${std ? '<span class="badge badge-gold">✓</span>' : ''}
               </div>
             </button>
@@ -795,6 +914,7 @@ function renderTarotModal() {
   if (!c) return;
   const key = `tarot:${c.id}`;
   const court = state.data.courtStudy.find((cs) => norm(cs.nome) === norm(c.nome));
+  const sourcePages = tarotSourcePagesForCard(c.id);
 
   document.getElementById('modal-header-info').innerHTML = `
     <h2 id="modal-title">${c.arcano === 'maior' ? esc(c.romano) + ' • ' : suitIcon(c.naipe) + ' '}${esc(c.nome)}</h2>
@@ -804,8 +924,10 @@ function renderTarotModal() {
   const tabs = [
     { id: 'geral', label: 'Geral' },
     { id: 'planos', label: '3 Planos' },
+    { id: 'fonte', label: 'Transcrição' },
     ...(c.simbolos?.length ? [{ id: 'simbolos', label: 'Símbolos' }] : []),
     { id: 'light', label: 'Luz & Sombra' },
+    ...(state.data.tarotContextos.cartas[c.id] ? [{ id: 'areas', label: 'Por área' }] : []),
     ...(court ? [{ id: 'corte', label: 'Estudo Profundo' }] : []),
     { id: 'notas', label: 'Notas' },
   ];
@@ -819,6 +941,10 @@ function renderTarotModal() {
         <div class="meta-kv"><div class="meta-kv-k">Elemento</div><div class="meta-kv-v">${elementIcon(c.elemento)} ${esc(c.elemento)}</div></div>
         ${c.astrologia ? `<div class="meta-kv"><div class="meta-kv-k">Astrologia</div><div class="meta-kv-v">${esc(c.astrologia)}</div></div>` : ''}
         <div class="meta-kv"><div class="meta-kv-k">Arquétipo</div><div class="meta-kv-v">${esc(c.arquetipo)}</div></div>
+      </div>
+      <div class="tarot-card-art-panel">
+        <img src="${tarotImagePath(c)}" alt="Ilustração de ${esc(c.nome)}" loading="eager" decoding="async">
+        <p class="text-muted">Ilustração Rider-Waite</p>
       </div>
       <div class="detail-block">
         <h4>Significado Geral</h4>
@@ -843,6 +969,7 @@ function renderTarotModal() {
       <button class="btn btn-secondary btn-block" id="btn-jump-lenormand">
         ${ciganoGlyph(c.lenormandNum)} Ver correspondência no Baralho Cigano (Carta ${c.lenormandNum}) →
       </button>` : ''}
+      ${externalLink(oraculoTarotUrl(c), 'Combinações no Oráculo dos Deuses')}
     `;
   } else if (t === 'planos') {
     content = `
@@ -883,6 +1010,34 @@ function renderTarotModal() {
       </div>
       <div class="mantra-box">“${esc(c.afirmacao)}”</div>
     `;
+  } else if (t === 'areas') {
+    const area = state.data.tarotContextos.cartas[c.id] || {};
+    content = `
+      ${kvBlock('Leitura por área', [['Trabalho', area.trabalho], ['Consciência', area.consciencia], ['Relações', area.relacoes]])}
+      <p class="text-muted">${esc(state.data.tarotContextos.fonte)}</p>
+    `;
+  } else if (t === 'fonte') {
+    content = sourcePages.length
+      ? `
+        <div class="detail-block source-card-transcription">
+          <div class="source-card-transcription-header">
+            <div>
+              <p class="source-transcription-kicker">Transcrição completa</p>
+              <h3>${esc(c.nome)}</h3>
+              <p class="source-card-transcription-subtitle">${esc(c.nomeEn)} • ${esc(c.tema)}</p>
+            </div>
+            <span class="badge badge-gold source-card-page-count">${sourcePages.length} ${sourcePages.length === 1 ? 'página' : 'páginas'}</span>
+          </div>
+          ${sourcePages.map((page) => `
+            <section class="source-transcription-page">
+              <h4>${esc(c.nome)} • página ${page.pagina}</h4>
+              <p class="source-page-topic">${esc(page.titulo)}</p>
+              <div class="source-transcription-text">${formatTarotSourceText(page.texto, c, page.titulo)}</div>
+            </section>
+          `).join('')}
+        </div>
+      `
+      : '<div class="empty-state">A transcrição completa desta carta não foi localizada na fonte.</div>';
   } else if (t === 'corte' && court) {
     content = `
       <div class="detail-block">
@@ -936,6 +1091,8 @@ function renderCiganoModal() {
   const tabs = [
     { id: 'geral', label: 'Geral' },
     { id: 'reflexao', label: 'Reflexão' },
+    { id: 'autoral', label: 'Resumo completo' },
+    { id: 'mapaFonte', label: 'Mapa (PDF)' },
     { id: 'contextos', label: 'Contextos' },
     { id: 'pessoas', label: 'Pessoas' },
     { id: 'correspondencias', label: 'Correspondências' },
@@ -945,6 +1102,9 @@ function renderCiganoModal() {
 
   const t = state.modal.tab;
   let content = '';
+  const polarityCaption = c.polaridadePessoal
+    ? `Referências: 36 Tons — ${c.polaridade36Tons}; Linha das Águas — ${c.polaridadeLinhaAguas}.`
+    : `(36T: ${c.polaridade36Tons})`;
   if (t === 'geral') {
     content = `
       ${c.frase ? `<div class="mantra-box">“${esc(c.frase)}”</div>` : ''}
@@ -954,7 +1114,7 @@ function renderCiganoModal() {
         <div class="meta-kv"><div class="meta-kv-k">Planeta</div><div class="meta-kv-v">${esc(c.planeta)}</div></div>
         <div class="meta-kv"><div class="meta-kv-k">Signo</div><div class="meta-kv-v">${esc(c.signo)}</div></div>
         <div class="meta-kv"><div class="meta-kv-k">Orixá (Sincretismo)</div><div class="meta-kv-v">${esc(c.orixa)}</div></div>
-        <div class="meta-kv"><div class="meta-kv-k">Polaridade</div><div class="meta-kv-v">${polBadge(c.polaridadeLinhaAguas)} <span style="font-size:11px;color:var(--text-dim)">(36T: ${esc(c.polaridade36Tons)})</span></div></div>
+        <div class="meta-kv"><div class="meta-kv-k">${c.polaridadePessoal ? 'Sua polaridade' : 'Polaridade'}</div><div class="meta-kv-v">${polBadge(getLenormandReadingPolarity(c))} <span style="font-size:11px;color:var(--text-dim)">${esc(polarityCaption)}</span></div></div>
       </div>
       <div class="detail-block">
         <h4>Palavras-chave</h4>
@@ -968,6 +1128,7 @@ function renderCiganoModal() {
         ${c.naipeResumo ? `<p class="text-muted"><strong>Naipe/Elemento:</strong> ${esc(c.naipeResumo)}</p>` : ''}
       </div>
       <p class="text-muted">${esc(c.fonteEstudo || '')}</p>
+      ${externalLink(`${ORACULO_URL}/baralho-cigano/combinacoes/${ORACULO_CIGANO[c.numero - 1]}`, 'Combinações no Oráculo dos Deuses')}
     `;
   } else if (t === 'reflexao') {
     content = `
@@ -992,6 +1153,41 @@ function renderCiganoModal() {
         <p style="margin:0;font-size:13.3px;line-height:1.55">${esc(c.conselho36Tons)}</p>
       </div>
     `;
+  } else if (t === 'autoral') {
+    const authored = getLenormandAuthorText(c.numero);
+    const source = state.data.lenormandAuthor;
+    content = authored ? `
+      <div class="detail-block">
+        <h4>Fonte: ${esc(source.fonte)}</h4>
+        <p class="text-muted">${esc(source.aviso)}</p>
+      </div>
+      ${[
+        ['Significado Geral', authored.significadoGeral],
+        ['Aspectos positivos', authored.aspectosPositivos],
+        ['Aspectos de atenção', authored.aspectosAtencao],
+        ['No Amor', authored.amor],
+        ['Trabalho e Finanças', authored.trabalhoFinancas],
+        ['Saúde', authored.saude],
+        ['Conselho', authored.conselho],
+      ].filter(([, text]) => text).map(([title, text]) => `
+        <div class="detail-block">
+          <h4>${esc(title)}</h4>
+          <p>${esc(text)}</p>
+        </div>
+      `).join('')}
+    ` : '<div class="empty-state">Não há resumo disponível para esta carta.</div>';
+  } else if (t === 'mapaFonte') {
+    const page = state.data.lenormandMapSource.paginas.find((entry) => entry.carta === c.numero);
+    content = page ? `
+      <div class="lenormand-source-art-wrap">
+        <img class="lenormand-source-art" src="${page.imagem}" alt="Ilustração da carta ${esc(c.nome)} retirada do mapa" loading="lazy" decoding="async">
+      </div>
+      <div class="detail-block">
+        <h4>Transcrição da página ${page.pagina} do mapa</h4>
+        <p class="pre-study">${esc(page.texto)}</p>
+      </div>
+      <p class="text-muted">${esc(state.data.lenormandMapSource.aviso)}</p>
+    ` : '<div class="empty-state">A página desta carta não está disponível.</div>';
   } else if (t === 'contextos') {
     const contexts = c.contextos || {};
     content = `
@@ -1018,6 +1214,7 @@ function renderCiganoModal() {
         <h4>${c.cartaPessoa ? 'Possível carta-pessoa' : 'Leitura de pessoas'}</h4>
         <p>${esc(c.descricaoPessoas || 'Uma carta pode descrever uma pessoa, uma atitude ou uma circunstância. Evite fixar identidade sem apoio da pergunta e das cartas próximas.')}</p>
       </div>
+      ${kvBlock('Retrato', [['Aparência', getCorrespondence(c.numero).aparencia], ['Jeito (luz; sombra)', getCorrespondence(c.numero).jeito], ['Como mãe (leitura com o Urso)', c.numero === 15 ? '' : getCorrespondence(c.numero).mae]])}
       <div class="detail-block">
         <h4>Associação de baralho</h4>
         <p>${esc(c.cartaNaipe)} • ${esc(c.elemento)}</p>
@@ -1025,7 +1222,11 @@ function renderCiganoModal() {
     `;
   } else if (t === 'correspondencias') {
     const m = c.mapa || {};
+    const k = getCorrespondence(c.numero);
     content = `
+      ${kvBlock('Tempo', [['Ritmo', k.ritmo], ['Quando', k.quando], ['Dia da semana', k.dia], ['Marca no calendário', k.calendario]])}
+      ${kvBlock('Vida prática', [['Profissões e áreas', k.profissoes], ['Dinheiro', k.dinheiro], ['Corpo e bem-estar', k.corpo], ['Lugares e objetos', k.lugares]])}
+      <p class="text-muted">${esc(state.data.correspondencias.aviso)}</p>
       <div class="detail-block">
         <h4>Resumo</h4>
         <p>${esc(m.significadoGeral)}</p>
@@ -1069,6 +1270,7 @@ function renderCiganoModal() {
           <div class="combo-item" style="cursor:pointer" data-jump-c="${other}">
             <div class="combo-item-title">${c.numero} ${esc(c.nome)} + ${other} ${esc(oc?.nome || '')}</div>
             <div class="combo-item-text">${esc(val)}</div>
+            ${themedPairs(c.numero, other).map((e) => `<div class="combo-item-text"><strong>${esc(e.tema)}:</strong> ${esc(e.texto)}</div>`).join('')}
           </div>
         `;
       }).join('')}
@@ -1135,7 +1337,7 @@ function wireNoteActions(key) {
 function renderPractice(main) {
   const tools = [
     { id: 'combos', icon: '🔗', title: 'Combinações', sub: 'Baralho Cigano' },
-    { id: 'tiragens', icon: '🃏', title: 'Tiragens', sub: '32 métodos' },
+    { id: 'tiragens', icon: '🃏', title: 'Tiragens', sub: `${getAllSpreads().length} métodos` },
     { id: 'mesa', icon: '▦', title: 'Mesa Real', sub: 'Grand Tableau' },
     { id: 'flash', icon: '🧠', title: 'Flashcards', sub: 'Quiz de estudo' },
     { id: 'referencial', icon: '🧭', title: 'Referencial', sub: '13 Casas (Tarot)' },
@@ -1207,7 +1409,7 @@ function renderCombosTool(el) {
           <option value="lenormand" ${state.comboCatalogDeck === 'lenormand' ? 'selected' : ''}>Lenormand</option>
           <option value="tarot" ${state.comboCatalogDeck === 'tarot' ? 'selected' : ''}>Tarot</option>
         </select>
-        <input class="input-field" id="combo-catalog-search" type="search" value="${esc(state.comboSearch)}" placeholder="Buscar carta, sequência ou fonte">
+        <input class="input-field" id="combo-catalog-search" type="search" value="${esc(state.comboSearch)}" placeholder="Buscar tema, carta ou fonte (ex.: viagem, dinheiro)">
       </div>
       <div id="combo-catalog-results" class="mt-1"></div>
     </div>
@@ -1227,10 +1429,10 @@ function renderCombosTool(el) {
       <div class="combo-result">
         <div class="row-gap mb-1" style="align-items:center">
           <span class="badge badge-gold">${ciganoGlyph(a)} ${esc(ca.nome)}</span>
-          ${polBadge(ca.polaridadeLinhaAguas)}
+          ${polBadge(getLenormandReadingPolarity(ca))}
           <span>+</span>
           <span class="badge badge-gold">${ciganoGlyph(b)} ${esc(cb.nome)}</span>
-          ${polBadge(cb.polaridadeLinhaAguas)}
+          ${polBadge(getLenormandReadingPolarity(cb))}
         </div>
         <div style="margin-top:8px">
           <strong style="color:var(--gold-bright);font-size:13px">${a} ${esc(ca.nome)} + ${b} ${esc(cb.nome)}:</strong>
@@ -1264,8 +1466,7 @@ function renderCombosTool(el) {
     const query = norm(state.comboSearch).trim();
     const matches = getSourceComboCatalog().filter((entry) => {
       if (state.comboCatalogDeck !== 'todas' && entry.deck !== state.comboCatalogDeck) return false;
-      const searchable = `${entry.titulo} ${entry.fonte} ${entry.cards.map((card) => `${card.nome} ${card.numero || card.romano || ''}`).join(' ')}`;
-      return !query || norm(searchable).includes(query);
+      return !query || norm(comboSearchText(entry)).includes(query);
     });
     const shown = matches.slice(0, 30);
     const result = document.getElementById('combo-catalog-results');
@@ -1374,7 +1575,7 @@ function drawForSpread(sp) {
     }));
   } else {
     let pool = state.data.tarotAll;
-    if (sp.id === 'tarot-relacionamento-momento') pool = state.data.tarotMajor;
+    if (sp.id === 'tarot-relacionamento-momento' || sp.id === 'tarot-parceiros') pool = state.data.tarotMajor;
     if (sp.id === 'tarot-quimica-sexual') pool = state.data.tarotAll.filter((c) => c.arcano === 'maior' || c.numero === 1 || c.numero >= 11);
     const shuffled = shuffle(pool);
     state.drawnCards = sp.posicoes.map((pos, i) => ({
@@ -1389,14 +1590,14 @@ function drawForSpread(sp) {
 function calcSimNaoResumo(sp, drawn) {
   if (!drawn.length || !drawn.every((d) => d.revealed)) return '';
   if (sp.id === 'cigano-sim-nao') {
-    const pol = drawn[0].card.polaridadeLinhaAguas;
+    const pol = getLenormandReadingPolarity(drawn[0].card);
     const lbl = pol === 'positiva' ? 'Tendência ao SIM ✓' : pol === 'negativa' ? 'Tendência ao NÃO ✕' : 'DEPENDE (carta neutra) — tire uma carta de apoio';
     const cls = pol === 'positiva' ? 'badge-pos' : pol === 'negativa' ? 'badge-neg' : 'badge-neu';
     return `<div class="combo-result" style="text-align:center"><span class="badge ${cls}" style="font-size:13px;padding:6px 14px">${lbl}</span></div>`;
   }
   if (sp.id === 'cigano-jogo-3-cartas') {
     const counts = { positiva: 0, neutra: 0, negativa: 0 };
-    drawn.forEach((d) => { counts[d.card.polaridadeLinhaAguas]++; });
+    drawn.forEach((d) => { counts[getLenormandReadingPolarity(d.card)]++; });
     let verdict = 'TALVEZ — tire mais 2 cartas para desempatar', cls = 'badge-neu';
     if (counts.positiva >= 2) { verdict = 'SIM (maioria positiva)'; cls = 'badge-pos'; }
     else if (counts.negativa >= 2) { verdict = 'NÃO (maioria negativa)'; cls = 'badge-neg'; }
@@ -1799,6 +2000,8 @@ function renderDiary(main) {
     { id: 'favs', label: `Favoritas (${state.persisted.favorites.length})` },
     { id: 'backup', label: 'Backup' },
     { id: 'guias', label: 'Guias & Práticas' },
+    { id: 'manual', label: 'Manual Tarot' },
+    { id: 'mapa', label: 'Mapa Cigano' },
   ];
 
   main.innerHTML = `
@@ -1919,6 +2122,10 @@ function renderDiary(main) {
         fileInput.value = '';
       }
     });
+  } else if (state.diaryTab === 'manual') {
+    renderTarotSourceBook(body);
+  } else if (state.diaryTab === 'mapa') {
+    renderLenormandMapSource(body);
   } else {
     const g = state.data.spreads.mesaRealGuia;
     const pr = state.data.spreads.praticasRapidasTarot || [];
@@ -1942,6 +2149,33 @@ function renderDiary(main) {
         </div>
       `).join('')}
       <div class="section-head">
+        <h3 class="section-title">Carta pessoal (Baralho Cigano)</h3>
+      </div>
+      <div class="surface">
+        <p class="text-muted mb-1">Soma dia, mês e ano de nascimento e depois os algarismos. Para a carta do ano, o ano atual entra na soma. A data não é salva.</p>
+        <input class="input-field" id="birth-date" type="date" aria-label="Data de nascimento">
+        <div id="personal-card-output" class="mt-1"></div>
+      </div>
+      <div class="section-head">
+        <h3 class="section-title">Tempo e calendário</h3>
+      </div>
+      ${state.data.correspondencias.referencias.map((ref) => `
+        <div class="detail-block">
+          <h4>${esc(ref.titulo)}</h4>
+          <ul class="detail-list">${ref.linhas.map((line) => `<li>${esc(line)}</li>`).join('')}</ul>
+        </div>
+      `).join('')}
+      <div class="section-head">
+        <h3 class="section-title">Oráculo dos Deuses</h3>
+      </div>
+      <div class="surface">
+        <p class="text-muted">Conteúdo externo, aberto no próprio site (precisa de internet).</p>
+        ${externalLink(`${ORACULO_URL}/combinacoes`, 'Combinações de Tarot')}
+        ${externalLink(`${ORACULO_URL}/baralho-cigano/combinacoes`, 'Combinações do Baralho Cigano')}
+        ${externalLink(`${ORACULO_URL}/orixas`, 'Orixás')}
+        ${externalLink(`${ORACULO_URL}/vela`, 'Velas')}
+      </div>
+      <div class="section-head">
         <h3 class="section-title">Fontes de estudo</h3>
       </div>
       <div class="surface">
@@ -1952,18 +2186,140 @@ function renderDiary(main) {
           <li>Combinações de Cartas; Combinação das Cartas</li>
           <li>Como Descrever Pessoas no Baralho Cigano; Cartas que Representam Pessoas no Baralho Cigano</li>
           <li>Mapa do Baralho Cigano Atualizado</li>
-          <li>Tarot Cigano: Cartas, Estações do Ano e Semanas</li>
+          <li>Métodos para Leitura de Baralho Cigano: estações, semanas e tiragens (comp. Cigana Vida)</li>
+          <li>Guia Completo do Tarô — Hajo Banzhaf</li>
+          <li>Cartas e Destino de Hadés — combinações de Tarot</li>
           <li>The Light Seer’s Tarot</li>
           <li><a href="https://jvitoraraujo.github.io/manual-de-tarot/" target="_blank" rel="noopener noreferrer">Manual de Tarot — referência de estudo e leitura</a></li>
         </ul>
       </div>
     `;
+    document.getElementById('birth-date').addEventListener('change', (event) => {
+      const [year, month, day] = event.target.value.split('-').map(Number);
+      const out = document.getElementById('personal-card-output');
+      if (!day || !month || year < 1900) {
+        out.innerHTML = '';
+        return;
+      }
+      const results = [['Carta pessoal', personalCard(day, month, year)], [`Carta de ${new Date().getFullYear()}`, personalCard(day, month, year, new Date().getFullYear())]];
+      out.innerHTML = results.map(([label, num]) => `<button class="btn btn-secondary btn-block mt-1" data-personal="${num}">${label}: ${num} • ${esc(getCiganoCard(num).nome)}</button>`).join('');
+      out.querySelectorAll('[data-personal]').forEach((b) => b.addEventListener('click', () => openCiganoModal(Number(b.dataset.personal))));
+    });
   }
 }
 
 /* =====================================================================
    GLOBAL SEARCH
    ===================================================================== */
+function renderTarotSourceBook(el) {
+  const source = state.data.tarotSourceBook;
+  if (!source.paginas.length) {
+    el.innerHTML = '<div class="empty-state">O conteúdo do manual não está disponível.</div>';
+    return;
+  }
+
+  el.innerHTML = `
+    <div class="surface">
+      <h3 class="section-title mb-1">Manual Tarot</h3>
+      <p class="text-muted mb-1">${source.paginas.length} páginas • ${esc(source.fonte)}</p>
+      <p class="text-muted mb-1">${esc(source.aviso)}</p>
+      <input class="input-field" id="source-book-search" type="search" value="${esc(state.sourceBookQuery)}" placeholder="Buscar pelo nome da carta, tema ou trecho">
+      <div id="source-book-results" class="mt-1"></div>
+    </div>
+  `;
+
+  const paintPages = () => {
+    const query = norm(state.sourceBookQuery).trim();
+    let matches = source.paginas.map((page) => ({
+      page,
+      card: getTarotCard(tarotSourceCardIdForPage(page.pagina)),
+    })).filter(({ page, card }) => {
+      return !query || norm(`${card?.nome || ''} ${card?.nomeEn || ''} ${card?.tema || ''} ${page.titulo} ${page.texto}`).includes(query);
+    });
+    if (query) {
+      const relevance = ({ page, card }) => {
+        if (norm(page.titulo).trim() === query) return 0;
+        if ([card?.nome, card?.nomeEn].some((name) => name && norm(name).trim() === query)) return 1;
+        if (card?.tema && norm(card.tema).trim() === query) return 2;
+        return 3;
+      };
+      matches = matches.sort((first, second) =>
+        relevance(first) - relevance(second) || first.page.pagina - second.page.pagina
+      );
+    }
+    const results = document.getElementById('source-book-results');
+    results.innerHTML = `
+      <p class="section-meta">${matches.length} de ${source.paginas.length} páginas</p>
+      ${matches.length ? matches.map(({ page, card }) => {
+        const continuation = card && TAROT_SOURCE_CONTINUATION_CARD_PAGES[page.pagina] === card.id;
+        return `
+          <details class="combo-result mt-1">
+            <summary><strong>${card ? esc(card.nome) : `p. ${page.pagina} • ${esc(page.titulo)}`}</strong>${card ? `<span> • p. ${page.pagina}${continuation ? ' • continuação' : ''} • ${esc(page.titulo)}</span>` : ''}</summary>
+            ${card ? `<img class="source-book-card-art" src="${tarotImagePath(card)}" alt="Ilustração de ${esc(card.nome)}" loading="lazy" decoding="async">` : ''}
+            <p style="white-space:pre-line;margin:8px 0 0;font-size:13.5px;line-height:1.55">${esc(page.texto)}</p>
+          </details>
+        `;
+      }).join('') : '<div class="empty-state">Nenhuma página corresponde à busca.</div>'}
+    `;
+  };
+
+  paintPages();
+  document.getElementById('source-book-search').addEventListener('input', (event) => {
+    state.sourceBookQuery = event.target.value;
+    paintPages();
+  });
+}
+
+function renderLenormandMapSource(el) {
+  const source = state.data.lenormandMapSource;
+  if (source.paginas.length !== 47) {
+    el.innerHTML = '<div class="empty-state">O conteúdo do mapa do Baralho Cigano não está disponível.</div>';
+    return;
+  }
+
+  el.innerHTML = `
+    <div class="surface">
+      <h3 class="section-title mb-1">${esc(source.titulo)}</h3>
+      <p class="text-muted mb-1">47 páginas • 36 cartas ilustradas • ${source.combinacoes.length} combinações</p>
+      <p class="text-muted mb-1">${esc(source.aviso)}</p>
+      <input class="input-field" id="lenormand-map-search" type="search" value="${esc(state.lenormandMapQuery)}" placeholder="Buscar carta, combinação, tiragem ou trecho">
+      <div id="lenormand-map-results" class="mt-1"></div>
+    </div>
+  `;
+
+  const paintPages = () => {
+    const query = norm(state.lenormandMapQuery).trim();
+    const matches = source.paginas.filter((page) => !query || norm(`${page.titulo} ${page.texto}`).includes(query));
+    const results = document.getElementById('lenormand-map-results');
+    results.innerHTML = `
+      <p class="section-meta">${matches.length} de ${source.paginas.length} páginas</p>
+      ${matches.length ? matches.map((page) => `
+        <details class="combo-result mt-1">
+          <summary><strong>p. ${page.pagina} • ${esc(page.titulo)}</strong></summary>
+          ${page.imagem ? `
+            <div class="lenormand-source-art-wrap">
+              <img class="lenormand-source-art" src="${page.imagem}" alt="Ilustração de ${esc(page.titulo)}" loading="lazy" decoding="async">
+            </div>
+          ` : ''}
+          ${page.combinacoes ? `
+            <div class="detail-block">
+              <h4>Combinações desta página</h4>
+              ${page.combinacoes.map((entry) => `<p><strong>${esc(entry.titulo)}:</strong> ${esc(entry.texto)}</p>`).join('')}
+            </div>
+          ` : ''}
+          <p class="pre-study">${esc(page.texto)}</p>
+        </details>
+      `).join('') : '<div class="empty-state">Nenhuma página corresponde à busca.</div>'}
+    `;
+  };
+
+  paintPages();
+  document.getElementById('lenormand-map-search').addEventListener('input', (event) => {
+    state.lenormandMapQuery = event.target.value;
+    paintPages();
+  });
+}
+
 function openSearch() {
   document.getElementById('search-overlay').classList.remove('hidden');
   const inp = document.getElementById('global-search-input');
@@ -1985,14 +2341,48 @@ function renderGlobalSearch(raw) {
   }
   const hits = [];
 
+  state.data.tarotSourceBook.paginas.forEach((page) => {
+    if (norm(`${page.titulo} ${page.texto}`).includes(q)) {
+      hits.push({
+        kicker: `Manual Tarot • Página ${page.pagina}`,
+        title: page.titulo,
+        snippet: page.texto.slice(0, 170),
+        action: () => {
+          closeSearch();
+          state.sourceBookQuery = raw;
+          switchTab('diario', { diaryTab: 'manual' });
+        },
+      });
+    }
+  });
+
+  state.data.lenormandMapSource.paginas.forEach((page) => {
+    if (!norm(`${page.titulo} ${page.texto}`).includes(q)) return;
+    hits.push({
+      kicker: `Mapa Cigano • Página ${page.pagina}`,
+      title: page.titulo,
+      snippet: page.texto.slice(0, 170),
+      action: () => {
+        closeSearch();
+        if (page.carta) {
+          openCiganoModal(page.carta, 'mapaFonte');
+          return;
+        }
+        state.lenormandMapQuery = raw;
+        switchTab('diario', { diaryTab: 'mapa' });
+      },
+    });
+  });
+
   state.data.tarotAll.forEach((c) => {
     if (norm(`${c.nome} ${c.nomeEn} ${c.tema} ${c.arquetipo} ${c.lightSeer} ${c.shadowSeer} ${c.significadoGeral}`).includes(q)) {
       hits.push({ kicker: 'Tarot', title: c.nome, snippet: `${c.tema} — ${c.lightSeer}`, action: () => { closeSearch(); openTarotModal(c.id); } });
     }
   });
   state.data.lenormand.forEach((c) => {
-    if (norm(`${c.numero} ${c.nome} ${c.orixa} ${c.signo} ${c.cartaNaipe} ${c.frase} ${(c.palavrasChave || []).join(' ')}`).includes(q)) {
-      hits.push({ kicker: 'Baralho Cigano', title: `${c.numero} • ${c.nome}`, snippet: `${c.cartaNaipe} • ${c.orixa} — ${c.frase}`, action: () => { closeSearch(); openCiganoModal(c.numero); } });
+    const authoredText = getLenormandAuthorText(c.numero);
+    if (norm(`${c.numero} ${c.nome} ${c.orixa} ${c.signo} ${c.cartaNaipe} ${c.frase} ${(c.palavrasChave || []).join(' ')} ${Object.values(authoredText || {}).join(' ')}`).includes(q)) {
+      hits.push({ kicker: 'Baralho Cigano', title: `${c.numero} • ${c.nome}`, snippet: `${c.cartaNaipe} • ${c.orixa} — ${c.frase}`, action: () => { closeSearch(); openCiganoModal(c.numero, 'autoral'); } });
     }
   });
   getAllSpreads().forEach((s) => {
@@ -2015,7 +2405,7 @@ function renderGlobalSearch(raw) {
     }
   });
   getSourceComboCatalog().forEach((entry) => {
-    if (norm(`${entry.titulo} ${entry.fonte} ${entry.cards.map((card) => card.nome).join(' ')}`).includes(q)) {
+    if (norm(comboSearchText(entry)).includes(q)) {
       hits.push({ kicker: `Combinação ${entry.deck === 'lenormand' ? 'Lenormand' : 'Tarot'} • ${entry.fonte}`, title: entry.titulo, snippet: sourceComboSummary(entry), action: () => {
         closeSearch();
         state.comboSearch = raw;

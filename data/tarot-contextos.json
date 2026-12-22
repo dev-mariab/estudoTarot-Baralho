@@ -1,0 +1,395 @@
+{
+  "fonte": "Sínteses de estudo a partir de Guia Completo do Tarô — Hajo Banzhaf",
+  "cartas": {
+    "major-0": {
+      "trabalho": "Território novo, sem experiência prévia: aprenda com curiosidade.",
+      "consciencia": "O espanto de quem começa a conhecer; liberdade ou imaturidade.",
+      "relacoes": "Leveza e alegria; cuidado com a falta de compromisso."
+    },
+    "major-1": {
+      "trabalho": "Tomar a iniciativa e usar a própria influência para resolver o adiado.",
+      "consciencia": "O pensamento focado abre possibilidades; você conduz o rumo.",
+      "relacoes": "Fascínio e atração; use a força pelo bem dos dois."
+    },
+    "major-2": {
+      "trabalho": "Paciência e escuta interior antes de decidir.",
+      "consciencia": "Atenção a sonhos, imagens e ao que ainda não se explica.",
+      "relacoes": "Proximidade de alma, compreensão e espera confiante."
+    },
+    "major-3": {
+      "trabalho": "Fase criativa, de muitas ideias e energia liberada.",
+      "consciencia": "Percepções novas, agradáveis ou não, que fazem crescer.",
+      "relacoes": "Renovação e crescimento, inclusive da família."
+    },
+    "major-4": {
+      "trabalho": "Organizar, estruturar e tirar planos do papel.",
+      "consciencia": "Senso de realidade: o caótico ganha método.",
+      "relacoes": "Constância e confiança; atenção à rigidez."
+    },
+    "major-5": {
+      "trabalho": "A pergunta pelo sentido vai além de salário e status.",
+      "consciencia": "Valores e convicções que orientam a vida.",
+      "relacoes": "Confiança e afeto que amadurecem em ideais comuns."
+    },
+    "major-6": {
+      "trabalho": "Hora de decidir com clareza, de corpo inteiro.",
+      "consciencia": "Profundidade vem de escolher e assumir um caminho.",
+      "relacoes": "Amor intenso, que toca e transforma."
+    },
+    "major-7": {
+      "trabalho": "Arrancada com coragem rumo a um objetivo próprio.",
+      "consciencia": "Deixar o convencional e construir sua visão de mundo.",
+      "relacoes": "Novo impulso: avance, respeitando o ritmo do outro."
+    },
+    "major-8": {
+      "trabalho": "Dedicação apaixonada, coragem e iniciativa.",
+      "consciencia": "Integrar instinto e razão muda você.",
+      "relacoes": "Paixão e vivacidade, às vezes dramáticas."
+    },
+    "major-9": {
+      "trabalho": "Recuar para descobrir o que realmente deseja.",
+      "consciencia": "Silêncio para se ouvir sem a opinião alheia.",
+      "relacoes": "Reflexão: solidão escolhida ou sentida dentro da relação."
+    },
+    "major-10": {
+      "trabalho": "Rotina e ciclos; entender o que eles pedem.",
+      "consciencia": "Reconhecer padrões que o tempo obriga a encarar.",
+      "relacoes": "Situação que se repete; o que precisa mudar?"
+    },
+    "major-11": {
+      "trabalho": "Avaliar metas com sobriedade e decidir com critério.",
+      "consciencia": "Realismo: formar uma opinião honesta.",
+      "relacoes": "Sinceridade e equilíbrio, mesmo quando dá trabalho."
+    },
+    "major-12": {
+      "trabalho": "Trabalho travado; olhe de outro ângulo antes de forçar.",
+      "consciencia": "Pausa que expõe ideias fixas e pede entrega.",
+      "relacoes": "Sensação de estar preso; rever a posição."
+    },
+    "major-13": {
+      "trabalho": "Encerrar uma função ou postura que já cumpriu seu papel.",
+      "consciencia": "Soltar a identidade antiga para seguir.",
+      "relacoes": "Fim de uma fase; despedir-se sem impedir o novo."
+    },
+    "major-14": {
+      "trabalho": "Dosagem certa, cooperação e ritmo saudável.",
+      "consciencia": "Harmonia entre corpo, mente e espírito.",
+      "relacoes": "União pacífica e afeto tranquilo."
+    },
+    "major-15": {
+      "trabalho": "Tentações e acordos que testam seus princípios.",
+      "consciencia": "Encontro com a própria sombra e dependências.",
+      "relacoes": "Atração ardente; observe o que aprisiona."
+    },
+    "major-16": {
+      "trabalho": "Ruptura de uma estrutura profissional que parecia firme.",
+      "consciencia": "Uma verdade súbita derruba certezas.",
+      "relacoes": "Mudança radical que desfaz o que era forçado."
+    },
+    "major-17": {
+      "trabalho": "Projetos de longo alcance, com esperança.",
+      "consciencia": "Planejar o futuro com visão mais ampla.",
+      "relacoes": "Vínculo promissor, que inspira."
+    },
+    "major-18": {
+      "trabalho": "Medo e incerteza sobre capacidade ou rumo.",
+      "consciencia": "Descida ao inconsciente: risco e oportunidade.",
+      "relacoes": "Romantismo, saudade e também insegurança."
+    },
+    "major-19": {
+      "trabalho": "Clareza, reconhecimento e energia para realizar.",
+      "consciencia": "O eu autêntico desabrocha.",
+      "relacoes": "Calor, despreocupação e alegria partilhada."
+    },
+    "major-20": {
+      "trabalho": "Chamado ou virada que revela a vocação.",
+      "consciencia": "Acolher o que estava negado e descobrir seu valor.",
+      "relacoes": "Vínculo libertador, que desperta."
+    },
+    "major-21": {
+      "trabalho": "Conclusão bem-sucedida; sentir-se no lugar certo.",
+      "consciencia": "Um passo decisivo de amadurecimento.",
+      "relacoes": "Sentir-se em casa na relação."
+    },
+    "paus-1": {
+      "trabalho": "Oportunidade de usar talentos e definir metas.",
+      "consciencia": "Força moral e vontade em alta.",
+      "relacoes": "Faísca de uma parceria viva e intensa."
+    },
+    "paus-2": {
+      "trabalho": "Energia morna: pouco entusiasmo pelo que faz.",
+      "consciencia": "Letargia: transforme palavras em convicção.",
+      "relacoes": "Tibieza e distanciamento."
+    },
+    "paus-3": {
+      "trabalho": "Marco alcançado, base para planos longos.",
+      "consciencia": "Do alto se vê um horizonte maior.",
+      "relacoes": "Base comum para olhar o futuro juntos."
+    },
+    "paus-4": {
+      "trabalho": "Ambiente seguro, agradável e motivador.",
+      "consciencia": "Abrir-se a novos campos de interesse.",
+      "relacoes": "Confiança, abertura e alegria."
+    },
+    "paus-5": {
+      "trabalho": "Disputa de ideias que exige empenho.",
+      "consciencia": "Problemas que fazem avançar no conhecimento.",
+      "relacoes": "Companheirismo com atritos e divergências."
+    },
+    "paus-6": {
+      "trabalho": "Sucesso e reconhecimento à vista.",
+      "consciencia": "Clareza conquistada sobre uma preocupação.",
+      "relacoes": "Experiência feliz, um ponto alto."
+    },
+    "paus-7": {
+      "trabalho": "Concorrência: defenda sua posição.",
+      "consciencia": "Manter a convicção sob pressão.",
+      "relacoes": "Parceria ameaçada, às vezes por terceiros."
+    },
+    "paus-8": {
+      "trabalho": "O que se esperava chega depressa.",
+      "consciencia": "Ideias se aceleram e ampliam a visão.",
+      "relacoes": "Novos ritmos e boas novidades."
+    },
+    "paus-9": {
+      "trabalho": "Postura defensiva contra mudanças.",
+      "consciencia": "Proteger-se demais impede aprender.",
+      "relacoes": "Guarda alta; o que você teme?"
+    },
+    "paus-10": {
+      "trabalho": "Sobrecarga e responsabilidade em excesso.",
+      "consciencia": "Preocupações que parecem sem saída.",
+      "relacoes": "Peso que sufoca; alivie e peça apoio."
+    },
+    "paus-11": {
+      "trabalho": "Propostas e boas chances se abrem.",
+      "consciencia": "Um estímulo amplia horizontes.",
+      "relacoes": "Convite à aventura."
+    },
+    "paus-12": {
+      "trabalho": "Movimento ousado, ambição em marcha.",
+      "consciencia": "Ideais elevados, às vezes sem testar.",
+      "relacoes": "Paixão ardente e temperamento."
+    },
+    "paus-13": {
+      "trabalho": "Autoconfiança e brilho para agir.",
+      "consciencia": "Abertura à alegria e à coragem.",
+      "relacoes": "Entusiasmo, diálogo e recomeço caloroso."
+    },
+    "paus-14": {
+      "trabalho": "Empreendedorismo, motivação e boa organização.",
+      "consciencia": "Maturidade e busca de sabedoria.",
+      "relacoes": "Generosidade e engajamento honesto."
+    },
+    "copas-1": {
+      "trabalho": "Caminho para a verdadeira vocação.",
+      "consciencia": "Confiança, fé e sensação de acolhimento.",
+      "relacoes": "Amor em plenitude, desde o carinho espontâneo."
+    },
+    "copas-2": {
+      "trabalho": "Boa equipe e clima amistoso.",
+      "consciencia": "Pensamentos de harmonia e sinceridade.",
+      "relacoes": "Encontro, namoro e reciprocidade."
+    },
+    "copas-3": {
+      "trabalho": "Conquista celebrada.",
+      "consciencia": "Gratidão ao concluir uma fase.",
+      "relacoes": "Alegria de um vínculo harmonioso."
+    },
+    "copas-4": {
+      "trabalho": "Tédio e desmotivação.",
+      "consciencia": "Apatia ou vazio pedem novo sentido.",
+      "relacoes": "Clima pesado, ciúme ou mágoa."
+    },
+    "copas-5": {
+      "trabalho": "Decepção com um projeto que falhou.",
+      "consciencia": "Luto pelo perdido; veja o que restou.",
+      "relacoes": "Fim ou desilusão em uma relação."
+    },
+    "copas-6": {
+      "trabalho": "Retomar saberes e vínculos antigos.",
+      "consciencia": "Olhar voltado ao passado e à infância.",
+      "relacoes": "Ternura e nostalgia romântica."
+    },
+    "copas-7": {
+      "trabalho": "Castelos no ar; verifique a realidade.",
+      "consciencia": "Visão idealizada: desfrute sabendo que é sonho.",
+      "relacoes": "Encanto que pode despertar com um choque."
+    },
+    "copas-8": {
+      "trabalho": "Deixar algo que já não preenche.",
+      "consciencia": "Desistir de hábitos ou certezas.",
+      "relacoes": "Despedida e encruzilhada."
+    },
+    "copas-9": {
+      "trabalho": "Prazer e leveza no trabalho em grupo.",
+      "consciencia": "Foco no bem-estar e no desfrute.",
+      "relacoes": "Fase feliz, de realização de desejos."
+    },
+    "copas-10": {
+      "trabalho": "Harmonia com colegas e chefias.",
+      "consciencia": "Serenidade que dissolve pensamentos pesados.",
+      "relacoes": "Proteção, pertencimento e paz."
+    },
+    "copas-11": {
+      "trabalho": "Apoio gentil ou proposta afetuosa.",
+      "consciencia": "Encorajamento que consola.",
+      "relacoes": "Gesto de reconciliação."
+    },
+    "copas-12": {
+      "trabalho": "Agir guiado pela inspiração.",
+      "consciencia": "Sentimentos conduzem a visão.",
+      "relacoes": "Romance, a primavera de uma relação."
+    },
+    "copas-13": {
+      "trabalho": "Sensibilidade como recurso no trabalho.",
+      "consciencia": "Abertura a intuições, sonhos e também temores.",
+      "relacoes": "Aproximação sensível e entrega."
+    },
+    "copas-14": {
+      "trabalho": "Expressar a alma no que se faz.",
+      "consciencia": "Voltar-se ao mundo interior.",
+      "relacoes": "Percepção fina dos anseios do outro."
+    },
+    "espadas-1": {
+      "trabalho": "Dividir o problema em partes e resolvê-lo.",
+      "consciencia": "Análise afiada; cuidado com a frieza.",
+      "relacoes": "Conversa clara que liberta."
+    },
+    "espadas-2": {
+      "trabalho": "Impasse entre opções.",
+      "consciencia": "Dúvida e ceticismo adiam a escolha.",
+      "relacoes": "Conflito interno e indecisão."
+    },
+    "espadas-3": {
+      "trabalho": "Fazer o que contraria o que sente.",
+      "consciencia": "Uma percepção dolorosa que também liberta.",
+      "relacoes": "Mágoa ou desgosto amoroso."
+    },
+    "espadas-4": {
+      "trabalho": "Ponto morto: recupere as forças.",
+      "consciencia": "Mente exausta pede descanso.",
+      "relacoes": "Recolhimento ou isolamento."
+    },
+    "espadas-5": {
+      "trabalho": "Ambiente hostil, humilhação ou derrota.",
+      "consciencia": "Pensamentos destrutivos a conter.",
+      "relacoes": "Golpes e disputas de poder."
+    },
+    "espadas-6": {
+      "trabalho": "Transição cautelosa, com orientação.",
+      "consciencia": "Aproximar-se devagar de ideias novas.",
+      "relacoes": "Mudança de fase, por fora e por dentro."
+    },
+    "espadas-7": {
+      "trabalho": "Atenção a enganos, atalhos e más intenções.",
+      "consciencia": "Falta de sinceridade consigo.",
+      "relacoes": "Dissimulação; verifique antes de confiar."
+    },
+    "espadas-8": {
+      "trabalho": "Sentir-se limitado pela função.",
+      "consciencia": "Razão que aprisiona impulsos, ou autocensura.",
+      "relacoes": "Inibição e medo de se mostrar."
+    },
+    "espadas-9": {
+      "trabalho": "Preocupação que tira a clareza.",
+      "consciencia": "Culpa e temores, justificados ou não.",
+      "relacoes": "Medo de abandono e dor da separação."
+    },
+    "espadas-10": {
+      "trabalho": "Fim abrupto de um cargo ou tarefa.",
+      "consciencia": "Ponto final decidido pela razão.",
+      "relacoes": "Encerrar o que faz mal, sem dramatizar."
+    },
+    "espadas-11": {
+      "trabalho": "Críticas e desentendimentos à vista.",
+      "consciencia": "Debates desafiam velhos hábitos de pensar.",
+      "relacoes": "Provocações e ruído."
+    },
+    "espadas-12": {
+      "trabalho": "Clima frio e distante.",
+      "consciencia": "Fase de crítica e autocrítica.",
+      "relacoes": "Esfriamento que pode ferir."
+    },
+    "espadas-13": {
+      "trabalho": "Inteligência atenta e vontade de aprender.",
+      "consciencia": "Curiosidade e compreensão lúcida.",
+      "relacoes": "Clareza que pode distanciar."
+    },
+    "espadas-14": {
+      "trabalho": "Estudo e método; decisão técnica.",
+      "consciencia": "Esclarecimento sóbrio pela razão.",
+      "relacoes": "Análise útil, sem perder o afeto."
+    },
+    "ouros-1": {
+      "trabalho": "Grande chance de ganho ou reconhecimento.",
+      "consciencia": "Saber útil que resolve algo.",
+      "relacoes": "Começo de um vínculo duradouro."
+    },
+    "ouros-2": {
+      "trabalho": "Flexibilidade; cuidado com a superficialidade.",
+      "consciencia": "Jogar com alternativas.",
+      "relacoes": "Leveza ou inconstância."
+    },
+    "ouros-3": {
+      "trabalho": "Promoção e fim de uma etapa de formação.",
+      "consciencia": "Crescimento espiritual, iniciação.",
+      "relacoes": "Passo para uma convivência mais madura."
+    },
+    "ouros-4": {
+      "trabalho": "Posição firme, talvez rígida demais.",
+      "consciencia": "Apego ao que dá segurança.",
+      "relacoes": "Controle e rituais que sufocam."
+    },
+    "ouros-5": {
+      "trabalho": "Preocupações reais com emprego ou negócios.",
+      "consciencia": "Sensação de escassez, nem sempre real.",
+      "relacoes": "Privação e sentimento de rejeição."
+    },
+    "ouros-6": {
+      "trabalho": "Apoio, incentivo e reconhecimento.",
+      "consciencia": "Prazer em partilhar o que sabe.",
+      "relacoes": "Ajuda mútua e tolerância."
+    },
+    "ouros-7": {
+      "trabalho": "Crescimento lento e constante: paciência.",
+      "consciencia": "Ideias amadurecem sem pressa.",
+      "relacoes": "Vínculo que cresce aos poucos."
+    },
+    "ouros-8": {
+      "trabalho": "Novo ofício ou aprendizado na prática.",
+      "consciencia": "De volta aos bancos da escola.",
+      "relacoes": "Construção de algo novo e promissor."
+    },
+    "ouros-9": {
+      "trabalho": "Negócio muito bem-sucedido.",
+      "consciencia": "Riqueza interior que se revela.",
+      "relacoes": "Surpresa feliz, abundância."
+    },
+    "ouros-10": {
+      "trabalho": "Tirar riqueza do cotidiano.",
+      "consciencia": "Plenitude de ideias e horizontes.",
+      "relacoes": "Fase plena, com muitas facetas."
+    },
+    "ouros-11": {
+      "trabalho": "Uma oportunidade concreta.",
+      "consciencia": "Dúvidas começam a dar resultado palpável.",
+      "relacoes": "Gesto prático que aproxima."
+    },
+    "ouros-12": {
+      "trabalho": "Trabalho sólido, persistente e vantajoso.",
+      "consciencia": "Transformar ideias em ação.",
+      "relacoes": "Fidelidade, constância e confiança."
+    },
+    "ouros-13": {
+      "trabalho": "Habilidade prática, diligência e criatividade.",
+      "consciencia": "Algo duradouro está sendo gestado.",
+      "relacoes": "Calor, bom senso e alegria de viver."
+    },
+    "ouros-14": {
+      "trabalho": "Tino comercial, estabilidade e gosto pelo trabalho.",
+      "consciencia": "Orientar-se pelo realizável.",
+      "relacoes": "Amizade madura e proximidade segura."
+    }
+  }
+}

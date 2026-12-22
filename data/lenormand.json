@@ -102,6 +102,7 @@
     "orixa": "Boiadeiros",
     "polaridade36Tons": "Positivo",
     "polaridadeLinhaAguas": "negativa",
+    "polaridadePessoal": "positiva",
     "palavrasChave": [
       "Boa sorte",
       "Esperança",
@@ -316,6 +317,7 @@
     "orixa": "Caboclo Sultão",
     "polaridade36Tons": "Positivo",
     "polaridadeLinhaAguas": "negativa",
+    "polaridadePessoal": "positiva",
     "palavrasChave": [
       "Família",
       "Segurança",
@@ -2493,6 +2495,7 @@
     "orixa": "Ifá",
     "polaridade36Tons": "Neutro",
     "polaridadeLinhaAguas": "neutra",
+    "polaridadePessoal": "positiva",
     "palavrasChave": [
       "Documento",
       "E-mail",

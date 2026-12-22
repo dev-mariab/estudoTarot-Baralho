@@ -1,0 +1,364 @@
+{
+  "fonte": "BARALHO CIGANO RESUMO.odt",
+  "aviso": "Material simbólico de cartomancia, transcrito da fonte. As referências a saúde não são orientação, diagnóstico ou previsão médica. Para sintomas ou decisões de saúde, procure um profissional qualificado.",
+  "cartas": [
+    {
+      "numero": 1,
+      "significadoGeral": "O Cavaleiro representa o movimento e a chegada de algo novo. É uma carta de ação, indicando que eventos estão se desenrolando rapidamente. Traz novidades, visitas ou mensagens importantes que estão a caminho.",
+      "aspectosPositivos": "Indica concretização de planos, superação de obstáculos e a chegada de boas novas. Representa dinamismo e coragem para ir atrás do que se deseja.",
+      "aspectosAtencao": "Pode indicar ansiedade, pressa excessiva que leva a erros, ou notícias que chegam com atraso ou trazem instabilidade passageira.",
+      "amor": "No amor, sugere um novo romance chegando rapidamente ou uma renovação na relação atual. Pode representar um pretendente que se aproxima.",
+      "trabalhoFinancas": "Novas oportunidades profissionais, propostas de trabalho ou a necessidade de agir rápido para aproveitar uma chance. Dinheiro chegando.",
+      "saude": "Geralmente boa, mas pede atenção com a circulação e pernas. Indica recuperação rápida se houver doença.",
+      "conselho": "Aja agora! Não espere que as coisas caiam do céu. Vá em direção aos seus objetivos com coragem."
+    },
+    {
+      "numero": 2,
+      "significadoGeral": "O Trevo traz a mensagem de que a sorte está ao seu lado, mas é preciso estar atento para não deixar as oportunidades passarem. Representa pequenos obstáculos que são facilmente superados.",
+      "aspectosPositivos": "Sorte repentina, problemas que se resolvem rapidamente, otimismo e leveza após um período de tensão.",
+      "aspectosAtencao": "Pode indicar desânimo diante de pequenas dificuldades, ou uma sorte passageira que não se sustenta sem esforço.",
+      "amor": "Momentos felizes e leves. Se houver problemas, eles são passageiros e fáceis de resolver. Paqueras despretensiosas.",
+      "trabalhoFinancas": "Pequenos ganhos inesperados ou uma oportunidade de trabalho temporária. Sorte nos negócios, mas exige atenção aos detalhes.",
+      "saude": "Pequenos problemas de saúde sem gravidade (resfriados, dores leves) ou a necessidade de buscar tratamentos naturais.",
+      "conselho": "Mantenha o otimismo e confie na sua sorte, mas lembre-se que ela favorece quem está preparado."
+    },
+    {
+      "numero": 3,
+      "significadoGeral": "O Navio simboliza jornadas, tanto físicas quanto metafóricas. Fala de mudanças lentas, mas significativas, horizontes se expandindo e a necessidade de navegar por novas águas.",
+      "aspectosPositivos": "Viagens a lazer ou negócios, mudanças positivas de rumo na vida, expansão de consciência e novos empreendimentos.",
+      "aspectosAtencao": "Sentimento de estar à deriva, distanciamento emocional ou físico indesejado, ou uma mudança que demora muito a acontecer.",
+      "amor": "Amores à distância ou a chegada de alguém de fora. Pode indicar a necessidade de dar um tempo ou espaço na relação para que ela respire.",
+      "trabalhoFinancas": "Negócios com o exterior, importação/exportação, ou um trabalho que exige deslocamento. Ganhos vêm a longo prazo.",
+      "saude": "Problemas circulatórios ou retenção de líquidos. Pede atenção com a saúde em viagens. Recuperação lenta mas constante.",
+      "conselho": "Esteja aberto a novos horizontes. Ouse mudar de rota se o caminho atual não te leva aonde você quer."
+    },
+    {
+      "numero": 4,
+      "significadoGeral": "A Casa representa o nosso porto seguro, a estrutura familiar e o nosso corpo físico. É uma carta de estabilidade, proteção e assuntos domésticos.",
+      "aspectosPositivos": "Harmonia familiar, compra de imóvel, segurança emocional e material. Sucesso e consolidação de projetos.",
+      "aspectosAtencao": "Rotina sufocante, problemas estruturais na casa ou na família, isolamento ou apego excessivo ao passado/conforto.",
+      "amor": "Relação estável e duradoura. Pode indicar casamento ou coabitação. Busca por alguém que queira compromisso sério.",
+      "trabalhoFinancas": "Trabalho estável, home office ou negócios familiares. Finanças equilibradas e seguras. Bom momento para investir em imóveis.",
+      "saude": "O corpo físico como morada da alma. Pede cuidados com a rotina, alimentação e descanso. Vitalidade estável.",
+      "conselho": "Valorize suas raízes e quem está ao seu lado. Busque o equilíbrio e a segurança antes de se aventurar."
+    },
+    {
+      "numero": 5,
+      "significadoGeral": "Saúde, crescimento, raízes, longevidade",
+      "amor": "No amor, Árvore representa crescimento e estabilidade em relacionamentos. Indica um vínculo que está se desenvolvendo de forma sólida e duradoura, podendo significar compromisso profundo, laços familiares fortes ou o início de um relacionamento com potencial para perdurar. Traz a mensagem de que o amor precisa de raízes para florescer, exigindo paciência, dedicação mútua e tempo para construir uma base sólida juntos.",
+      "trabalhoFinancas": "No âmbito profissional e financeiro, Árvore indica crescimento gradual e sustentável. Sugere estabilidade no trabalho, possibilidade de progressão de carreira ou sucesso em empreendimentos de longo prazo. Representa investimentos sólidos, crescimento patrimonial ou projetos que requerem tempo para amadurecer. Traz a mensagem de que o esforço constante e consistente traz resultados duradouros, sendo um momento favorável para plantar sementes profissionais.",
+      "saude": "Árvore está diretamente ligada à saúde e vitalidade. Indica bom estado de saúde, recuperação de doenças ou necessidade de cuidados com o corpo. Representa a importância de fortalecer as raízes do corpo através de hábitos saudáveis, alimentação equilibrada e exercícios físicos. Sugere longevidade e resistência quando bem cuidada. Também pode indicar a necessidade de buscar equilíbrio emocional e descanso para restaurar a energia vital.",
+      "conselho": "Cultive suas raízes com paciência e dedique tempo para que suas metas cresçam de forma sólida. Não busque resultados imediatos, mas sim construa uma base firme para o futuro. Cuide da sua saúde física e emocional, pois é dela que vem sua força para enfrentar desafios. Invista em relacionamentos e projetos que tenham potencial de perdurar. Lembre-se: grandes árvores não crescem em um dia, mas com tempo e cuidado, suas raízes se tornam inabaláveis."
+    },
+    {
+      "numero": 6,
+      "significadoGeral": "As Nuvens indicam um momento de turbulência mental ou emocional. A visão está turva, dificultando a tomada de decisões. Mas lembre-se: as nuvens sempre passam.",
+      "aspectosPositivos": "Quando o lado claro das nuvens toca a carta vizinha, indica que a confusão está se dissipando e a clareza virá em breve.",
+      "aspectosAtencao": "Confusão mental, mal-entendidos, tristeza passageira ou incapacidade de ver a verdade. Período de instabilidade.",
+      "amor": "Incertezas na relação, falta de clareza sobre os sentimentos ou futuro do casal. Cuidado com fofocas e mal-entendidos.",
+      "trabalhoFinancas": "Instabilidade no emprego, ambiente de trabalho confuso. Cuidado com assinaturas de contratos neste momento. Riscos financeiros.",
+      "saude": "Problemas respiratórios (pulmões, brônquios) ou doenças psicossomáticas causadas por estresse e preocupação.",
+      "conselho": "Não tome decisões importantes agora. Espere a tempestade passar e a poeira baixar para ver a situação com clareza."
+    },
+    {
+      "numero": 7,
+      "significadoGeral": "A Cobra alerta para perigos ocultos, traições e pessoas mal-intencionadas. Por outro lado, também representa a sabedoria, a cura e a energia sexual (Kundalini).",
+      "aspectosPositivos": "Astúcia, inteligência estratégica, poder de regeneração e sensualidade. Pode indicar uma cura difícil mas necessária.",
+      "aspectosAtencao": "Traição, inveja, fofoca, rivalidades perigosas e falsidade. Alguém próximo pode não ser quem parece.",
+      "amor": "Rivalidade no amor, traição ou uma relação baseada apenas em atração física/sexual. Cuidado com terceiras pessoas.",
+      "trabalhoFinancas": "Inveja no ambiente de trabalho, puxada de tapete. Use sua astúcia e não confie cegamente em colegas.",
+      "saude": "Problemas ginecológicos ou urológicos. Atenção também à coluna vertebral. Pode indicar venenos/intoxicação.",
+      "conselho": "Fique atento e use sua astúcia. Observe mais e fale menos. Não revele seus planos a ninguém neste momento."
+    },
+    {
+      "numero": 8,
+      "significadoGeral": "O Caixão marca o fim definitivo de algo. Pode ser doloroso, mas é necessário para que o novo possa surgir. É a carta da transformação profunda.",
+      "aspectosPositivos": "O fim de um problema, de uma doença ou de uma situação ruim. A libertação de algo que não serve mais. Renascimento.",
+      "aspectosAtencao": "Perdas dolorosas, luto, estagnação total, depressão ou o fim abrupto de algo que se desejava manter.",
+      "amor": "Fim de um relacionamento ou uma mudança radical na forma de amar. O fim de ilusões amorosas.",
+      "trabalhoFinancas": "Perda de emprego, falência ou a necessidade de mudar totalmente de carreira. Fim de um ciclo financeiro.",
+      "saude": "Doenças crônicas ou que exigem repouso absoluto. Esgotamento físico e mental. Alerta sério.",
+      "conselho": "Aceite os finais. Não se apegue ao que já morreu. Permita que a transformação aconteça para abrir espaço para o novo."
+    },
+    {
+      "numero": 9,
+      "significadoGeral": "O Buquê é uma das cartas mais felizes. Traz alegria, beleza, surpresas agradáveis e harmonia. Representa o reconhecimento e a gratidão.",
+      "aspectosPositivos": "Realização de desejos, presentes, convites sociais, harmonia nas relações e cura emocional.",
+      "aspectosAtencao": "Futilidade, aparências enganosas, ou uma felicidade passageira e superficial. Alergias.",
+      "amor": "Romance, felicidade, inícios apaixonantes. Um novo amor pode surgir ou o atual se renovar com romantismo.",
+      "trabalhoFinancas": "Reconhecimento profissional, sucesso em projetos artísticos ou de beleza. Ambiente de trabalho agradável.",
+      "saude": "Boa saúde, cura, tratamentos estéticos bem-sucedidos. Equilíbrio hormonal.",
+      "conselho": "Abra-se para receber as belezas da vida. Cultive a gratidão e o otimismo. Surpreenda quem você ama."
+    },
+    {
+      "numero": 10,
+      "significadoGeral": "A Foice representa um corte necessário. Pode ser um rompimento brusco ou uma colheita de algo que foi plantado. Indica decisões rápidas e definitivas.",
+      "aspectosPositivos": "Colheita de esforços (se positivos), corte de situações ou pessoas que atrapalham, resolução rápida de problemas.",
+      "aspectosAtencao": "Rompimentos dolorosos, acidentes, perdas repentinas, cirurgias de emergência ou desgaste súbito.",
+      "amor": "Término de relacionamento ou necessidade de cortar hábitos ruins na relação. Decisão de separação.",
+      "trabalhoFinancas": "Demissão ou pedido de demissão repentino. Mudança brusca de carreira. Corte de gastos necessário.",
+      "saude": "Cirurgias, ferimentos cortantes, dores agudas. Pode indicar intervenções médicas necessárias.",
+      "conselho": "Tome a decisão difícil agora. É hora de cortar o mal pela raiz antes que ele cresça mais."
+    },
+    {
+      "numero": 11,
+      "significadoGeral": "O Chicote fala de conflitos, discussões e poder. Pode indicar abuso de autoridade, mas também a força de vontade e a magia. Sugere situações que se repetem (ciclos viciosos).",
+      "aspectosPositivos": "Persistência, debate produtivo, força mental e controle da situação. Poder pessoal.",
+      "aspectosAtencao": "Violência física ou verbal, discussões acaloradas, autopunição, sofrimento prolongado e abuso.",
+      "amor": "Relação conflituosa, brigas constantes, competição entre o casal. Pode indicar uma forte atração sexual (\"química\").",
+      "trabalhoFinancas": "Ambiente de trabalho hostil, disputas de poder, chefia abusiva. Esforço repetitivo sem reconhecimento.",
+      "saude": "Febres, dores musculares, inflamações. Doenças crônicas que vão e voltam.",
+      "conselho": "Tenha cautela com as palavras e ações. Evite conflitos desnecessários. Quebre os ciclos repetitivos da sua vida."
+    },
+    {
+      "numero": 12,
+      "significadoGeral": "Os Pássaros simbolizam a comunicação verbal, as conversas do dia a dia e a interação social. Podem indicar fofocas ou negociações, dependendo das cartas ao redor.",
+      "aspectosPositivos": "Boas conversas, networking, paqueras, alegria compartilhada e liberdade de expressão.",
+      "aspectosAtencao": "Fofocas, mal-entendidos, nervosismo, ansiedade, tagarelice inútil e ruídos na comunicação.",
+      "amor": "Conversas importantes para o casal, paquera, namoro leve. Cuidado para não dar ouvidos a fofocas externas.",
+      "trabalhoFinancas": "Reuniões, entrevistas, vendas, comunicação, marketing. Agitação no ambiente de trabalho.",
+      "saude": "Estresse, nervosismo, problemas na garganta ou cordas vocais. Ansiedade leve.",
+      "conselho": "Comunique-se com clareza. Saiba ouvir e filtrar o que dizem. Busque a leveza nas relações."
+    },
+    {
+      "numero": 13,
+      "significadoGeral": "A Criança representa o início de algo, a pureza, a espontaneidade e a esperança. Também pode alertar para a imaturidade ou ingenuidade diante de uma situação.",
+      "aspectosPositivos": "Novos projetos, gravidez, alegria, sinceridade, aprendizado e mente aberta.",
+      "aspectosAtencao": "Irresponsabilidade, infantilidade, falta de experiência, dependência ou ingenuidade excessiva.",
+      "amor": "Novo amor, renovação da relação, desejo de ter filhos. Pode indicar um parceiro mais jovem ou imaturo.",
+      "trabalhoFinancas": "Início de carreira, estágio, novo emprego. Criatividade e inovação. Falta de experiência.",
+      "saude": "Boa saúde geral, vitalidade. Problemas típicos da infância ou relacionados ao crescimento.",
+      "conselho": "Encare a vida com mais leveza e menos preconceitos. Esteja aberto a aprender algo novo, mas não seja ingênuo."
+    },
+    {
+      "numero": 14,
+      "significadoGeral": "A Raposa é o alerta para situações enganosas e pessoas mal-intencionadas. Porém, quando positiva (ou representando o consultente), indica inteligência estratégica e esperteza para sobreviver.",
+      "aspectosPositivos": "Inteligência, sagacidade, bom planejamento estratégico, habilidade para resolver problemas complexos.",
+      "aspectosAtencao": "Golpes, mentiras, manipulação, armadilhas, falsidade. \"Amigo da onça\". Situação onde algo não é o que parece.",
+      "amor": "Alguém pode estar enganando você ou escondendo o jogo. Relação baseada em interesses. Cuidado com sedução manipuladora.",
+      "trabalhoFinancas": "Cuidado com contratos e sócios. Use sua inteligência para se destacar. Trabalho que exige estratégia.",
+      "saude": "Diagnósticos errados ou doenças silenciosas. Cuidado com automedicação.",
+      "conselho": "Seja esperto e observe os detalhes. Não confie na primeira impressão. Use a estratégia a seu favor."
+    },
+    {
+      "numero": 15,
+      "significadoGeral": "O Urso simboliza uma força poderosa, que pode ser protetora (maternal/paternal) ou sufocante. Representa figuras de autoridade, chefes, ou pessoas influentes, mas também a agressividade contida.",
+      "aspectosPositivos": "Proteção forte, estabilidade, altos cargos, nutrição e suporte financeiro.",
+      "aspectosAtencao": "Possessividade, ciúmes doentio, agressividade, abuso de poder, pessoa dominadora ou \"peso\" nas costas.",
+      "amor": "Amor intenso mas possivelmente sufocante. Ciúmes excessivo. Parceiro protetor mas controlador.",
+      "trabalhoFinancas": "Poder financeiro, chefia, estabilidade no cargo. Investimentos seguros. Cuidado com chefes autoritários.",
+      "saude": "Obesidade, sedentarismo, problemas de pressão ou cardíacos. Excesso de comida/bebida.",
+      "conselho": "Defenda seu território, mas cuidado para não sufocar quem você ama. Use sua força com sabedoria."
+    },
+    {
+      "numero": 16,
+      "significadoGeral": "A Estrela é a luz que guia na escuridão. Representa a esperança, a proteção divina, o brilho pessoal e o sucesso. É uma carta de \"boa sorte\" e orientação.",
+      "aspectosPositivos": "Realização de sonhos, fama, reconhecimento, clareza mental, proteção espiritual, sorte e êxito.",
+      "aspectosAtencao": "Expectativas irreais, viver no mundo da lua, falta de \"pé no chão\", ou brilho que ofuscado momentaneamente.",
+      "amor": "Amor romântico, almas gêmeas, conexão espiritual entre o casal. Encontro predestinado.",
+      "trabalhoFinancas": "Sucesso na vocação, reconhecimento profissional, fama, carreira artística. Sorte nos investimentos.",
+      "saude": "Cura, tratamentos holísticos bem-sucedidos, saúde equilibrada. Rejuvenescimento.",
+      "conselho": "Confie no seu destino e siga sua estrela guia. Mantenha a fé e a esperança, pois o sucesso está a caminho."
+    },
+    {
+      "numero": 17,
+      "significadoGeral": "A Cegonha traz novidades e mudanças positivas. É a carta das surpresas, das viagens (mudança de ares) e, claro, da fertilidade e nascimento.",
+      "aspectosPositivos": "Mudança de casa, reforma, gravidez, nascimento de projetos, retorno de situações positivas, renovação.",
+      "aspectosAtencao": "Mudanças indesejadas, instabilidade, repetição de erros do passado ou imprevistos que atrasam planos.",
+      "amor": "Gravidez, início de uma nova fase na relação, mudança de rotina no casal. Volta de um ex (em alguns contextos).",
+      "trabalhoFinancas": "Promoção, mudança de cargo ou empresa. Novos projetos criativos. Fluidez financeira.",
+      "saude": "Gravidez, parto, recuperação de doença, necessidade de mudar hábitos de saúde.",
+      "conselho": "Não tenha medo das mudanças; elas são necessárias para sua evolução. Aceite o novo que está chegando."
+    },
+    {
+      "numero": 18,
+      "significadoGeral": "O Cachorro representa o amigo fiel, a lealdade e a confiança. Indica que você não está sozinho e pode contar com ajuda. Fala de relações sinceras.",
+      "aspectosPositivos": "Amizade verdadeira, fidelidade, ajuda desinteressada, proteção e lealdade.",
+      "aspectosAtencao": "Dependência emocional, submissão, ou lealdade a quem não merece. Pode indicar um amigo sofrendo.",
+      "amor": "Amor baseado na amizade e companheirismo. Fidelidade. Relação tranquila e segura.",
+      "trabalhoFinancas": "Parcerias de negócios confiáveis, ambiente de trabalho colaborativo. Ajuda de colegas.",
+      "saude": "Profissionais de saúde dedicados. Saúde estável. Tratamentos que exigem disciplina (fidelidade ao tratamento).",
+      "conselho": "Seja leal aos seus princípios e valorize seus verdadeiros amigos. Saiba pedir ajuda quando precisar."
+    },
+    {
+      "numero": 19,
+      "significadoGeral": "A Torre fala de isolamento necessário para reflexão, ou solidão sofrida. Representa também grandes instituições (governo, hospitais, escolas) e uma visão elevada das coisas.",
+      "aspectosPositivos": "Autoconhecimento, proteção, estabilidade, visão de longo alcance, elevação espiritual.",
+      "aspectosAtencao": "Solidão, depressão, prisão (física ou mental), arrogância, distanciamento frio das pessoas.",
+      "amor": "Solidão (estar solteiro), ou isolamento dentro da relação. Necessidade de privacidade.",
+      "trabalhoFinancas": "Trabalho em grandes empresas ou instituições públicas. Cargo de liderança solitária. Aposentadoria.",
+      "saude": "Hospitais, internação, problemas na coluna. Saúde mental (depressão ou isolamento social).",
+      "conselho": "Olhe para dentro de si mesmo. Busque o autoconhecimento. Às vezes é preciso se afastar para ver o todo."
+    },
+    {
+      "numero": 20,
+      "significadoGeral": "O Jardim representa o mundo lá fora: a sociedade, os eventos públicos, as redes sociais e o convívio coletivo. É onde \"mostramos a cara\" e colhemos o que plantamos.",
+      "aspectosPositivos": "Reconhecimento público, festas, encontros sociais, popularidade, lazer e contato com a natureza.",
+      "aspectosAtencao": "Exposição excessiva, fofocas públicas, superficialidade, \"aparências\", ou agorafobia.",
+      "amor": "Encontros em lugares públicos, namoro assumido para a sociedade. Relação bonita \"para os outros verem\".",
+      "trabalhoFinancas": "Trabalho com público, eventos, marketing, vendas. Networking eficiente. Sucesso visível.",
+      "saude": "Saúde estética, tratamentos naturais, necessidade de ar livre e sol.",
+      "conselho": "Saia da toca! Mostre seu trabalho e socialize. Amplie sua rede de contatos e aproveite a vida lá fora."
+    },
+    {
+      "numero": 21,
+      "significadoGeral": "A Montanha é um grande obstáculo que surge no caminho. Representa bloqueios, atrasos, justiça e inimigos poderosos. Pede perseverança e estratégia para ser escalada ou contornada.",
+      "aspectosPositivos": "Estabilidade inabalável, força, permanência. Superação de grandes desafios que trazem crescimento.",
+      "aspectosAtencao": "Bloqueios difíceis de transpor, teimosia, frieza, isolamento forçado, inimigos declarados.",
+      "amor": "Dificuldades no relacionamento, frieza, distanciamento, barreiras emocionais. \"Coração de pedra\".",
+      "trabalhoFinancas": "Carreira estagnada, dificuldades para encontrar emprego, processos trabalhistas ou burocracia emperrando negócios.",
+      "saude": "Problemas nos ossos, dentes, cálculos (pedras) renais ou biliares. Doenças cristalizadas/crônicas.",
+      "conselho": "Não desista diante da dificuldade. Se não pode mover a montanha, escale-a ou contorne-a. Tenha paciência e firmeza."
+    },
+    {
+      "numero": 22,
+      "significadoGeral": "Os Caminhos indicam uma encruzilhada na vida. É o momento de fazer uma escolha importante que definirá o futuro. Representa o livre arbítrio e múltiplas possibilidades.",
+      "aspectosPositivos": "Novas oportunidades, caminhos abertos, poder de escolha, saída para problemas.",
+      "aspectosAtencao": "Indecisão paralisante, perder-se em meio a tantas opções, escolher o caminho errado.",
+      "amor": "Dúvida entre dois amores ou caminhos na relação. A relação está numa encruzilhada: ou evolui ou termina.",
+      "trabalhoFinancas": "Ofertas de emprego, possibilidade de promoção ou mudança de área. Diversificação de investimentos.",
+      "saude": "Necessidade de buscar segunda opinião médica ou tratamentos alternativos. O caminho da cura está aberto.",
+      "conselho": "Você tem o poder de escolha. Analise bem as opções e decida com o coração, mas não fique parado na encruzilhada."
+    },
+    {
+      "numero": 23,
+      "significadoGeral": "Os Ratos simbolizam tudo o que corrói, desgasta e subtrai. Indicam perdas (materiais ou energéticas), roubos, doenças e estresse excessivo.",
+      "aspectosPositivos": "Trabalho em equipe (minucioso), agilidade para resolver problemas (se bem aspectado), faxina necessária.",
+      "aspectosAtencao": "Roubos, furtos, prejuízos, doenças contagiosas, estresse, vampirismo energético, desgostos.",
+      "amor": "Desgaste na relação, \"empurrando com a barriga\", parceiro que suga energia. Infidelidade descoberta.",
+      "trabalhoFinancas": "Prejuízos financeiros, gastos excessivos, roubos na empresa. Ambiente de trabalho estressante e tóxico.",
+      "saude": "Doenças virais, infecções, queda de imunidade, sistema nervoso abalado. Alerta de saúde.",
+      "conselho": "Fique atento aos detalhes, algo está sendo subtraído de você (energia ou dinheiro). Faça uma limpeza na sua vida."
+    },
+    {
+      "numero": 24,
+      "significadoGeral": "O Coração é a carta máxima do amor e dos sentimentos. Fala de paixão, entrega, emoções verdadeiras e generosidade. É o centro emocional da leitura.",
+      "aspectosPositivos": "Amor verdadeiro, paixão, generosidade, felicidade emocional, harmonia.",
+      "aspectosAtencao": "Paixão cega, sentimentalismo excessivo, problemas cardíacos (físicos), sofrimento amoroso.",
+      "amor": "Grande amor, paixão intensa, entrega total. Casamento por amor. Reconciliação.",
+      "trabalhoFinancas": "Trabalhar com o que se ama. Satisfação profissional. Doar-se ao trabalho voluntário.",
+      "saude": "Saúde do coração e circulação. Emoções afetando o físico (psicossomático).",
+      "conselho": "Siga seu coração, mas não deixe a razão totalmente de lado. Entregue-se ao que te faz vibrar."
+    },
+    {
+      "numero": 25,
+      "significadoGeral": "O Anel simboliza alianças, pactos e compromissos sérios. Pode ser um casamento, uma sociedade comercial ou qualquer vínculo duradouro.",
+      "aspectosPositivos": "Casamento, noivado, parceria sólida, contrato assinado, compromisso cumprido.",
+      "aspectosAtencao": "Prisão em um compromisso infeliz, repetição de padrões (andar em círculos), contrato leonino.",
+      "amor": "Casamento, noivado, relação séria e oficializada. Compromisso de longo prazo.",
+      "trabalhoFinancas": "Sociedade comercial, assinatura de contrato de trabalho, parcerias duradouras e lucrativas.",
+      "saude": "Doenças crônicas (que se repetem) ou necessidade de tratamentos contínuos.",
+      "conselho": "Honre seus compromissos. Se for assinar algo, leia as entrelinhas. Busque alianças verdadeiras."
+    },
+    {
+      "numero": 26,
+      "significadoGeral": "O Livro representa o que está oculto, os segredos que ainda não foram revelados ou o conhecimento adquirido através do estudo. Fala de mistérios e discrição.",
+      "aspectosPositivos": "Sabedoria, estudos bem-sucedidos, especialização, segredos guardados, revelações futuras.",
+      "aspectosAtencao": "Segredos perigosos, mentiras ocultas, dificuldade de aprendizado, informações sonegadas.",
+      "amor": "Amor secreto, relação não assumida ou sentimentos guardados a sete chaves. Alguém misterioso.",
+      "trabalhoFinancas": "Estudos, concursos, especializações. Trabalho intelectual ou que exige sigilo profissional.",
+      "saude": "Doenças de difícil diagnóstico ou que ainda não se manifestaram visivelmente. Exames necessários.",
+      "conselho": "Busque conhecimento antes de agir. Guarde seus segredos. Nem tudo deve ser revelado agora."
+    },
+    {
+      "numero": 27,
+      "significadoGeral": "A Carta fala de comunicação escrita, documentos, avisos e mensagens que chegam. Diferente do Cavaleiro, aqui a notícia é física (papel, e-mail, documento).",
+      "aspectosPositivos": "Notícias esperadas, documentos importantes, convites, resultados de exames, comunicação clara.",
+      "aspectosAtencao": "Notícias ruins (dependendo das cartas ao redor), burocracia, extravio de documentos, fofoca escrita.",
+      "amor": "Declaração de amor, troca de mensagens, convites para sair. Segredos revelados por escrito.",
+      "trabalhoFinancas": "Contratos, propostas de emprego formalizadas, documentos legais. Burocracia a resolver.",
+      "saude": "Resultados de exames médicos, receitas, laudos. Diagnóstico concreto.",
+      "conselho": "Fique atento às mensagens e documentos. Formalize seus acordos. Comunique-se com clareza."
+    },
+    {
+      "numero": 28,
+      "significadoGeral": "Representa o próprio consulente (se for homem) ou a figura masculina mais importante na vida da consulente (pai, marido, parceiro). Energia Yang, ativa e racional.",
+      "aspectosPositivos": "Proteção masculina, força de ação, racionalidade, figura parceira.",
+      "aspectosAtencao": "Machismo, homem agressivo ou ausente, excesso de racionalidade fria.",
+      "amor": "O parceiro atual ou futuro. Se o consulente é homem, representa ele mesmo na leitura.",
+      "trabalhoFinancas": "O chefe, o sócio ou a atitude ativa e racional necessária nos negócios.",
+      "saude": "Saúde do homem (andrologia). Energia física e vitalidade masculina.",
+      "conselho": "Use sua força de ação e racionalidade. Assuma o protagonismo da sua vida (se homem) ou entenda o parceiro (se mulher)."
+    },
+    {
+      "numero": 29,
+      "significadoGeral": "Representa a própria consulente (se for mulher) ou a figura feminina mais importante na vida do consulente (mãe, esposa, parceira). Energia Yin, receptiva e intuitiva.",
+      "aspectosPositivos": "Intuição, sensibilidade, fertilidade, figura parceira, acolhimento.",
+      "aspectosAtencao": "Instabilidade emocional, mulher rival ou intrigante, excesso de passividade.",
+      "amor": "A parceira atual ou futura. Se a consulente é mulher, representa ela mesma na leitura.",
+      "trabalhoFinancas": "A chefe, a sócia ou a necessidade de usar a intuição e diplomacia nos negócios.",
+      "saude": "Saúde da mulher (ginecologia). Ciclos hormonais e fertilidade.",
+      "conselho": "Confie na sua intuição e sensibilidade. Empodere-se da sua natureza feminina (se mulher) ou entenda a parceira (se homem)."
+    },
+    {
+      "numero": 30,
+      "significadoGeral": "Os Lírios representam a paz, a tranquilidade e a pureza, mas também a frieza e a distância. Associada à maturidade e aos idosos.",
+      "aspectosPositivos": "Paz de espírito, sabedoria, vida longa, virtude, calma, aposentadoria tranquila.",
+      "aspectosAtencao": "Frieza sexual ou emocional, distanciamento, velhice solitária, lentidão excessiva.",
+      "amor": "Amor maduro, tranquilo, mas talvez sem muita paixão física (amor platônico). Paz na relação.",
+      "trabalhoFinancas": "Aposentadoria, carreira consolidada, mentoria. Trabalho que exige paciência e sabedoria.",
+      "saude": "Geriatria, doenças da velhice, visão. Cura lenta mas definitiva.",
+      "conselho": "Mantenha a calma e a serenidade. Aja com maturidade e virtude. O tempo está a seu favor."
+    },
+    {
+      "numero": 31,
+      "significadoGeral": "O Sol é a carta mais positiva do baralho. Traz luz, calor, energia e sucesso absoluto. Queima as negatividades das cartas próximas.",
+      "aspectosPositivos": "Vitória, sucesso, energia vital, clareza, riqueza, otimismo e realização plena.",
+      "aspectosAtencao": "Orgulho excessivo, arrogância, insolação/queimaduras (físico), ou brilho que cega a verdade.",
+      "amor": "Amor ardente, apaixonado e feliz. Reconciliação, casamento, lua de mel. Relação transparente.",
+      "trabalhoFinancas": "Sucesso absoluto, promoção, riqueza, lucros. O melhor momento para negócios.",
+      "saude": "Excelente saúde, muita energia e vitalidade. Cura rápida. Atenção aos olhos e coração (excesso).",
+      "conselho": "Brilhe! O momento é seu. Aproveite a energia positiva para realizar seus maiores sonhos."
+    },
+    {
+      "numero": 32,
+      "significadoGeral": "A Lua fala do mundo interior, da intuição, dos sonhos e também das ilusões. Representa o reconhecimento público (a glória) mas também a inconstância emocional.",
+      "aspectosPositivos": "Reconhecimento, honrarias, intuição forte, romantismo, criatividade.",
+      "aspectosAtencao": "Ilusões, depressão, medos ocultos, instabilidade emocional, falsas glórias.",
+      "amor": "Romantismo, sedução, mas cuidado com ilusões e idealizações. Amor secreto ou platônico.",
+      "trabalhoFinancas": "Reconhecimento profissional, prêmios, carreira artística. Trabalho com criatividade.",
+      "saude": "Saúde mental (depressão, ansiedade), insônia, retenção de líquidos, problemas femininos.",
+      "conselho": "Confie na sua intuição, mas cuidado com as ilusões. Nem tudo o que brilha é ouro. Valorize seus méritos."
+    },
+    {
+      "numero": 33,
+      "significadoGeral": "A Chave representa a solução de um problema, a abertura de caminhos e o poder de abrir ou fechar portas. É a carta do \"Sim\".",
+      "aspectosPositivos": "Soluções encontradas, portas abertas, êxito, respostas positivas, desbloqueio.",
+      "aspectosAtencao": "Portas fechadas (se invertida ou mal aspectada), segredos trancados, dificuldade de encontrar a saída.",
+      "amor": "Coração aberto, solução de conflitos amorosos. Você tem a chave para conquistar ou resolver a relação.",
+      "trabalhoFinancas": "Novas oportunidades, solução de problemas complexos, sucesso em empreendimentos.",
+      "saude": "Cirurgias (abertura), tratamentos eficazes, diagnósticos precisos.",
+      "conselho": "A solução está em suas mãos. Tome a iniciativa para abrir a porta do seu sucesso."
+    },
+    {
+      "numero": 34,
+      "significadoGeral": "Os Peixes simbolizam a riqueza material, o dinheiro, a abundância e a prosperidade. Também fala de fertilidade e fluidez nas emoções.",
+      "aspectosPositivos": "Riqueza, lucro, abundância, multiplicação, sucesso material e liberdade financeira.",
+      "aspectosAtencao": "Gastos excessivos, materialismo, vícios (álcool/drogas), ansiedade por dinheiro.",
+      "amor": "Muitas opções amorosas, fertilidade (filhos), relação próspera. Cuidado com interesse financeiro.",
+      "trabalhoFinancas": "Grande sucesso financeiro, lucros, aumento de salário, negócios independentes prósperos.",
+      "saude": "Problemas nos rins, bexiga (líquidos). Vícios. Fertilidade alta.",
+      "conselho": "Movimente sua energia e seus recursos. A prosperidade precisa circular para multiplicar."
+    },
+    {
+      "numero": 35,
+      "significadoGeral": "A Âncora traz segurança e estabilidade. Diz que você chegou ao porto seguro. Pode indicar um emprego fixo ou relacionamento estável, mas cuidado com a estagnação.",
+      "aspectosPositivos": "Estabilidade, segurança, confiança, fé, objetivos alcançados.",
+      "aspectosAtencao": "Estagnação, teimosia, apego excessivo, dificuldade de mudar, \"empacado\".",
+      "amor": "Relacionamento sólido, seguro e fiel. Porto seguro emocional. Rotina estável.",
+      "trabalhoFinancas": "Emprego fixo, estabilidade financeira, carreira sólida. Aposentadoria garantida.",
+      "saude": "Saúde estável, mas cuidado com sedentarismo e problemas de circulação nas pernas.",
+      "conselho": "Mantenha-se firme em seus propósitos. Busque estabilidade, mas não deixe de evoluir."
+    },
+    {
+      "numero": 36,
+      "significadoGeral": "A Cruz é o símbolo do sacrifício, mas também da vitória final. Indica que o caminho pode ser árduo, mas o triunfo é certo para quem tem fé.",
+      "aspectosPositivos": "Vitória sobre o sofrimento, carma resgatado, proteção religiosa, triunfo final.",
+      "aspectosAtencao": "Sofrimento, dor, provações difíceis, fardo pesado, tristeza profunda, carma negativo.",
+      "amor": "Relação kármica (destino), sofrimento por amor que leva ao aprendizado, ou a vitória do amor sobre as barreiras.",
+      "trabalhoFinancas": "Trabalho árduo, sacrifício necessário para o sucesso. A vitória virá, mas com suor.",
+      "saude": "Dores nas costas (carregar a cruz), doenças kármicas ou de difícil cura. Sofrimento físico.",
+      "conselho": "Tenha fé e perseverança. Sua vitória é certa, mesmo que o caminho seja difícil agora. Tudo tem um propósito."
+    }
+  ]
+}

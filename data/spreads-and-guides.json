@@ -175,6 +175,241 @@
         {"numero": 35, "titulo": "Casa 35 – Segurança", "descricao": "A Âncora: estabilidade, trabalho."},
         {"numero": 36, "titulo": "Casa 36 – Fardo", "descricao": "A Cruz: destino, provações, fé."}
       ]
+    },
+    {
+      "id": "cigano-scr",
+      "nome": "Situação, Caminho e Resultado",
+      "deck": "cigano",
+      "numCartas": 3,
+      "categoria": "Rápida",
+      "fonte": "Métodos compilados (Cigana Vida)",
+      "descricao": "Três cartas para uma pergunta objetiva.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Situação", "descricao": "Onde a questão está."},
+        {"numero": 2, "titulo": "Caminho", "descricao": "Como ela se desenrola."},
+        {"numero": 3, "titulo": "Resultado", "descricao": "A tendência."}
+      ]
+    },
+    {
+      "id": "cigano-semana",
+      "nome": "Como vai ser a minha semana?",
+      "deck": "cigano",
+      "numCartas": 3,
+      "categoria": "Rápida",
+      "fonte": "Métodos compilados (Cigana Vida)",
+      "descricao": "Uma carta para cada trecho da semana.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Início", "descricao": "Começo da semana."},
+        {"numero": 2, "titulo": "Meio", "descricao": "Meio da semana."},
+        {"numero": 3, "titulo": "Fim", "descricao": "Final da semana."}
+      ]
+    },
+    {
+      "id": "cigano-quadrado-pessoal",
+      "nome": "Quadrado Pessoal (4 Cartas)",
+      "deck": "cigano",
+      "numCartas": 4,
+      "categoria": "Autoconhecimento",
+      "fonte": "Métodos compilados (Cigana Vida)",
+      "descricao": "Quatro faces de uma pessoa.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Identidade", "descricao": "Como é por dentro."},
+        {"numero": 2, "titulo": "Sombra", "descricao": "O que esconde ou deseja."},
+        {"numero": 3, "titulo": "Projeção", "descricao": "Como é vista."},
+        {"numero": 4, "titulo": "Aprendizado", "descricao": "O que precisa desenvolver."}
+      ]
+    },
+    {
+      "id": "cigano-carater",
+      "nome": "Método do Caráter (4 Cartas)",
+      "deck": "cigano",
+      "numCartas": 4,
+      "categoria": "Autoconhecimento",
+      "fonte": "Giancarlo Kind Schmid, via Métodos compilados",
+      "descricao": "Retire antes as cartas do Homem e da Mulher, se quiser seguir a fonte.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Persona", "descricao": "O que demonstra."},
+        {"numero": 2, "titulo": "Personalidade", "descricao": "Traço forte, pouco visível."},
+        {"numero": 3, "titulo": "Motivação", "descricao": "O que move a ação agora."},
+        {"numero": 4, "titulo": "Intenções", "descricao": "O que quer da situação."}
+      ]
+    },
+    {
+      "id": "cigano-cara-metade",
+      "nome": "Cara Metade (6 Cartas)",
+      "deck": "cigano",
+      "numCartas": 6,
+      "categoria": "Amor",
+      "fonte": "Thrysse, via Métodos compilados",
+      "descricao": "Para quem está só e procura um par.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Por que ainda não", "descricao": "O que dificulta o encontro."},
+        {"numero": 2, "titulo": "Conselho", "descricao": "Como superar o obstáculo."},
+        {"numero": 3, "titulo": "Atitude", "descricao": "A postura a adotar."},
+        {"numero": 4, "titulo": "Perfil", "descricao": "Que tipo de pessoa combina."},
+        {"numero": 5, "titulo": "Onde", "descricao": "Pistas na imagem da carta."},
+        {"numero": 6, "titulo": "Quando", "descricao": "Use a técnica de tempo que preferir."}
+      ]
+    },
+    {
+      "id": "cigano-coracao-partido",
+      "nome": "Coração Partido (5 Cartas)",
+      "deck": "cigano",
+      "numCartas": 5,
+      "categoria": "Amor",
+      "fonte": "Métodos compilados (Cigana Vida)",
+      "descricao": "Para relações que terminaram.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Sentimentos", "descricao": "O que o ex ainda sente."},
+        {"numero": 2, "titulo": "O corte", "descricao": "Por que terminou."},
+        {"numero": 3, "titulo": "Interesses", "descricao": "O que ele quer na vida e da relação."},
+        {"numero": 4, "titulo": "Conselho", "descricao": "Que atitude considerar."},
+        {"numero": 5, "titulo": "Futuro", "descricao": "Encerrou ou há chance de reconciliação."}
+      ]
+    },
+    {
+      "id": "cigano-taca-eros",
+      "nome": "A Taça de Eros (6 Cartas)",
+      "deck": "cigano",
+      "numCartas": 6,
+      "categoria": "Amor",
+      "fonte": "Luciene Ferreira e Juliana Diniz, via Métodos compilados",
+      "descricao": "Quando alguém chegará à sua vida; prazo de até 6 meses, se não definir outro.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Preparo", "descricao": "Você está pronto(a) para receber alguém?"},
+        {"numero": 2, "titulo": "Interesse", "descricao": "Já há alguém interessado?"},
+        {"numero": 3, "titulo": "Encontro", "descricao": "Haverá um encontro?"},
+        {"numero": 4, "titulo": "Prazo", "descricao": "Acontece no tempo estipulado?"},
+        {"numero": 5, "titulo": "Qualidade", "descricao": "Será favorável?"},
+        {"numero": 6, "titulo": "Conselho", "descricao": "Orientação final."}
+      ]
+    },
+    {
+      "id": "cigano-a-taca",
+      "nome": "A Taça (7 Cartas)",
+      "deck": "cigano",
+      "numCartas": 7,
+      "categoria": "Amor",
+      "fonte": "Métodos compilados (Cigana Vida)",
+      "descricao": "Situação e rumo de uma relação que já existe.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Momento", "descricao": "Como está a relação."},
+        {"numero": 2, "titulo": "Você", "descricao": "Como você está nela."},
+        {"numero": 3, "titulo": "A outra pessoa", "descricao": "Como ela está nela."},
+        {"numero": 4, "titulo": "Apoios", "descricao": "O que ajuda."},
+        {"numero": 5, "titulo": "Dificuldades", "descricao": "O que atrapalha."},
+        {"numero": 6, "titulo": "Futuro", "descricao": "O que pode acontecer."},
+        {"numero": 7, "titulo": "Conselho", "descricao": "Como agir."}
+      ]
+    },
+    {
+      "id": "cigano-sonhos",
+      "nome": "Realização de Sonhos (7 Cartas)",
+      "deck": "cigano",
+      "numCartas": 7,
+      "categoria": "Decisão",
+      "fonte": "Métodos compilados (Cigana Vida)",
+      "descricao": "Futuro próximo: até 6 meses; distante: até 12.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Vai se realizar?", "descricao": "Tendência geral."},
+        {"numero": 2, "titulo": "Em breve?", "descricao": "Futuro próximo."},
+        {"numero": 3, "titulo": "Mais adiante?", "descricao": "Futuro distante."},
+        {"numero": 4, "titulo": "Ajuda", "descricao": "O que favorece."},
+        {"numero": 5, "titulo": "Entrave", "descricao": "O que atrapalha."},
+        {"numero": 6, "titulo": "Melhor caminho", "descricao": "Como realizar."},
+        {"numero": 7, "titulo": "Conselho", "descricao": "Orientação final."}
+      ]
+    },
+    {
+      "id": "cigano-roda-mistica",
+      "nome": "A Roda Mística (9 Cartas)",
+      "deck": "cigano",
+      "numCartas": 9,
+      "categoria": "Geral",
+      "fonte": "Métodos compilados (Cigana Vida)",
+      "descricao": "Panorama do momento, do que levou a ele e do que fazer.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Momento", "descricao": "O que está sendo vivido."},
+        {"numero": 2, "titulo": "Passado 1", "descricao": "Atitude que trouxe até aqui."},
+        {"numero": 3, "titulo": "Passado 2", "descricao": "Outra atitude que pesou."},
+        {"numero": 4, "titulo": "Passado 3", "descricao": "Como isso se consolidou."},
+        {"numero": 5, "titulo": "Obstáculo", "descricao": "Força fora do seu controle."},
+        {"numero": 6, "titulo": "Atitude 1", "descricao": "O que fazer a partir de agora."},
+        {"numero": 7, "titulo": "Atitude 2", "descricao": "Próximo passo."},
+        {"numero": 8, "titulo": "Atitude 3", "descricao": "Rumo adiante."},
+        {"numero": 9, "titulo": "Energia atual", "descricao": "Seu estado durante a leitura."}
+      ]
+    },
+    {
+      "id": "cigano-ano-novo",
+      "nome": "Passagem de Ano (7 Cartas)",
+      "deck": "cigano",
+      "numCartas": 7,
+      "categoria": "Ciclos",
+      "fonte": "Métodos compilados (Cigana Vida)",
+      "descricao": "Para encerrar um ano e abrir o próximo.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Deixar para trás", "descricao": "O que fica no ano que termina."},
+        {"numero": 2, "titulo": "Força do ano", "descricao": "A energia disponível."},
+        {"numero": 3, "titulo": "Oportunidade", "descricao": "A porta principal."},
+        {"numero": 4, "titulo": "Desafio", "descricao": "O que exigirá trabalho."},
+        {"numero": 5, "titulo": "Preocupação oculta", "descricao": "Na fonte, tirada do fundo do baralho."},
+        {"numero": 6, "titulo": "Sabedoria", "descricao": "Na fonte, tirada do meio do baralho."},
+        {"numero": 7, "titulo": "Tema-chave", "descricao": "A vibração do ano."}
+      ]
+    },
+    {
+      "id": "cigano-doze-meses",
+      "nome": "Previsão dos 12 Meses (13 Cartas)",
+      "deck": "cigano",
+      "numCartas": 13,
+      "categoria": "Ciclos",
+      "fonte": "Métodos compilados (Cigana Vida)",
+      "descricao": "Uma carta por mês e um conselho para o ano; a fonte sugere duas por casa.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Janeiro", "descricao": "Energia de janeiro."},
+        {"numero": 2, "titulo": "Fevereiro", "descricao": "Energia de fevereiro."},
+        {"numero": 3, "titulo": "Março", "descricao": "Energia de março."},
+        {"numero": 4, "titulo": "Abril", "descricao": "Energia de abril."},
+        {"numero": 5, "titulo": "Maio", "descricao": "Energia de maio."},
+        {"numero": 6, "titulo": "Junho", "descricao": "Energia de junho."},
+        {"numero": 7, "titulo": "Julho", "descricao": "Energia de julho."},
+        {"numero": 8, "titulo": "Agosto", "descricao": "Energia de agosto."},
+        {"numero": 9, "titulo": "Setembro", "descricao": "Energia de setembro."},
+        {"numero": 10, "titulo": "Outubro", "descricao": "Energia de outubro."},
+        {"numero": 11, "titulo": "Novembro", "descricao": "Energia de novembro."},
+        {"numero": 12, "titulo": "Dezembro", "descricao": "Energia de dezembro."},
+        {"numero": 13, "titulo": "Conselho do ano", "descricao": "Orientação que atravessa os meses."}
+      ]
+    },
+    {
+      "id": "cigano-centro-mesa",
+      "nome": "Centro da Mesa Real para o Mês (18 Cartas)",
+      "deck": "cigano",
+      "numCartas": 18,
+      "categoria": "Completa",
+      "fonte": "Valéria Fernandes, via Métodos compilados",
+      "descricao": "Escolha três temas prioritários antes de tirar.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Tema 1 — passado recente", "descricao": "O que vem de trás. Leia a linha da esquerda para a direita."},
+        {"numero": 2, "titulo": "Tema 1 — presente", "descricao": "O momento. Leia a linha da esquerda para a direita."},
+        {"numero": 3, "titulo": "Tema 1 — dias 1 a 10", "descricao": "Primeiro terço do mês. Leia a linha da esquerda para a direita."},
+        {"numero": 4, "titulo": "Tema 1 — dias 11 a 20", "descricao": "Segundo terço. Leia a linha da esquerda para a direita."},
+        {"numero": 5, "titulo": "Tema 1 — dias 21 ao fim", "descricao": "Terceiro terço. Leia a linha da esquerda para a direita."},
+        {"numero": 6, "titulo": "Tema 2 — passado recente", "descricao": "O que vem de trás. Leia a linha da esquerda para a direita."},
+        {"numero": 7, "titulo": "Tema 2 — presente", "descricao": "O momento. Leia a linha da esquerda para a direita."},
+        {"numero": 8, "titulo": "Tema 2 — dias 1 a 10", "descricao": "Primeiro terço do mês. Leia a linha da esquerda para a direita."},
+        {"numero": 9, "titulo": "Tema 2 — dias 11 a 20", "descricao": "Segundo terço. Leia a linha da esquerda para a direita."},
+        {"numero": 10, "titulo": "Tema 2 — dias 21 ao fim", "descricao": "Terceiro terço. Leia a linha da esquerda para a direita."},
+        {"numero": 11, "titulo": "Tema 3 — passado recente", "descricao": "O que vem de trás. Leia a linha da esquerda para a direita."},
+        {"numero": 12, "titulo": "Tema 3 — presente", "descricao": "O momento. Leia a linha da esquerda para a direita."},
+        {"numero": 13, "titulo": "Tema 3 — dias 1 a 10", "descricao": "Primeiro terço do mês. Leia a linha da esquerda para a direita."},
+        {"numero": 14, "titulo": "Tema 3 — dias 11 a 20", "descricao": "Segundo terço. Leia a linha da esquerda para a direita."},
+        {"numero": 15, "titulo": "Tema 3 — dias 21 ao fim", "descricao": "Terceiro terço. Leia a linha da esquerda para a direita."},
+        {"numero": 16, "titulo": "Reveladora do tema 1", "descricao": "Algo não explícito sobre os dois últimos terços do mês."},
+        {"numero": 17, "titulo": "Reveladora do tema 2", "descricao": "Algo não explícito sobre os dois últimos terços do mês."},
+        {"numero": 18, "titulo": "Reveladora do tema 3", "descricao": "Algo não explícito sobre os dois últimos terços do mês."}
+      ]
     }
   ],
   "spreadsTarot": [
@@ -608,6 +843,112 @@
         {"numero": 2, "titulo": "Diálogo interno", "descricao": "Qual é meu diálogo interno neste momento?"},
         {"numero": 3, "titulo": "Apreciar", "descricao": "O que posso apreciar sobre mim mesma agora?"},
         {"numero": 4, "titulo": "Ações de aceitação", "descricao": "Ações para aceitar a mim mesma agora."}
+      ]
+    },
+    {
+      "id": "tarot-o-caminho",
+      "nome": "O Caminho (7 Cartas)",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Decisão",
+      "fonte": "Hajo Banzhaf — Guia Completo do Tarô",
+      "descricao": "Pergunta central: como devo me conduzir? Compara o comportamento passado com o sugerido em três níveis.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Situação", "descricao": "O tema e suas perspectivas."},
+        {"numero": 2, "titulo": "Cabeça antes", "descricao": "Como você vinha pensando."},
+        {"numero": 3, "titulo": "Coração antes", "descricao": "O que você vinha sentindo."},
+        {"numero": 4, "titulo": "Atitude antes", "descricao": "Como vinha agindo e se mostrando."},
+        {"numero": 5, "titulo": "Atitude sugerida", "descricao": "Como agir daqui em diante."},
+        {"numero": 6, "titulo": "Coração sugerido", "descricao": "Que disposição emocional cultivar."},
+        {"numero": 7, "titulo": "Cabeça sugerida", "descricao": "Que modo de pensar adotar."}
+      ]
+    },
+    {
+      "id": "tarot-ponto-cego",
+      "nome": "O Ponto Cego (4 Cartas)",
+      "deck": "tarot",
+      "numCartas": 4,
+      "categoria": "Autoconhecimento",
+      "fonte": "Hajo Banzhaf — Guia Completo do Tarô",
+      "descricao": "Inspirado na Janela de Johari: como você se vê e como é visto.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Identidade conhecida", "descricao": "O que você e os outros reconhecem."},
+        {"numero": 2, "titulo": "O grande desconhecido", "descricao": "Processos que ninguém percebe ainda."},
+        {"numero": 3, "titulo": "O oculto", "descricao": "O que você sabe e esconde."},
+        {"numero": 4, "titulo": "O ponto cego", "descricao": "O que os outros veem e você não."}
+      ]
+    },
+    {
+      "id": "tarot-parceiros",
+      "nome": "Jogo dos Parceiros (6 Cartas)",
+      "deck": "tarot",
+      "numCartas": 6,
+      "categoria": "Amor",
+      "fonte": "Hajo Banzhaf — Guia Completo do Tarô",
+      "descricao": "Jogado a dois, só com Arcanos Maiores: cada pessoa tira três cartas e apresenta à outra. Vale para qualquer tipo de vínculo.",
+      "posicoes": [
+        {"numero": 1, "titulo": "A vê B", "descricao": "Como a primeira pessoa enxerga a outra."},
+        {"numero": 2, "titulo": "B vê A", "descricao": "Como a segunda enxerga a primeira."},
+        {"numero": 3, "titulo": "A vê a si", "descricao": "Autoimagem da primeira."},
+        {"numero": 4, "titulo": "B vê a si", "descricao": "Autoimagem da segunda."},
+        {"numero": 5, "titulo": "A vê a relação", "descricao": "O vínculo pelo olhar da primeira."},
+        {"numero": 6, "titulo": "B vê a relação", "descricao": "O vínculo pelo olhar da segunda."}
+      ]
+    },
+    {
+      "id": "tarot-jogo-relacionamento",
+      "nome": "Jogo do Relacionamento (7 Cartas)",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Amor",
+      "fonte": "Hajo Banzhaf — Guia Completo do Tarô",
+      "descricao": "Jogado por uma pessoa: compara pensamento, sentimento e postura exterior de cada lado.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Tema do vínculo", "descricao": "A carta que rege a situação."},
+        {"numero": 2, "titulo": "Outro — pensamento", "descricao": "O que a outra pessoa pensa."},
+        {"numero": 3, "titulo": "Outro — sentimento", "descricao": "O que ela sente ou teme."},
+        {"numero": 4, "titulo": "Outro — postura", "descricao": "O que ela demonstra."},
+        {"numero": 5, "titulo": "Você — postura", "descricao": "O que você demonstra."},
+        {"numero": 6, "titulo": "Você — sentimento", "descricao": "O que você sente ou teme."},
+        {"numero": 7, "titulo": "Você — pensamento", "descricao": "O que você pensa."}
+      ]
+    },
+    {
+      "id": "tarot-decisoes",
+      "nome": "Jogo das Decisões (7 Cartas)",
+      "deck": "tarot",
+      "numCartas": 7,
+      "categoria": "Decisão",
+      "fonte": "Hajo Banzhaf — Guia Completo do Tarô",
+      "descricao": "Não responde sim ou não: mostra o rumo de fazer e de não fazer. Leia cada linha no tempo (5, 1, 3 e 6, 2, 4).",
+      "posicoes": [
+        {"numero": 1, "titulo": "Se fizer (meio)", "descricao": "Desdobramento central de fazer."},
+        {"numero": 2, "titulo": "Se não fizer (meio)", "descricao": "Desdobramento central de não fazer."},
+        {"numero": 3, "titulo": "Se fizer (depois)", "descricao": "Para onde leva fazer."},
+        {"numero": 4, "titulo": "Se não fizer (depois)", "descricao": "Para onde leva não fazer."},
+        {"numero": 5, "titulo": "Se fizer (início)", "descricao": "Primeiro efeito de fazer."},
+        {"numero": 6, "titulo": "Se não fizer (início)", "descricao": "Primeiro efeito de não fazer."},
+        {"numero": 7, "titulo": "Significador", "descricao": "O sentido da pergunta e sua posição diante dela."}
+      ]
+    },
+    {
+      "id": "tarot-segredo-papisa",
+      "nome": "O Segredo da Papisa (9 Cartas)",
+      "deck": "tarot",
+      "numCartas": 9,
+      "categoria": "Completa",
+      "fonte": "Hajo Banzhaf — Guia Completo do Tarô",
+      "descricao": "Alternativa à Cruz Celta. A nona carta fica virada até o fim: só é lida se for um Arcano Maior.",
+      "posicoes": [
+        {"numero": 1, "titulo": "Assunto", "descricao": "Primeiro impulso principal."},
+        {"numero": 2, "titulo": "O que cruza", "descricao": "O impulso que reforça ou atrapalha."},
+        {"numero": 3, "titulo": "Influência atual", "descricao": "A força mais importante agora (lua cheia)."},
+        {"numero": 4, "titulo": "Força que cresce", "descricao": "O que ganha influência."},
+        {"numero": 5, "titulo": "Força que diminui", "descricao": "O que perde influência."},
+        {"numero": 6, "titulo": "No escuro", "descricao": "O que existe mas não é percebido."},
+        {"numero": 7, "titulo": "Na luz", "descricao": "O que é reconhecido e avaliado."},
+        {"numero": 8, "titulo": "Para onde vai", "descricao": "O que vem a seguir."},
+        {"numero": 9, "titulo": "O segredo", "descricao": "Revele só ao final; vale apenas se for Arcano Maior."}
       ]
     }
   ],

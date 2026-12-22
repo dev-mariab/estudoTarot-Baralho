@@ -5,13 +5,13 @@ const { execFileSync } = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const dataDirectory = path.join(root, 'data');
 const outputPath = path.join(dataDirectory, 'source-combinations.json');
-const [lenormandPdf, guidePdf, tarotPdf] = process.argv.slice(2);
+const [lenormandPdf, guidePdf] = process.argv.slice(2);
 
-if (!lenormandPdf || !guidePdf || !tarotPdf) {
-  throw new Error('Informe os caminhos dos PDFs: combinações Lenormand, guia e combinações Tarot.');
+if (!lenormandPdf) {
+  throw new Error('Informe o caminho do PDF de combinações Lenormand.');
 }
 
-for (const pdf of [lenormandPdf, guidePdf, tarotPdf]) {
+for (const pdf of [lenormandPdf, guidePdf].filter(Boolean)) {
   if (!fs.existsSync(pdf)) throw new Error(`PDF não encontrado: ${pdf}`);
 }
 
@@ -25,11 +25,74 @@ function normalize(value) {
 
 const lenormandCards = JSON.parse(fs.readFileSync(path.join(dataDirectory, 'lenormand.json'), 'utf8'));
 const lenormandNames = new Map(lenormandCards.map((card) => [card.numero, card.nome]));
+const existingData = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
+const sourceCardLabels = new Map();
+const addCardLabel = (label, number) => sourceCardLabels.set(label, number);
+
+lenormandCards.forEach((card) => {
+  addCardLabel(card.nome.replace(/^(?:o|a|os|as)\s+/i, ''), card.numero);
+});
+[
+  ['Cavalheiro', 1],
+  ['Navios', 3],
+  ['Bouquet', 9],
+  ['Estrela', 16],
+  ['Estrelas', 16],
+  ['Cachorro', 18],
+  ['Caminho', 22],
+  ['Anel', 25],
+  ['Livros', 26],
+  ['Homem', 28],
+  ['Mulher', 29],
+].forEach(([label, number]) => addCardLabel(label, number));
+const sourceNumbersByLabel = new Map(
+  [...sourceCardLabels].map(([label, number]) => [normalize(label), number]),
+);
+
+const escapeRegex = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const cardLabelPattern = [...sourceCardLabels.keys()]
+  .sort((left, right) => right.length - left.length)
+  .map(escapeRegex)
+  .join('|');
+const combinationHeadingPattern = new RegExp(
+  `(${cardLabelPattern})\\s*\\+\\s*(${cardLabelPattern})\\s*\\((\\d{1,2})\\)\\s*:\\s*`,
+  'giu',
+);
 const lenormandEntries = [];
 const lenormandSourceText = extractText(lenormandPdf);
 if ((lenormandSourceText.match(/\+/g) || []).length < 1200) {
   throw new Error('O PDF de combinações Lenormand não parece conter a matriz completa de pares.');
 }
+
+const sourceHeadings = [...lenormandSourceText.matchAll(combinationHeadingPattern)];
+if (sourceHeadings.length < 1200) {
+  throw new Error(`Foram encontradas apenas ${sourceHeadings.length} descrições de combinações no PDF.`);
+}
+
+const descriptionsByPair = new Map();
+sourceHeadings.forEach((heading, index) => {
+  const firstNumber = sourceNumbersByLabel.get(normalize(heading[1]));
+  const secondLabelNumber = sourceNumbersByLabel.get(normalize(heading[2]));
+  const secondNumber = Number(heading[3]);
+  if (!firstNumber || !secondLabelNumber || secondLabelNumber !== secondNumber || firstNumber === secondNumber) {
+    throw new Error(`Combinação inválida no PDF: ${heading[0].trim()}`);
+  }
+
+  const nextHeading = sourceHeadings[index + 1];
+  const descriptionEnd = nextHeading ? nextHeading.index : lenormandSourceText.length;
+  const texto = lenormandSourceText
+    .slice(heading.index + heading[0].length, descriptionEnd)
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!texto) throw new Error(`A combinação ${heading[1]} + ${heading[2]} não tem descrição.`);
+
+  const key = `${firstNumber}:${secondNumber}`;
+  if (descriptionsByPair.has(key)) throw new Error(`Combinação duplicada no PDF: ${heading[0].trim()}`);
+  descriptionsByPair.set(key, {
+    texto,
+    pagina: (lenormandSourceText.slice(0, heading.index).match(/\f/g) || []).length + 1,
+  });
+});
 
 for (let first = 1; first <= 36; first += 1) {
   for (let second = 1; second <= 36; second += 1) {
@@ -40,6 +103,13 @@ for (let first = 1; first <= 36; first += 1) {
     });
   }
 }
+
+const entryByPair = new Map(lenormandEntries.map((entry) => [entry.cartas.join(':'), entry]));
+descriptionsByPair.forEach((description, key) => {
+  const entry = entryByPair.get(key);
+  if (!entry) throw new Error(`A combinação ${key} não pertence à matriz Lenormand.`);
+  Object.assign(entry, description);
+});
 
 function cardNumbers(value) {
   return [...value.matchAll(/\b(3[0-6]|[12]\d|[1-9])\s+(?=[\p{L}])/gu)]
@@ -64,95 +134,37 @@ function parseLenormandHeading(heading) {
     .filter((cards) => cards.length >= 2);
 }
 
-const guidePages = extractText(guidePdf).split('\f').slice(0, 22);
-guidePages.forEach((page, pageIndex) => {
-  for (const line of page.split(/\r?\n/)) {
-    const heading = line.trim().split(':', 1)[0].trim();
-    if (!heading.includes('+')) continue;
-    for (const cartas of parseLenormandHeading(heading)) {
-      lenormandEntries.push({
-        cartas,
-        fonte: '248178117-combinacoes-de-cartas-doc.pdf',
-        pagina: pageIndex + 1,
-      });
-    }
-  }
-});
-
-const tarotAliases = [
-  [/\broda\s+da\s+fortuna\b/, 10],
-  [/\bsacerdotisa\b|\bpapisa\b/, 2],
-  [/\bi?mperatriz\b/, 3],
-  [/\bi?mperador\b/, 4],
-  [/\benamorados?\b/, 6],
-  [/\bjulgamento\b/, 20],
-  [/\btemperanca\b/, 14],
-  [/\benforcado\b/, 12],
-  [/\beremita\b/, 9],
-  [/\bjustica\b/, 8],
-  [/\bforca\b/, 11],
-  [/\blouco\b/, 0],
-  [/\bmago\b/, 1],
-  [/\bpapa\b|\bhierofante\b/, 5],
-  [/\bcarro\b/, 7],
-  [/\bmorte\b/, 13],
-  [/\bdiabo\b/, 15],
-  [/\btorre\b/, 16],
-  [/\bestrela\b/, 17],
-  [/\blua\b/, 18],
-  [/\bsol\b/, 19],
-  [/\bmundo\b/, 21],
-];
-
-function tarotCardIds(value) {
-  const normalized = normalize(value).replace(/[^\p{L}\p{N}\s]/gu, ' ');
-  const found = [];
-  for (const [pattern, number] of tarotAliases) {
-    const matcher = new RegExp(pattern.source, 'gu');
-    for (const match of normalized.matchAll(matcher)) {
-      found.push({ number, index: match.index, end: match.index + match[0].length });
-    }
-  }
-  const ordered = found.sort((a, b) => a.index - b.index);
-  const groups = [];
-  let group = [];
-  for (const card of ordered) {
-    if (group.length) {
-      const previous = group[group.length - 1];
-      const connector = normalized.slice(previous.end, card.index);
-      if (!/^[\s,;+/&-]*(?:(?:e|ou|com|mais|de|do|da|o|a|os|as)\b[\s,;+/&-]*)*$/i.test(connector)) {
-        groups.push(group);
-        group = [];
+const guideSource = '248178117-combinacoes-de-cartas-doc.pdf';
+const retainedEntries = existingData.lenormand.filter((entry) =>
+  entry.fonte !== 'Combinação das Cartas.pdf' && (!guidePdf || entry.fonte !== guideSource));
+if (guidePdf) {
+  const guidePages = extractText(guidePdf).split('\f').slice(0, 22);
+  guidePages.forEach((page, pageIndex) => {
+    for (const line of page.split(/\r?\n/)) {
+      const heading = line.trim().split(':', 1)[0].trim();
+      if (!heading.includes('+')) continue;
+      for (const cartas of parseLenormandHeading(heading)) {
+        retainedEntries.push({
+          cartas,
+          fonte: guideSource,
+          pagina: pageIndex + 1,
+        });
       }
     }
-    group.push(card);
-  }
-  if (group.length) groups.push(group);
-
-  return groups
-    .map((cards) => [...new Set(cards.map(({ number }) => `major-${number}`))])
-    .find((cards) => cards.length >= 2) || [];
+  });
 }
 
-const tarotEntries = [];
-extractText(tarotPdf).split('\f').forEach((page, pageIndex) => {
-  for (const line of page.split(/\r?\n/)) {
-    const delimiter = line.indexOf('=');
-    if (delimiter < 0) continue;
-    const cartas = tarotCardIds(line.slice(delimiter + 1));
-    if (cartas.length < 2) continue;
-    tarotEntries.push({
-      cartas,
-      fonte: 'Tarot e combinações (PDF)',
-      pagina: pageIndex + 1,
-    });
-  }
-});
-
+// Os temas de Tarot são curados à mão em data/source-combinations.json: o PDF usa uma
+// fonte que corrompe letras na extração (ex.: "orça" por "Força"), então são preservados.
 const result = {
-  lenormand: lenormandEntries,
-  tarot: tarotEntries,
+  lenormand: [...lenormandEntries, ...retainedEntries],
+  tarot: existingData.tarot,
 };
 
 fs.writeFileSync(outputPath, `${JSON.stringify(result, null, 2)}\n`);
-console.log(`Importadas ${lenormandEntries.length} combinações Lenormand e ${tarotEntries.length} combinações Tarot.`);
+const descriptionsMissing = lenormandEntries.filter((entry) => !entry.texto);
+console.log(`Importados ${descriptionsByPair.size} textos para ${lenormandEntries.length} pares Lenormand; ${retainedEntries.length} registros de outras fontes e ${result.tarot.length} combinações Tarot preservados.`);
+if (descriptionsMissing.length) {
+  const missingNames = descriptionsMissing.map((entry) => entry.cartas.map((number) => lenormandNames.get(number)).join(' + '));
+  console.warn(`A fonte não traz descrição para ${missingNames.join('; ')}.`);
+}

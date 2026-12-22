@@ -12,6 +12,25 @@ const files = [
   'sw.js',
   'icons/icon.svg',
 ];
+const tarotImageDirectory = path.join(root, 'images', 'tarot');
+const tarotImageFiles = new Set(fs.readdirSync(tarotImageDirectory));
+const lenormandImageDirectory = path.join(root, 'images', 'lenormand');
+const lenormandImageFiles = new Set(fs.readdirSync(lenormandImageDirectory));
+const expectedTarotImages = [
+  ...Array.from({ length: 22 }, (_, index) => `major-${index}.webp`),
+  ...['paus', 'copas', 'espadas', 'ouros'].flatMap((suit) =>
+    Array.from({ length: 14 }, (_, index) => `${suit}-${index + 1}.webp`)
+  ),
+];
+const expectedLenormandImages = Array.from({ length: 36 }, (_, index) => `card-${String(index + 1).padStart(2, '0')}.webp`);
+const missingTarotImages = expectedTarotImages.filter((file) => !tarotImageFiles.has(file));
+if (missingTarotImages.length || tarotImageFiles.size !== expectedTarotImages.length) {
+  throw new Error(`Conjunto de imagens Tarot inválido. Ausentes: ${missingTarotImages.join(', ') || 'nenhuma'}.`);
+}
+const missingLenormandImages = expectedLenormandImages.filter((file) => !lenormandImageFiles.has(file));
+if (missingLenormandImages.length || lenormandImageFiles.size !== expectedLenormandImages.length) {
+  throw new Error(`Conjunto de imagens Lenormand inválido. Ausentes: ${missingLenormandImages.join(', ') || 'nenhuma'}.`);
+}
 
 fs.rmSync(output, { recursive: true, force: true });
 
@@ -21,6 +40,7 @@ for (const file of files) {
   fs.mkdirSync(path.dirname(destination), { recursive: true });
   fs.copyFileSync(source, destination);
 }
+fs.cpSync(path.join(root, 'images'), path.join(output, 'images'), { recursive: true });
 
 function readData(name) {
   return JSON.parse(fs.readFileSync(path.join(root, 'data', name), 'utf8'));
@@ -154,6 +174,7 @@ function makeLenormandStudyCard(card, notes) {
     orixa: card.orixa,
     polaridade36Tons: card.polaridade36Tons,
     polaridadeLinhaAguas: card.polaridadeLinhaAguas,
+    polaridadePessoal: card.polaridadePessoal || '',
     polarityDiffers,
     palavrasChave: cleanTerms(card.palavrasChave, 8),
     palavrasChaveMapa: cleanTerms(card.palavrasChaveMapa, 6),
@@ -244,12 +265,20 @@ const safeGuides = {
 
 const sourceLenormand = readData('lenormand.json');
 const lenormandNotes = readData('lenormand-study-notes.json');
+const lenormandMapSource = readData('lenormand-map-source.json');
+if (lenormandMapSource.paginas?.length !== 47
+  || lenormandMapSource.paginas.filter((page) => page.categoria === 'Carta').length !== 36
+  || lenormandMapSource.combinacoes?.length !== 16) {
+  throw new Error('O Mapa do Baralho Cigano precisa conter 47 páginas, 36 cartas e 16 combinações.');
+}
 const notesByNumber = new Map(lenormandNotes.map((notes) => [notes.numero, notes]));
 if (notesByNumber.size !== 36 || sourceLenormand.length !== 36) {
   throw new Error('O conteúdo de estudo do Baralho Cigano precisa cobrir exatamente as 36 cartas.');
 }
 const studyLenormand = sourceLenormand.map((card) => makeLenormandStudyCard(card, notesByNumber.get(card.numero)));
 writeData('lenormand.json', studyLenormand);
+writeData('lenormand-author-original.json', readData('lenormand-author-original.json'));
+writeData('lenormand-map-source.json', lenormandMapSource);
 const combinationData = readData('lenormand-combos.json');
 combinationData.extras = [
   ...(combinationData.extras || []),
@@ -267,7 +296,25 @@ combinationData.extras = [
   }),
 ];
 writeData('lenormand-combos.json', makeCombinationData(combinationData, studyLenormand));
-writeData('source-combinations.json', readData('source-combinations.json'));
+const sourceCombinations = readData('source-combinations.json');
+const themedCombinations = readData('combos-tematicos.json').flatMap((group) => Object.entries(group.itens).map(([other, texto]) => ({
+  cartas: [group.carta, Number(other)],
+  tema: group.titulo,
+  texto,
+  fonte: group.fonte,
+})));
+const mapCombinations = lenormandMapSource.combinacoes.map((entry) => ({
+  cartas: entry.cartas,
+  titulo: entry.titulo,
+  texto: entry.texto,
+  fonte: 'Mapa do Baralho Cigano',
+  pagina: entry.pagina,
+}));
+sourceCombinations.lenormand = [...themedCombinations, ...sourceCombinations.lenormand, ...mapCombinations];
+writeData('source-combinations.json', sourceCombinations);
+writeData('correspondencias.json', readData('correspondencias.json'));
+writeData('tarot-contextos.json', readData('tarot-contextos.json'));
+writeData('tarot-source-book.json', readData('tarot-source-book.json'));
 writeData('tarot-major.json', readData('tarot-major.json').map(makeTarotStudyCard));
 writeData('tarot-minor.json', readData('tarot-minor.json').map(makeTarotStudyCard));
 writeData('spreads-and-guides.json', safeGuides);
