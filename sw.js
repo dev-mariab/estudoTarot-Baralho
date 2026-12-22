@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tarot-cigano-v4';
+const CACHE_NAME = 'tarot-cigano-v5';
 const ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const ASSETS = [
   './icons/icon.svg',
   './data/lenormand.json',
   './data/lenormand-combos.json',
+  './data/source-combinations.json',
   './data/tarot-major.json',
   './data/tarot-minor.json',
   './data/spreads-and-guides.json',

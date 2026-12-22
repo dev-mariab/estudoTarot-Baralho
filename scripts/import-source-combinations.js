@@ -65,16 +65,19 @@ function parseLenormandHeading(heading) {
 }
 
 const guidePages = extractText(guidePdf).split('\f').slice(0, 22);
-for (const line of guidePages.flatMap((page) => page.split(/\r?\n/))) {
-  const heading = line.trim().split(':', 1)[0].trim();
-  if (!heading.includes('+')) continue;
-  for (const cartas of parseLenormandHeading(heading)) {
-    lenormandEntries.push({
-      cartas,
-      fonte: '248178117 — Combinações de cartas.pdf',
-    });
+guidePages.forEach((page, pageIndex) => {
+  for (const line of page.split(/\r?\n/)) {
+    const heading = line.trim().split(':', 1)[0].trim();
+    if (!heading.includes('+')) continue;
+    for (const cartas of parseLenormandHeading(heading)) {
+      lenormandEntries.push({
+        cartas,
+        fonte: '248178117-combinacoes-de-cartas-doc.pdf',
+        pagina: pageIndex + 1,
+      });
+    }
   }
-}
+});
 
 const tarotAliases = [
   [/\broda\s+da\s+fortuna\b/, 10],
@@ -105,22 +108,46 @@ function tarotCardIds(value) {
   const normalized = normalize(value).replace(/[^\p{L}\p{N}\s]/gu, ' ');
   const found = [];
   for (const [pattern, number] of tarotAliases) {
-    if (pattern.test(normalized)) found.push({ number, index: normalized.search(pattern) });
+    const matcher = new RegExp(pattern.source, 'gu');
+    for (const match of normalized.matchAll(matcher)) {
+      found.push({ number, index: match.index, end: match.index + match[0].length });
+    }
   }
-  return [...new Set(found.sort((a, b) => a.index - b.index).map(({ number }) => `major-${number}`))];
+  const ordered = found.sort((a, b) => a.index - b.index);
+  const groups = [];
+  let group = [];
+  for (const card of ordered) {
+    if (group.length) {
+      const previous = group[group.length - 1];
+      const connector = normalized.slice(previous.end, card.index);
+      if (!/^[\s,;+/&-]*(?:(?:e|ou|com|mais|de|do|da|o|a|os|as)\b[\s,;+/&-]*)*$/i.test(connector)) {
+        groups.push(group);
+        group = [];
+      }
+    }
+    group.push(card);
+  }
+  if (group.length) groups.push(group);
+
+  return groups
+    .map((cards) => [...new Set(cards.map(({ number }) => `major-${number}`))])
+    .find((cards) => cards.length >= 2) || [];
 }
 
 const tarotEntries = [];
-for (const line of extractText(tarotPdf).split(/\r?\n/)) {
-  const delimiter = line.indexOf('=');
-  if (delimiter < 0) continue;
-  const cartas = tarotCardIds(line.slice(delimiter + 1));
-  if (cartas.length < 2) continue;
-  tarotEntries.push({
-    cartas,
-    fonte: 'Tarot e combinações.pdf',
-  });
-}
+extractText(tarotPdf).split('\f').forEach((page, pageIndex) => {
+  for (const line of page.split(/\r?\n/)) {
+    const delimiter = line.indexOf('=');
+    if (delimiter < 0) continue;
+    const cartas = tarotCardIds(line.slice(delimiter + 1));
+    if (cartas.length < 2) continue;
+    tarotEntries.push({
+      cartas,
+      fonte: 'Tarot e combinações (PDF)',
+      pagina: pageIndex + 1,
+    });
+  }
+});
 
 const result = {
   lenormand: lenormandEntries,

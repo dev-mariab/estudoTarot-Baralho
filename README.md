@@ -31,10 +31,21 @@ npm run android:apk
 
 O APK de depuração será copiado para `Oraculo-de-Estudo.apk` na pasta do projeto (e também permanece em `android/app/build/outputs/apk/debug/app-debug.apk`). Para redistribuição, será necessário gerar e proteger uma chave de assinatura de release; não compartilhe a chave privada.
 
+## Atualizar o índice de combinações
+
+Com `pdftotext` instalado e os três PDFs de combinações disponíveis, regenere o índice local antes do build:
+
+```sh
+npm run import:combinations -- "/caminho/Combinação das Cartas.pdf" "/caminho/248178117-combinacoes-de-cartas-doc.pdf" "/caminho/ilide.info-tarot-e-combinaoes--pr_f52f7fe7fa9e3b68f3e7650a2b83f155.pdf"
+npm run build:web
+```
+
+O catálogo guarda os nomes das cartas, sequências, fontes e páginas. As explicações exibidas são sínteses autorais; os textos integrais dos PDFs não são reproduzidos.
+
 ## Recursos
 
 - Busca, filtros, fichas e favoritos para os dois baralhos.
-- Combinações Lenormand, tiragens interativas, Mesa Real, flashcards e Referencial de Nascimento.
+- Biblioteca pesquisável de combinações dos PDFs para Lenormand e Tarot, tiragens interativas, Mesa Real, flashcards e Referencial de Nascimento.
 - Filtros para revisar cartas ainda não estudadas, carta do dia e diário.
 - Exportação e restauração de backup dos dados pessoais de estudo.
 - Tema claro/escuro e armazenamento local no dispositivo.

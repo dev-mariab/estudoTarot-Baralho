@@ -26,6 +26,7 @@ const state = {
   comboB: 24,
   comboC: 36,
   comboSearch: '',
+  comboCatalogDeck: 'todas',
   spreadDeck: 'cigano',
   spreadCat: 'todas',
   activeSpread: null,
@@ -244,6 +245,37 @@ function combineLenormandCards(first, second) {
   return `${first.nome} destaca ${firstTerms}; ${second.nome} acrescenta ${secondTerms}. Relacione os dois temas à pergunta e às posições da tiragem.`;
 }
 
+function getSourceComboCatalog() {
+  const entries = [];
+  const addEntries = (deck, sourceEntries) => {
+    sourceEntries.forEach((entry) => {
+      const cards = entry.cartas.map((id) => deck === 'lenormand' ? getCiganoCard(id) : getTarotCard(id)).filter(Boolean);
+      if (cards.length < 2) return;
+      entries.push({
+        deck,
+        cards,
+        fonte: entry.fonte,
+        pagina: entry.pagina,
+        texto: entry.texto || '',
+        titulo: entry.titulo || cards.map((card) => `${deck === 'lenormand' ? card.numero : card.romano || card.numero} ${card.nome}`).join(' + '),
+      });
+    });
+  };
+
+  addEntries('lenormand', state.data.sourceCombos.lenormand);
+  addEntries('tarot', state.data.sourceCombos.tarot);
+  return entries;
+}
+
+function sourceComboSummary(entry) {
+  if (entry.texto) return entry.texto;
+  if (entry.deck === 'lenormand' && entry.cards.length === 2) {
+    return combineLenormandCards(entry.cards[0], entry.cards[1]);
+  }
+  const themes = entry.cards.map((card) => `${card.nome}: ${(card.palavrasChave || card.atributos || [card.tema]).slice(0, 2).join(' e ')}`);
+  return `A sequência relaciona ${themes.join(' → ')}. Leia as cartas como etapas ou aspectos da pergunta, e não como uma previsão isolada.`;
+}
+
 function shuffle(arr) {
   const a = arr.slice();
   for (let i = a.length - 1; i > 0; i--) {
@@ -413,7 +445,7 @@ function renderHome(main) {
   const totalCards = state.data.tarotAll.length + state.data.lenormand.length;
   const studiedCount = state.persisted.studied.length;
   const favCount = state.persisted.favorites.length;
-  const comboCount = state.data.lenormand.length * (state.data.lenormand.length - 1) / 2;
+  const comboCount = state.data.sourceCombos.lenormand.length + state.data.sourceCombos.tarot.length;
   const totalSpreads = getAllSpreads().length;
 
   const inv = state.data.spreads.cartasInvertidas;
@@ -421,7 +453,7 @@ function renderHome(main) {
   main.innerHTML = `
     <section class="hero-banner">
       <h2>Seu santuário de estudo</h2>
-      <p>Estude <strong>78 Arcanos do Tarot</strong>, <strong>36 cartas Lenormand</strong>, associações simbólicas, tiragens e <strong>${comboCount.toLocaleString('pt-BR')} pares de cartas</strong> interpretados a partir de palavras-chave.</p>
+      <p>Estude <strong>78 Arcanos do Tarot</strong>, <strong>36 cartas Lenormand</strong>, tiragens e <strong>${comboCount.toLocaleString('pt-BR')} registros de combinações</strong> indexados dos PDFs.</p>
       <div class="stats-row">
         <div class="stat-pill"><span class="stat-val">${studiedCount}/${totalCards}</span><span class="stat-lbl">Estudadas</span></div>
         <div class="stat-pill"><span class="stat-val">${favCount}</span><span class="stat-lbl">Favoritas</span></div>
@@ -480,7 +512,7 @@ function renderHome(main) {
       <button class="quick-tile" data-go="pratica" data-tool="combos">
         <span class="qt-icon">🔗</span>
         <span class="qt-title">Combinações</span>
-        <span class="qt-desc">${comboCount.toLocaleString('pt-BR')} pares, trios e quadras do Baralho Cigano.</span>
+        <span class="qt-desc">${comboCount.toLocaleString('pt-BR')} registros pesquisáveis de Lenormand e Tarot.</span>
       </button>
       <button class="quick-tile" data-go="pratica" data-tool="tiragens">
         <span class="qt-icon">🃏</span>
@@ -1165,6 +1197,20 @@ function renderCombosTool(el) {
       </div>
       <div id="trio-output"></div>
     </div>
+
+    <div class="surface mt-2">
+      <h3 class="section-title mb-1">Biblioteca de combinações das fontes</h3>
+      <p class="text-muted mb-1">Índice de pares e sequências identificados nos PDFs de Lenormand e Tarot. As explicações são sínteses de estudo, não transcrições integrais. Leituras são simbólicas: não diagnosticam condições de saúde nem confirmam acidentes, morte ou outros eventos.</p>
+      <div class="row-gap mt-1">
+        <select class="select-field" id="combo-catalog-deck" aria-label="Filtrar combinações por baralho">
+          <option value="todas" ${state.comboCatalogDeck === 'todas' ? 'selected' : ''}>Todos os baralhos</option>
+          <option value="lenormand" ${state.comboCatalogDeck === 'lenormand' ? 'selected' : ''}>Lenormand</option>
+          <option value="tarot" ${state.comboCatalogDeck === 'tarot' ? 'selected' : ''}>Tarot</option>
+        </select>
+        <input class="input-field" id="combo-catalog-search" type="search" value="${esc(state.comboSearch)}" placeholder="Buscar carta, sequência ou fonte">
+      </div>
+      <div id="combo-catalog-results" class="mt-1"></div>
+    </div>
   `;
 
   const paintPair = () => {
@@ -1213,6 +1259,40 @@ function renderCombosTool(el) {
 
   paintPair();
   paintTrio();
+
+  const paintCatalog = () => {
+    const query = norm(state.comboSearch).trim();
+    const matches = getSourceComboCatalog().filter((entry) => {
+      if (state.comboCatalogDeck !== 'todas' && entry.deck !== state.comboCatalogDeck) return false;
+      const searchable = `${entry.titulo} ${entry.fonte} ${entry.cards.map((card) => `${card.nome} ${card.numero || card.romano || ''}`).join(' ')}`;
+      return !query || norm(searchable).includes(query);
+    });
+    const shown = matches.slice(0, 30);
+    const result = document.getElementById('combo-catalog-results');
+    result.innerHTML = `
+      <p class="text-muted">${matches.length} registro(s) encontrado(s)${matches.length > shown.length ? ` • mostrando ${shown.length}; refine a busca` : ''}.</p>
+      ${shown.length ? shown.map((entry) => `
+        <article class="combo-result mt-1">
+          <div class="row-gap mb-1">
+            <span class="badge badge-gold">${entry.deck === 'lenormand' ? 'Lenormand' : 'Tarot'}</span>
+            <span class="text-muted">${esc(entry.fonte)}${entry.pagina ? ` • p. ${entry.pagina}` : ''}</span>
+          </div>
+          <strong style="color:var(--gold-bright);font-size:13px">${esc(entry.titulo)}</strong>
+          <p style="margin:5px 0 0;font-size:13.5px;line-height:1.5">${esc(sourceComboSummary(entry))}</p>
+        </article>
+      `).join('') : '<div class="empty-state">Nenhuma combinação encontrada. Tente outro nome de carta ou fonte.</div>'}
+    `;
+  };
+
+  paintCatalog();
+  document.getElementById('combo-catalog-search').addEventListener('input', (event) => {
+    state.comboSearch = event.target.value;
+    paintCatalog();
+  });
+  document.getElementById('combo-catalog-deck').addEventListener('change', (event) => {
+    state.comboCatalogDeck = event.target.value;
+    paintCatalog();
+  });
 
   document.getElementById('sel-combo-a').addEventListener('change', (e) => { state.comboA = Number(e.target.value); paintPair(); paintTrio(); });
   document.getElementById('sel-combo-b').addEventListener('change', (e) => { state.comboB = Number(e.target.value); paintPair(); paintTrio(); });
@@ -1928,6 +2008,15 @@ function renderGlobalSearch(raw) {
   state.data.combos.extras.forEach((ex) => {
     if (norm(`${ex.titulo} ${ex.texto}`).includes(q)) {
       hits.push({ kicker: `Combinação • ${ex.fonte}`, title: ex.titulo, snippet: ex.texto, action: () => {
+        closeSearch();
+        state.comboSearch = raw;
+        switchTab('pratica', { practiceTool: 'combos' });
+      }});
+    }
+  });
+  getSourceComboCatalog().forEach((entry) => {
+    if (norm(`${entry.titulo} ${entry.fonte} ${entry.cards.map((card) => card.nome).join(' ')}`).includes(q)) {
+      hits.push({ kicker: `Combinação ${entry.deck === 'lenormand' ? 'Lenormand' : 'Tarot'} • ${entry.fonte}`, title: entry.titulo, snippet: sourceComboSummary(entry), action: () => {
         closeSearch();
         state.comboSearch = raw;
         switchTab('pratica', { practiceTool: 'combos' });
